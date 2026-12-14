@@ -47,7 +47,7 @@ Memotong keheningan, mengubah ucapan menjadi teks, dan membersihkan suara sering
 
 ## Tampilannya
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 Film pendek ini dibuat dari chat: naskah, gambar, musik, judul, dan transisi, lalu beberapa pesan singkat untuk perbaikan. Klik gambarnya untuk menonton video dengan suara. [Sumber](../../assets/demo/CREDITS.md)
 

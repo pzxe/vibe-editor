@@ -47,7 +47,7 @@
 
 ## 界面是什么样的
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 这部短片是在聊天中做出来的：脚本、图片、音乐、标题和转场，之后又用几条简短的消息做了修改。点击图片观看有声视频。 [来源](../../assets/demo/CREDITS.md)
 

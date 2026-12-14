@@ -47,7 +47,7 @@ Stille herausschneiden, Sprache in Untertitel verwandeln und Ton säubern wird o
 
 ## So sieht es aus
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 Dieser Kurzfilm entstand im Chat: Skript, Bilder, Musik, Titel und Überblendungen, danach ein paar kurze Nachrichten mit Korrekturen. Klicke auf das Bild, um das Video mit Ton zu sehen. [Quellen](../../assets/demo/CREDITS.md)
 

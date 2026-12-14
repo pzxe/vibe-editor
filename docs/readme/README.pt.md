@@ -47,7 +47,7 @@ Cortar silêncios, transformar fala em legendas e limpar o som costuma ser vendi
 
 ## Como fica
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 Este curta foi feito pelo chat: roteiro, imagens, música, títulos e transições, e depois algumas mensagens curtas de correção. Clique na imagem para ver o vídeo com som. [Fontes](../../assets/demo/CREDITS.md)
 

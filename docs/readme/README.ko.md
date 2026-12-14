@@ -47,7 +47,7 @@
 
 ## 이런 모습입니다
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 이 짧은 영상은 채팅으로 만들었습니다. 대본, 이미지, 음악, 제목, 전환을 만든 뒤 짧은 메시지로 몇 번 고쳤습니다. 그림을 클릭하면 소리가 있는 영상을 볼 수 있습니다. [출처](../../assets/demo/CREDITS.md)
 

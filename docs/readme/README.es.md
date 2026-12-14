@@ -47,7 +47,7 @@ Quitar silencios, convertir la voz en subtítulos y limpiar el sonido suele vend
 
 ## Así se ve
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 Este corto se hizo desde el chat: guion, imágenes, música, títulos y transiciones, y después unos mensajes breves para corregirlo. Haz clic en la imagen para ver el vídeo con sonido. [Fuentes](../../assets/demo/CREDITS.md)
 

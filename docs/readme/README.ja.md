@@ -47,7 +47,7 @@
 
 ## 画面のようす
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 この短い映像はチャットから作りました。台本、画像、音楽、タイトル、トランジションのあと、短いメッセージで何度か修正しています。画像をクリックすると音声付きの動画が見られます。 [出典](../../assets/demo/CREDITS.md)
 

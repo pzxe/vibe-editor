@@ -47,7 +47,7 @@
 
 ## यह कैसा दिखता है
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 यह छोटी फ़िल्म चैट से बनी: स्क्रिप्ट, तस्वीरें, संगीत, टाइटल और ट्रांज़िशन, फिर सुधार के कुछ छोटे संदेश। आवाज़ के साथ वीडियो देखने के लिए तस्वीर पर क्लिक करें। [स्रोत](../../assets/demo/CREDITS.md)
 

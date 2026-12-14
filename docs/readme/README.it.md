@@ -47,7 +47,7 @@ Tagliare i silenzi, trasformare il parlato in sottotitoli e pulire l'audio si ve
 
 ## Come si presenta
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 Questo breve film è stato fatto dalla chat: testo, immagini, musica, titoli e transizioni, poi qualche breve messaggio di correzione. Fai clic sull'immagine per vedere il video con l'audio. [Fonti](../../assets/demo/CREDITS.md)
 

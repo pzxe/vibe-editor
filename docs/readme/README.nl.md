@@ -47,7 +47,7 @@ Stiltes wegknippen, spraak omzetten in ondertitels en geluid opschonen wordt vaa
 
 ## Zo ziet het eruit
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 Deze korte film is vanuit de chat gemaakt: script, beelden, muziek, titels en overgangen, en daarna een paar korte berichten met correcties. Klik op de afbeelding voor de video met geluid. [Bronnen](../../assets/demo/CREDITS.md)
 

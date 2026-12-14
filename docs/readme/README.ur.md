@@ -49,7 +49,7 @@
 
 ## یہ کیسا دکھتا ہے
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 یہ مختصر فلم چیٹ سے بنی: اسکرپٹ، تصویریں، موسیقی، عنوان اور ٹرانزیشن، پھر درستی کے چند مختصر پیغام۔ آواز کے ساتھ ویڈیو دیکھنے کے لیے تصویر پر کلک کریں۔ [ذرائع](../../assets/demo/CREDITS.md)
 

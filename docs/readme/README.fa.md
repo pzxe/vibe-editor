@@ -49,7 +49,7 @@
 
 ## ظاهر کار
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 این فیلم کوتاه از داخل گفتگو ساخته شد: متن، تصویر، موسیقی، عنوان و گذار، و بعد چند پیام کوتاه برای اصلاح. برای دیدن ویدیو با صدا روی تصویر کلیک کنید. [منابع](../../assets/demo/CREDITS.md)
 

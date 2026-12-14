@@ -47,7 +47,7 @@
 
 ## Как это выглядит
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 Этот короткий фильм сделан из чата: сценарий, картинки, музыка, заголовки и переходы, а затем несколько коротких сообщений с правками. Нажмите на картинку, чтобы посмотреть видео со звуком. [Источники](../../assets/demo/CREDITS.md)
 

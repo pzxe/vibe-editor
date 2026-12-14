@@ -47,7 +47,7 @@ Supprimer les silences, transformer la parole en sous-titres et nettoyer le son 
 
 ## À quoi ça ressemble
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 Ce court film a été fait depuis le chat : script, images, musique, titres et transitions, puis quelques courts messages de correction. Cliquez sur l'image pour voir la vidéo avec le son. [Sources](../../assets/demo/CREDITS.md)
 

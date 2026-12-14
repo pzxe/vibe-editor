@@ -49,9 +49,9 @@ Cutting out silence, turning speech into captions and cleaning up sound are ofte
 
 ### A 45-second documentary, made from the chat
 
-[![The Voyager film being built in Premiere Pro, then the finished film](assets/demo/documentary.gif)](assets/demo/voyager.mp4)
+[![The Voyager film being built in Premiere Pro, then the finished film](assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
-**[Watch the film with sound](assets/demo/voyager.mp4)**
+**[Watch the film with sound](https://pzxe.github.io/vibe-editor/)**
 
 The request was one message. Claude wrote the script, found the pictures and the music in openly licensed libraries, and built the sequence with zooms, dissolves, titles and a music fade. Two more messages fixed pictures that did not fill the frame. The text, clips and keyframes are all still editable in Premiere.
 

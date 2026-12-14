@@ -47,7 +47,7 @@ Wycinanie ciszy, zamiana mowy na napisy i czyszczenie dźwięku to często płat
 
 ## Jak to wygląda
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 Ten krótki film powstał na czacie: scenariusz, obrazy, muzyka, tytuły i przejścia, a potem kilka krótkich wiadomości z poprawkami. Kliknij obraz, aby zobaczyć film z dźwiękiem. [Źródła](../../assets/demo/CREDITS.md)
 

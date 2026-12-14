@@ -47,7 +47,7 @@
 
 ## หน้าตาเป็นอย่างไร
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 หนังสั้นเรื่องนี้ทำจากแชต ทั้งบท รูปภาพ เพลง ชื่อเรื่อง และทรานซิชัน แล้วแก้ไขด้วยข้อความสั้น ๆ อีกเล็กน้อย คลิกที่ภาพเพื่อดูวิดีโอพร้อมเสียง [แหล่งที่มา](../../assets/demo/CREDITS.md)
 

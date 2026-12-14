@@ -47,7 +47,7 @@ Cắt khoảng lặng, biến lời nói thành phụ đề và làm sạch âm 
 
 ## Giao diện trông thế nào
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 Phim ngắn này được làm từ khung chat: kịch bản, hình ảnh, nhạc, tiêu đề và chuyển cảnh, rồi vài tin nhắn ngắn để chỉnh sửa. Nhấp vào hình để xem video có tiếng. [Nguồn](../../assets/demo/CREDITS.md)
 

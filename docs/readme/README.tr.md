@@ -47,7 +47,7 @@ Sessizlikleri kesmek, konuşmayı altyazıya çevirmek ve sesi temizlemek çoğu
 
 ## Nasıl görünüyor
 
-[![Voyager](../../assets/demo/documentary.gif)](../../assets/demo/voyager.mp4)
+[![Voyager](../../assets/demo/documentary.gif)](https://pzxe.github.io/vibe-editor/)
 
 Bu kısa film sohbetten yapıldı: metin, görseller, müzik, başlıklar ve geçişler, ardından birkaç kısa düzeltme mesajı. Sesli videoyu izlemek için resme tıklayın. [Kaynaklar](../../assets/demo/CREDITS.md)
 
