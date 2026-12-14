@@ -18,7 +18,7 @@ Two other numbers are tracked separately:
 
 1. Source code, tagged `vMAJOR.MINOR.PATCH`.
 2. `VibeEditor-<version>-setup.exe` and `VibeEditor-<version>-portable.zip`, both built with `pnpm package`.
-3. The UXP plugin package is built (`pnpm build:panel`) but not shipped. The CEP panel is shipped in pre-releases, described as early and mostly untested in Premiere (D140).
+3. The UXP plugin package is built (`pnpm build:panel`) but not shipped. The CEP panel is shipped, described as early, with what has and has not been tried in Premiere.
 4. Release notes taken from `CHANGELOG.md`.
 5. A compatibility statement: which Premiere versions the live checklist was run on for this release.
 
@@ -28,7 +28,7 @@ To move to a newer Node.js or FFmpeg, change the version, address and SHA-256 th
 
 The plugins on the Plugins page are in `services/extras.json`. `node scripts/check-extras.mjs` says which files have disappeared or been replaced and which have a newer release. To add one: its licence or its maker's words must allow free use, its address must be a fixed release (not a "nightly" that is replaced), a panel must be signed, and its `about` text goes into `EXTRA_PHRASES` in `packages/ui/src/i18n/phrases.ts` and every language file. Name every file that is placed; nothing else in the archive is.
 
-`pnpm package --with-panel` makes the build with the CEP panel; its names contain `with-panel` (D120). Until the live checklist has passed in a real Premiere, publish it only as a GitHub *pre-release* that says so (D140).
+`pnpm package --with-panel` makes the build with the CEP panel; its names contain `with-panel` (D120). Until the live checklist has passed in a real Premiere, the release notes must say that it is an early version and list what has and has not been tried. It is published as an ordinary GitHub release, because GitHub does not show pre-releases on the project's front page.
 
 ### Signing the panel
 
