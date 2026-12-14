@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibe Editor: ตัดต่อด้วย AI ฟรีใน Premiere Pro</title>
+<meta name="description" content="ผู้ช่วย AI ฟรีแบบโอเพนซอร์สใน Adobe Premiere Pro บน Windows พิมพ์สิ่งที่อยากให้ตัดต่อในแชต แล้ว Claude จะทำให้บนไทม์ไลน์ของคุณ">
+<meta name="theme-color" content="#1d1026">
+<link rel="canonical" href="https://pzxe.github.io/vibe-editor/th/">
+<link rel="alternate" hreflang="en" href="https://pzxe.github.io/vibe-editor/">
+<link rel="alternate" hreflang="ar" href="https://pzxe.github.io/vibe-editor/ar/">
+<link rel="alternate" hreflang="bn" href="https://pzxe.github.io/vibe-editor/bn/">
+<link rel="alternate" hreflang="de" href="https://pzxe.github.io/vibe-editor/de/">
+<link rel="alternate" hreflang="es" href="https://pzxe.github.io/vibe-editor/es/">
+<link rel="alternate" hreflang="fa" href="https://pzxe.github.io/vibe-editor/fa/">
+<link rel="alternate" hreflang="fr" href="https://pzxe.github.io/vibe-editor/fr/">
+<link rel="alternate" hreflang="hi" href="https://pzxe.github.io/vibe-editor/hi/">
+<link rel="alternate" hreflang="id" href="https://pzxe.github.io/vibe-editor/id/">
+<link rel="alternate" hreflang="it" href="https://pzxe.github.io/vibe-editor/it/">
+<link rel="alternate" hreflang="ja" href="https://pzxe.github.io/vibe-editor/ja/">
+<link rel="alternate" hreflang="ko" href="https://pzxe.github.io/vibe-editor/ko/">
+<link rel="alternate" hreflang="nl" href="https://pzxe.github.io/vibe-editor/nl/">
+<link rel="alternate" hreflang="pl" href="https://pzxe.github.io/vibe-editor/pl/">
+<link rel="alternate" hreflang="pt" href="https://pzxe.github.io/vibe-editor/pt/">
+<link rel="alternate" hreflang="ru" href="https://pzxe.github.io/vibe-editor/ru/">
+<link rel="alternate" hreflang="th" href="https://pzxe.github.io/vibe-editor/th/">
+<link rel="alternate" hreflang="tr" href="https://pzxe.github.io/vibe-editor/tr/">
+<link rel="alternate" hreflang="ur" href="https://pzxe.github.io/vibe-editor/ur/">
+<link rel="alternate" hreflang="vi" href="https://pzxe.github.io/vibe-editor/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://pzxe.github.io/vibe-editor/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://pzxe.github.io/vibe-editor/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://pzxe.github.io/vibe-editor/">
+<link rel="icon" href="../img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pzxe.github.io/vibe-editor/th/">
+<meta property="og:title" content="Vibe Editor: ตัดต่อด้วย AI ฟรีใน Premiere Pro">
+<meta property="og:description" content="ผู้ช่วย AI ฟรีแบบโอเพนซอร์สใน Adobe Premiere Pro บน Windows พิมพ์สิ่งที่อยากให้ตัดต่อในแชต แล้ว Claude จะทำให้บนไทม์ไลน์ของคุณ">
+<meta property="og:image" content="https://pzxe.github.io/vibe-editor/img/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Written by scripts/site/build.mjs. Change the words in scripts/site/text/th.json. -->
+<a class="skip" href="#content">ข้ามไปที่เนื้อหา</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="../img/icon.png" width="36" height="36" alt="">Vibe Editor</a>
+  <nav><a href="#lab">ลองใช้</a><a href="#features">ฟีเจอร์</a><a href="#film">หนัง</a><a href="#install">ติดตั้ง</a><a href="#questions">คำถาม</a></nav>
+  <button class="lang" type="button" popovertarget="langs" aria-label="ภาษา"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M12 3a9 9 0 100 18 9 9 0 000-18zM3.5 9.5h17M3.5 14.5h17M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>ไทย</span></button>
+  <a class="btn star" href="https://github.com/pzxe/vibe-editor" aria-label="ให้ดาวบน GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg>ดาว</a>
+</div></header>
+<div id="langs" popover>
+  <div class="langs-head"><h2>ภาษา</h2><button type="button" popovertarget="langs" popovertargetaction="hide">ปิด</button></div>
+  <ul class="names"><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="../bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="../it/" lang="it" hreflang="it">Italiano</a></li><li><a href="../ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="../ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="../pt/" lang="pt" hreflang="pt">Português</a></li><li><a href="../ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="../th/" lang="th" hreflang="th" aria-current="page">ไทย</a></li><li><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="../ur/" lang="ur" hreflang="ur">اردو</a></li><li><a href="../vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul>
+</div>
+
+<main id="content">
+<div class="hero"><div class="wrap">
+  <h1><span class="no">Vibe coding?</span> <span>Nahhhh.<br>Vibe editing.</span></h1>
+  <p>Vibe Editor คือผู้ช่วย AI ฟรีใน Adobe Premiere Pro พิมพ์สิ่งที่อยากให้ตัดต่อในแชต แล้ว Claude จะทำให้บนไทม์ไลน์ของคุณ</p>
+  <div class="actions"><a class="btn main" href="https://github.com/pzxe/vibe-editor/releases/download/v0.3.0/VibeEditor-0.3.0-with-panel-setup.exe">ดาวน์โหลดสำหรับ Windows</a><a class="btn star" href="https://github.com/pzxe/vibe-editor" aria-label="ให้ดาวบน GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg>ให้ดาวบน GitHub</a></div>
+  <p class="facts">75 MB. Windows 10 หรือ 11, Premiere Pro 26.3 ขึ้นไป รุ่นเริ่มต้น: ทำงานกับสำเนาของโปรเจกต์</p>
+  <fieldset class="scenes"><legend>เปลี่ยนฉาก</legend>
+    <label class="pick"><input type="radio" name="scene" id="s-sunset" autocomplete="off" checked><i class="thumb sunset"></i><span>เนินเขายามอาทิตย์ตก</span></label>
+    <label class="pick"><input type="radio" name="scene" id="s-lake" autocomplete="off"><i class="thumb lake"></i><span>เช้าริมทะเลสาบ</span></label>
+    <label class="pick"><input type="radio" name="scene" id="s-night" autocomplete="off"><i class="thumb night"></i><span>สันเขายามค่ำคืน</span></label>
+  </fieldset>
+  <div class="screen"><video autoplay muted loop playsinline controls width="1440" height="780" poster="../img/window.webp" aria-label="ข้อความหนึ่งในแผง Vibe Editor ตัดสามคลิป ใส่ดิสโซลฟ์และชื่อเรื่อง แล้วผลลัพธ์เล่นใน Premiere Pro"><source src="../img/edit.mp4" type="video/mp4" media="(prefers-reduced-motion: no-preference)"></video></div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>เลิกคลิกซ้ำๆ สี่สิบรอบ</h2>
+  <p class="lead">ตัด ปิดช่องว่าง ซูม ใส่ชื่อเรื่อง แล้วทำซ้ำกับคลิปถัดไป บอกส่วนนี้แค่ครั้งเดียวก็พอ นี่คือคำขอจริงหนึ่งข้อและสิ่งที่ได้กลับมา</p>
+  <div class="story">
+    <div class="pic a1"><img src="../img/request.webp" width="750" height="320" loading="lazy" alt="คำขอในแชต และรายการการเปลี่ยนแปลงที่เสร็จแล้ว พร้อมปุ่มเลิกทำ"></div>
+    <div class="text t1"><h3>บอกเหมือนพูดกับผู้ช่วยตัดต่อ</h3><p>ไม่มีคำสั่งให้ต้องจำ Claude จะดูซีเควนซ์ที่คุณเปิดอยู่ก่อน แล้วบอกว่าทำอะไรไปบ้างทีละอย่าง</p></div>
+    <div class="text t2"><h3>ออกมาเป็นคลิป Premiere ธรรมดา</h3><p>สามคลิปที่ตัดเหลือสี่วินาที ครอสดิสโซลฟ์สองจุด และชื่อเรื่องที่เคลื่อนไหว ไม่มีอะไรถูกรวมเป็นวิดีโอสำเร็จรูป คุณจึงลาก ทริม และปรับความเร็วทุกอย่างเองได้</p></div>
+    <div class="pic a2"><img src="../img/timeline.webp" width="560" height="186" loading="lazy" alt="ไทม์ไลน์ Premiere ที่มีสามคลิป สองดิสโซลฟ์ และชื่อเรื่องบนแทร็กด้านบน"></div>
+    <div class="pic a3"><img src="../img/title.webp" width="1200" height="672" loading="lazy" alt="ชื่อเรื่อง Golden Hour ที่เสร็จแล้วเหนือภาพอาทิตย์ตกในหน้าต่างโปรแกรมมอนิเตอร์ของ Premiere"></div>
+    <div class="text t3"><h3>คุณยังเป็นคนตัดสินใจสุดท้าย</h3><p>ชื่อเรื่องเป็นข้อความของ Premiere แก้คำ ฟอนต์ หรือตำแหน่งเองได้ หรือบอก Claude ว่าตรงไหนดูไม่ใช่ แล้วให้แก้ให้</p></div>
+  </div>
+</div></section>
+
+<section class="lab" id="lab"><div class="wrap">
+  <h2>ลองกับไทม์ไลน์เล็กๆ นี้</h2>
+  <p class="lead">กดคำขอแล้วดูไทม์ไลน์เปลี่ยน กดซ้ำเพื่อเลิกทำ นี่เป็นภาพวาดที่ทำขึ้นสำหรับหน้านี้ ของจริงคือซีเควนซ์ของคุณเองใน Premiere</p>
+  <div class="bench">
+    <div class="asks">
+      <label class="say"><input type="checkbox" id="k-cut" autocomplete="off"><span>ตัดแต่ละคลิปเหลือ 4 วินาทีและปิดช่องว่าง</span><b class="do">ทำเลย</b><b class="un">เลิกทำ</b></label>
+      <label class="say"><input type="checkbox" id="k-zoom" autocomplete="off"><span>ซูมเข้าช้าๆ ทุกคลิป</span><b class="do">ทำเลย</b><b class="un">เลิกทำ</b></label>
+      <label class="say"><input type="checkbox" id="k-dissolve" autocomplete="off"><span>ครอสดิสโซลฟ์ทั้งสองรอยตัด</span><b class="do">ทำเลย</b><b class="un">เลิกทำ</b></label>
+      <label class="say"><input type="checkbox" id="k-title" autocomplete="off"><span>ชื่อเรื่องใหญ่หนึ่งชื่อบนแต่ละคลิป เด้งขึ้นมา</span><b class="do">ทำเลย</b><b class="un">เลิกทำ</b></label>
+      <label class="say"><input type="checkbox" id="k-music" autocomplete="off"><span>เพิ่มเพลงสงบๆ แล้วค่อยๆ เบาลงตอนท้าย</span><b class="do">ทำเลย</b><b class="un">เลิกทำ</b></label>
+    </div>
+    <div class="monitor" dir="ltr" aria-hidden="true">
+      <div class="shot n0"><i class="sunset"></i><strong>GOLDEN HOUR</strong></div>
+      <div class="shot n1"><i class="lake"></i><strong>STILLNESS</strong></div>
+      <div class="shot n2"><i class="night"></i><strong>NIGHTFALL</strong></div>
+    </div>
+    <div class="line" dir="ltr">
+      <div class="bar"><label class="hold"><input type="checkbox" id="k-hold" autocomplete="off"><span class="p1" dir="auto">หยุดชั่วคราว</span><span class="p2" dir="auto">เล่น</span></label><output><span class="l1" dir="auto">18 วินาที</span><span class="l2" dir="auto">12 วินาที</span></output></div>
+      <div class="tracks" aria-hidden="true">
+        <div class="ruler"><i>00:00</i><i>00:03</i><i>00:06</i><i>00:09</i><i>00:12</i><i>00:15</i></div>
+        <div class="track v2"><i><b>GOLDEN HOUR</b></i><i><b>STILLNESS</b></i><i><b>NIGHTFALL</b></i></div>
+        <div class="track v1"><i class="clip"><u class="sunset"></u></i><i class="clip"><u class="lake"></u></i><i class="clip"><u class="night"></u></i></div>
+        <div class="track a1"><i><b dir="auto">เพลง</b></i></div>
+        <div class="head"></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="can" id="features"><div class="wrap">
+  <h2>ขออะไรได้บ้าง</h2>
+  <p class="lead">เปิดแต่ละบรรทัดเพื่อดูรายละเอียดและตัวอย่าง จุดสีเขียวหมายความว่าทำงานได้แล้วใน Premiere Pro 26.5.1 ส่วนที่เหลือทดสอบบน Premiere จำลองเท่านั้นจนถึงตอนนี้</p>
+  <div class="picks">
+    <label class="pick"><input type="radio" name="filter" id="f-all" autocomplete="off" checked><span>ทั้งหมด</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-edit" autocomplete="off"><span>ตัดต่อ</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-text" autocomplete="off"><span>ข้อความ</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-sound" autocomplete="off"><span>เสียงและสื่อ</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-long" autocomplete="off"><span>งานบันทึกยาว</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-project" autocomplete="off"><span>ไฟล์และส่งออก</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-ok" autocomplete="off"><span>ใช้ได้ใน Premiere</span></label>
+  </div>
+  <div class="tools">
+    <details class="tool edit yes" open><summary><span><b>ดูก่อนแล้วค่อยตัดต่อ</b><small>ใช้ได้ใน Premiere</small></span></summary><div><p>Claude อ่านซีเควนซ์ที่คุณเปิดอยู่ ทั้งคลิป เวลา แทร็ก และข้อความ และยังดูเฟรมเดี่ยวของภาพที่ได้เพื่อตรวจงานของตัวเองได้ด้วย แต่ไม่ได้ดูวิดีโอที่เคลื่อนไหว และไม่ได้ยินเสียง</p><q class="ask">ในไทม์ไลน์ของฉันมีอะไรบ้าง และคุณจะเปลี่ยนอะไร</q></div></details>
+    <details class="tool edit yes"><summary><span><b>ตัดและแก้ไขทั่วไป</b><small>ใช้ได้ใน Premiere</small></span></summary><div><p>ตัดคลิปให้ได้ความยาว ย้ายและทริม ลบบางส่วนและปิดช่องว่าง ยังตัดตรงเพลย์เฮด ปิดและเปิดคลิป และเพิ่มมาร์กเกอร์กับแทร็กได้ด้วย การตัดและการปิดช่องว่างเป็นส่วนที่ใช้งานได้แล้วใน Premiere</p><q class="ask">ตัดแต่ละคลิปเหลือ 4 วินาทีและปิดช่องว่าง</q></div></details>
+    <details class="tool edit yes"><summary><span><b>ซูมและเฟด</b><small>ใช้ได้ใน Premiere</small></span></summary><div><p>ซูมเข้าช้าๆ ซูมกระแทก และเฟด ทำเป็นคีย์เฟรมธรรมดาใน Effect Controls คุณขยับแต่ละคีย์เฟรมเองได้</p><q class="ask">ซูมเข้าช้าๆ ที่คลิปแรก</q></div></details>
+    <details class="tool edit yes"><summary><span><b>ทรานสิชัน</b><small>ใช้ได้ใน Premiere</small></span></summary><div><p>ใส่ทรานสิชันที่รอยตัดของคุณ ครอสดิสโซลฟ์ใช้งานได้แล้วใน Premiere ส่วนทรานสิชันอื่นยังไม่เคยลองที่นั่น</p><q class="ask">ครอสดิสโซลฟ์ทุกรอยตัด ยาวครึ่งวินาที</q></div></details>
+    <details class="tool edit yes"><summary><span><b>เอฟเฟกต์</b><small>ใช้ได้ใน Premiere</small></span></summary><div><p>เพิ่มเอฟเฟกต์วิดีโอของ Premiere เอง เปลี่ยนค่าที่ตั้ง และทำให้เคลื่อนไหว เบลอและความสว่างใช้งานได้แล้วใน Premiere ปลั๊กอินที่คุณติดตั้งไว้ใช้ด้วยวิธีเดียวกัน</p><q class="ask">ทำให้ฉากกลางคืนดูเย็นและมืด</q></div></details>
+    <details class="tool text yes"><summary><span><b>ชื่อเรื่องและข้อความ</b><small>ใช้ได้ใน Premiere</small></span></summary><div><p>เขียนข้อความจริงของ Premiere พร้อมฟอนต์ ขนาด สี และตำแหน่ง ให้เด้งขึ้น เลื่อนขึ้น หรือเฟดเข้าก็ได้ คลิกที่ไทม์ไลน์แล้วแก้คำเหมือนข้อความที่คุณพิมพ์เอง</p><q class="ask">ใส่ชื่อเรื่องใหญ่บนคลิปแรกให้เด้งขึ้นมา</q></div></details>
+    <details class="tool text"><summary><span><b>คำบรรยายจากเสียงพูด</b><small>ทดสอบบนของจำลองเท่านั้น</small></span></summary><div><p>จดจำเสียงพูดบนคอมพิวเตอร์ของคุณเอง แล้วสร้างแทร็กคำบรรยาย หรือข้อความมีสไตล์ที่เคลื่อนไหว คุณแก้ชื่อและตัวเลขในแชตก่อนได้ การรู้จำเสียงพูดเป็นการดาวน์โหลดแยกขนาด 591 MB และคำบรรยายต้องใช้ Chrome หรือ Edge</p><q class="ask">เพิ่มคำบรรยาย ทีละคำใหญ่ๆ</q></div></details>
+    <details class="tool text"><summary><span><b>ไฟล์ซับไตเติล</b><small>ทดสอบบนของจำลองเท่านั้น</small></span></summary><div><p>บันทึกสิ่งที่พูดเป็นไฟล์ SRT พร้อมใช้กับ YouTube และอ่านไฟล์ SRT ที่คุณแนบมาได้ด้วย</p><q class="ask">บันทึกซับไตเติลเป็นไฟล์ SRT</q></div></details>
+    <details class="tool text"><summary><span><b>กราฟิกเคลื่อนไหว</b><small>ทดสอบบนของจำลองเท่านั้น</small></span></summary><div><p>ชื่อเรื่อง โลเวอร์เทิร์ด ตัวนับ ป้ายนีออน และรูปทรง 3D พื้นหลังโปร่งใส สิ่งเหล่านี้กลายเป็นคลิปสำเร็จรูปที่แก้ใน Premiere ไม่ได้ Claude จึงถามคุณก่อน</p><q class="ask">ทำป้ายนีออนที่เขียนว่า Open Late</q></div></details>
+    <details class="tool sound yes"><summary><span><b>รูปภาพ เสียง และวิดีโอ</b><small>ใช้ได้ใน Premiere</small></span></summary><div><p>ค้นหาไฟล์ที่มีสัญญาอนุญาตแบบเปิด วางลงบนไทม์ไลน์ และบอกว่าคุณต้องให้เครดิตอะไรบ้าง รูปภาพและเสียงมาจาก Openverse วิดีโอมาจาก Wikimedia Commons</p><q class="ask">หาภาพถ่ายดาวพฤหัสบดีของ NASA และเพลงสงบๆ</q></div></details>
+    <details class="tool sound"><summary><span><b>เสียงสะอาดขึ้น</b><small>ทดสอบบนของจำลองเท่านั้น</small></span></summary><div><p>ลดเสียงรบกวนพื้นหลังและปรับระดับเสียงให้สม่ำเสมอ ต้นฉบับยังอยู่บนไทม์ไลน์ในสถานะปิดอยู่ ควรฟังก่อนส่งออก เพราะ Claude ไม่ได้ยินว่าเสียงพูดทึบลงหรือไม่</p><q class="ask">ทำเสียงของคลิปนี้ให้สะอาด</q></div></details>
+    <details class="tool sound"><summary><span><b>มาร์กเกอร์จังหวะ</b><small>ทดสอบบนของจำลองเท่านั้น</small></span></summary><div><p>หาจังหวะและเสียงกระทันหันในงานบันทึก แล้ววางมาร์กเกอร์ไว้ที่แต่ละจุด เพื่อให้รอยตัดและกราฟิกตรงกับจังหวะเหล่านั้นได้</p><q class="ask">มาร์กจังหวะในเพลงนี้</q></div></details>
+    <details class="tool long"><summary><span><b>ตัดช่วงเงียบ</b><small>ทดสอบบนของจำลองเท่านั้น</small></span></summary><div><p>หาช่วงเงียบ ตัดออก และปิดช่องว่าง ถ้าใช้ร่วมกับการรู้จำเสียงพูด ก็หาจากสิ่งที่พูดได้ด้วย สำหรับงานบันทึกที่มีเสียงรบกวน แต่จะไม่ลบคำอย่าง “เอ่อ” ให้เอง</p><q class="ask">ตัดช่วงเงียบ มีเสียงรบกวนในพื้นหลัง</q></div></details>
+    <details class="tool long"><summary><span><b>บทของ YouTube</b><small>ทดสอบบนของจำลองเท่านั้น</small></span></summary><div><p>อ่านสิ่งที่พูดแล้วเขียนรายการบทสำหรับคำอธิบายวิดีโอ และเพิ่มมาร์กเกอร์ตรงจุดเดียวกันได้ด้วย</p><q class="ask">เขียนบทของ YouTube สำหรับวิดีโอนี้</q></div></details>
+    <details class="tool long"><summary><span><b>ช่วงเด็ด</b><small>ทดสอบบนของจำลองเท่านั้น</small></span></summary><div><p>ไล่ดูงานบันทึกยาวๆ แล้วมาร์กช่วงที่น่าเก็บที่สุด พร้อมโน้ตว่าเลือกแต่ละช่วงเพราะอะไร</p><q class="ask">หาสามช่วงที่ดีที่สุดในบทสัมภาษณ์นี้</q></div></details>
+    <details class="tool project yes"><summary><span><b>ส่งออก</b><small>ใช้ได้ใน Premiere</small></span></summary><div><p>ส่งออกซีเควนซ์ของคุณเป็นวิดีโอ H.264 ไฟล์จะแสดงในแชต พร้อมปุ่มที่เปิดไปยังโฟลเดอร์ของมัน</p><q class="ask">ส่งออกซีเควนซ์นี้สำหรับ YouTube</q></div></details>
+    <details class="tool project"><summary><span><b>จัดระเบียบโปรเจกต์</b><small>ทดสอบบนของจำลองเท่านั้น</small></span></summary><div><p>สร้างบินและซีเควนซ์ คัดลอกซีเควนซ์ก่อนแก้ครั้งใหญ่ นำเข้าไฟล์ และตั้งชื่อคลิปให้ชัดเจน</p><q class="ask">ใส่เพลงและรูปภาพไว้ในบินของตัวเอง</q></div></details>
+    <details class="tool project"><summary><span><b>เอกสารและไฟล์</b><small>ทดสอบบนของจำลองเท่านั้น</small></span></summary><div><p>อ่านและสร้างไฟล์ Word, Excel, PDF และ ZIP รวมถึงรูปภาพ วิดีโอ และเสียง แนบบทแล้วขอให้ตัดตามบทได้ ต้นฉบับของคุณจะไม่ถูกแก้ไข</p><q class="ask">เขียนบทเป็นไฟล์ Word</q></div></details>
+  </div>
+</div></section>
+
+<section class="panel"><div class="wrap">
+  <h2>แผงเดียว อยู่ข้างไทม์ไลน์ของคุณ</h2>
+  <p class="lead">Vibe Editor เปิดอยู่ใน Premiere เหมือนแผงอื่นๆ กดหน้าเพื่อดู</p>
+  <div class="tour">
+    <div class="tabs">
+      <label class="tab"><input type="radio" name="panel" id="p-chat" autocomplete="off" checked><b>แชต</b><span>เขียนเป็นภาษาไหนก็ได้ แนบรูปภาพ เสียง วิดีโอ หรือเอกสารด้วยปุ่มบวก ทุกการเปลี่ยนแปลงจะแสดงในแชตพร้อมปุ่มเลิกทำของตัวเอง</span></label>
+      <label class="tab"><input type="radio" name="panel" id="p-plugins" autocomplete="off"><b>ปลั๊กอิน</b><span>ปลั๊กอินและชุดฟรี 55 รายการจากผู้สร้างคนอื่น พร้อมชื่อผู้สร้างและสัญญาอนุญาต กดติดตั้งแล้วไฟล์จะไปอยู่ที่ที่ Premiere มองหา</span></label>
+      <label class="tab"><input type="radio" name="panel" id="p-settings" autocomplete="off"><b>การตั้งค่า</b><span>เลือกภาษา ขอให้อนุมัติทุกการเปลี่ยนแปลง และเปิดหรือปิดแต่ละเวิร์กโฟลว์ คุณปิดส่วนของ Premiere ที่ Adobe ไม่ได้บันทึกเป็นเอกสารได้ด้วย</span></label>
+      <label class="tab"><input type="radio" name="panel" id="p-about" autocomplete="off"><b>เกี่ยวกับ</b><span>เวอร์ชัน หน้าโครงการ และปุ่มสำหรับส่งข้อเสนอแนะหรือรายงานปัญหา</span></label>
+    </div>
+    <div class="views">
+      <img class="v-chat" src="../img/panel-chat.webp" width="870" height="664" loading="lazy" alt="แชต">
+      <img class="v-plugins" src="../img/panel-plugins.webp" width="870" height="664" loading="lazy" alt="ปลั๊กอิน">
+      <img class="v-settings" src="../img/panel-settings.webp" width="870" height="664" loading="lazy" alt="การตั้งค่า">
+      <img class="v-about" src="../img/panel-about.webp" width="870" height="664" loading="lazy" alt="เกี่ยวกับ">
+    </div>
+  </div>
+</div></section>
+
+<section class="film" id="film"><div class="wrap">
+  <h2>หนัง 45 วินาทีจากสามข้อความ</h2>
+  <p class="lead">ข้อความแรกขอสารคดีเรื่อง Voyager Claude เขียนบท หารูปภาพและเพลง แล้วสร้างซีเควนซ์ อีกสองข้อความช่วยแก้การจัดเฟรม</p>
+  <div class="screen"><video controls playsinline preload="none" width="1920" height="1080" poster="../img/voyager.webp" aria-label="Voyager"><source src="../img/voyager.mp4" type="video/mp4"></video></div>
+  <p class="credit">รูปภาพโดย NASA, Kevin M. Gill, Justin Cowart และคนอื่นๆ บางส่วนภายใต้ CC BY 2.0 ครอปและซูมแล้ว เพลงโดย bainmack, CC0 <a href="https://github.com/pzxe/vibe-editor/blob/main/assets/demo/CREDITS.md">แหล่งที่มาและสัญญาอนุญาตทั้งหมด</a></p>
+</div></section>
+
+<section class="can plug"><div class="wrap">
+  <h2>ปลั๊กอินฟรี 55 รายการจากผู้สร้างคนอื่น</h2>
+  <p class="lead">เลือกประเภทเพื่อดูชื่อ แต่ละรายการลิงก์ไปหาผู้สร้าง เรายังไม่ได้ทดสอบทีละตัวใน Premiere</p>
+  <div class="picks">
+    <label class="pick"><input type="radio" name="plug" id="g-editing" autocomplete="off" checked><em>13</em><span>ตัดต่อและคำบรรยาย</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-effects" autocomplete="off"><em>4</em><span>เอฟเฟกต์วิดีโอ</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-sound" autocomplete="off"><em>13</em><span>เสียง</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-overlays" autocomplete="off"><em>14</em><span>โอเวอร์เลย์</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-looks" autocomplete="off"><em>5</em><span>โทนสี</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-sfx" autocomplete="off"><em>6</em><span>เสียงเอฟเฟกต์</span></label>
+  </div>
+  <div class="shelves">
+    <ul class="shelf editing"><li><a href="https://github.com/fayewave/OpenCurve"><b dir="ltr">OpenCurve</b><small>โดย <bdi>Faye</bdi></small></a></li><li><a href="https://github.com/eusouored/dynamic-cut"><b dir="ltr">Dynamic Cut</b><small>โดย <bdi>Dynamic</bdi></small></a></li><li><a href="https://github.com/kimichenn/file-order-randomizer"><b dir="ltr">File Order Randomizer</b><small>โดย <bdi>Kimi Chen</bdi></small></a></li><li><a href="https://github.com/wabimochi/2dActorTools"><b dir="ltr">2dActorTools</b><small>โดย <bdi>wabimochi</bdi></small></a></li><li><a href="https://github.com/Kuredew/adobe-discord-rpc"><b dir="ltr">Discord status</b><small>โดย <bdi>Kuredew</bdi></small></a></li><li><a href="https://github.com/tmoroney/auto-subs"><b dir="ltr">AutoSubs</b><small>โดย <bdi>Tom Moroney</bdi></small></a></li><li><a href="https://github.com/SysAdminDoc/OpenCut"><b dir="ltr">OpenCut</b><small>โดย <bdi>SysAdminDoc</bdi></small></a></li><li><a href="https://github.com/Bulka0a/VoidCutter"><b dir="ltr">VoidCutter</b><small>โดย <bdi>Bulka0a</bdi></small></a></li><li><a href="https://github.com/theakilvijay/premiere-auto-import"><b dir="ltr">Auto Import</b><small>โดย <bdi>theakilvijay</bdi></small></a></li><li><a href="https://github.com/hughminhphan/premiere-folder-watch"><b dir="ltr">Folder Watch</b><small>โดย <bdi>hughminhphan</bdi></small></a></li><li><a href="https://github.com/eusouored/dynamic-anchor"><b dir="ltr">Dynamic Anchor</b><small>โดย <bdi>Dynamic</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">DAEDAL panels</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://github.com/eryukselaskar/premiere-tr-plugin"><b dir="ltr">TR Altyazı</b><small>โดย <bdi>eryukselaskar</bdi></small></a></li></ul>
+    <ul class="shelf effects"><li><a href="https://gyroflow.xyz"><b dir="ltr">Gyroflow</b><small>โดย <bdi>Gyroflow</bdi></small></a></li><li><a href="https://ntsc.rs"><b dir="ltr">ntsc-rs</b><small>โดย <bdi>valadaptive</bdi></small></a></li><li><a href="https://github.com/lukaszomasta/Flomfy_Denoise_OFX"><b dir="ltr">Flomfy Denoise</b><small>โดย <bdi>lukaszomasta</bdi></small></a></li><li><a href="https://github.com/Kemerd/OpenOSV"><b dir="ltr">OpenOSV</b><small>โดย <bdi>Kemerd</bdi></small></a></li></ul>
+    <ul class="shelf sound"><li><a href="https://github.com/werman/noise-suppression-for-voice"><b dir="ltr">RNNoise</b><small>โดย <bdi>werman</bdi></small></a></li><li><a href="https://github.com/lucianodato/noise-repellent"><b dir="ltr">Noise Repellent</b><small>โดย <bdi>lucianodato</bdi></small></a></li><li><a href="https://github.com/ZL-Audio/ZLEqualizer"><b dir="ltr">ZL Equalizer 2</b><small>โดย <bdi>ZL Audio</bdi></small></a></li><li><a href="https://github.com/ZL-Audio/ZLCompressor"><b dir="ltr">ZL Compressor</b><small>โดย <bdi>ZL Audio</bdi></small></a></li><li><a href="https://github.com/ZL-Audio/ZLSplitter"><b dir="ltr">ZL Splitter</b><small>โดย <bdi>ZL Audio</bdi></small></a></li><li><a href="https://github.com/michaelwillis/dragonfly-reverb"><b dir="ltr">Dragonfly Reverb</b><small>โดย <bdi>Michael Willis</bdi></small></a></li><li><a href="https://surge-synthesizer.github.io"><b dir="ltr">Surge XT Effects</b><small>โดย <bdi>Surge Synth Team</bdi></small></a></li><li><a href="https://github.com/jerryuhoo/Fire"><b dir="ltr">Fire</b><small>โดย <bdi>jerryuhoo</bdi></small></a></li><li><a href="https://github.com/mzuther/Squeezer"><b dir="ltr">Squeezer</b><small>โดย <bdi>Martin Zuther</bdi></small></a></li><li><a href="https://github.com/mzuther/K-Meter"><b dir="ltr">K-Meter</b><small>โดย <bdi>Martin Zuther</bdi></small></a></li><li><a href="https://github.com/igorski/transformant"><b dir="ltr">Transformant</b><small>โดย <bdi>Igor Zinken</bdi></small></a></li><li><a href="https://github.com/igorski/homecorrupter"><b dir="ltr">Homecorrupter</b><small>โดย <bdi>Igor Zinken</bdi></small></a></li><li><a href="https://github.com/igorski/regrader"><b dir="ltr">Regrader</b><small>โดย <bdi>Igor Zinken</bdi></small></a></li></ul>
+    <ul class="shelf overlays"><li><a href="https://github.com/Alex25820/Universal-Timer"><b dir="ltr">Universal Timer</b><small>โดย <bdi>Alex25820</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film grain</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film grain, more kinds</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Light leaks and burns</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film burns</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Optical flares</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Bokeh and particles</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Analog distortion</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film damage</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film frames</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Camera overlays</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Split screens</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Letterbox and safe guides</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Countdowns and slates</b><small>โดย <bdi>DAEDAL</bdi></small></a></li></ul>
+    <ul class="shelf looks"><li><a href="https://daedal.art"><b dir="ltr">Cinematic looks</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film and mono looks</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Clean commercial looks</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Travel looks</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Wedding looks</b><small>โดย <bdi>DAEDAL</bdi></small></a></li></ul>
+    <ul class="shelf sfx"><li><a href="https://daedal.art"><b dir="ltr">Transition sounds</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Whoosh library</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Cinematic impacts</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Risers and tension</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Trailer sounds</b><small>โดย <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Interface sounds</b><small>โดย <bdi>DAEDAL</bdi></small></a></li></ul>
+  </div>
+  <p class="fine"><a href="https://github.com/pzxe/vibe-editor/blob/main/docs/PLUGIN_CREDITS.md">ผู้สร้างและสัญญาอนุญาตทั้งหมด</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>คุณเป็นคนตัดสินว่าอะไรเปลี่ยน</h2>
+  <div class="rules">
+    <div><h3>การแก้ไขทั่วไปทำทันที</h3><p>การย้าย ทริม ข้อความ เอฟเฟกต์ และมาร์กเกอร์ทำได้ทันที สำเนาของซีเควนซ์จะถูกบันทึกไว้ในโปรเจกต์ของคุณก่อน</p></div>
+    <div><h3>การลบต้องรอคุณตอบตกลง</h3><p>ก่อนลบคลิป จะมีการ์ดแสดงขั้นตอนพร้อมปุ่มทำเลยและยกเลิก คุณขอให้ขึ้นการ์ดแบบเดียวกันก่อนทุกการเปลี่ยนแปลงได้ด้วย</p></div>
+    <div><h3>ย้อนกลับได้จากแชต</h3><p>เลิกทำจะคืนการเปลี่ยนแปลงทีละขั้น หลังจากตัดแล้ว กู้คืนจะนำสำเนาที่บันทึกไว้กลับมา Ctrl+Z ของ Premiere เองก็ใช้ได้</p></div>
+    <div><h3>ถ้ามีอะไรพลาด จะบอกคุณ</h3><p>ถ้า Premiere ปฏิเสธขั้นตอนหนึ่งหรือหยุดตอบสนอง แชตจะบอกว่าขั้นตอนไหนทำไปแล้วและขั้นตอนไหนยังไม่ได้ทำ</p></div>
+  </div>
+  <h2 class="second">อะไรอยู่ที่นี่ และอะไรส่งออกไป</h2>
+  <div class="where">
+    <div class="stay"><h3>อยู่บนคอมพิวเตอร์ของคุณ</h3><ul><li>ไฟล์วิดีโอและเสียงของคุณ</li><li>การรู้จำเสียงพูด การตัดช่วงเงียบ และการทำเสียงให้สะอาด</li><li>แชต การตั้งค่า และประวัติการเปลี่ยนแปลงของคุณ</li><li>API key ของคุณ เก็บแบบเข้ารหัส</li></ul></div>
+    <div class="go"><h3>ส่งไปที่ Anthropic</h3><ul><li>สิ่งที่คุณเขียนและแนบในแชต</li><li>รายละเอียดไทม์ไลน์ที่ Claude อ่าน</li><li>เฟรมเดี่ยวที่ดู</li><li>ข้อความของสิ่งที่พูด เมื่อมันอ่าน</li></ul></div>
+    <div class="web"><h3>ใช้อินเทอร์เน็ตเมื่อคุณสั่ง</h3><ul><li>ค้นหารูปภาพ เสียง และวิดีโอ</li><li>เปิดลิงก์ที่คุณวาง</li><li>ดาวน์โหลดปลั๊กอินหรือตัวรู้จำเสียงพูด</li></ul></div>
+  </div>
+  <p class="lead">Vibe Editor ไม่มีบัญชีและไม่ส่งสถิติการใช้งาน</p>
+</div></section>
+
+<section class="install" id="install"><div class="wrap">
+  <h2>ติดตั้ง Vibe Editor ในห้าขั้นตอน</h2>
+  <p class="lead">ติดตั้งเฉพาะบัญชี Windows ของคุณ และไม่เปลี่ยนโปรเจกต์ Premiere ของคุณ</p>
+  <div class="cols">
+    <div>
+      <ol class="steps">
+        <li><span>ดาวน์โหลดไฟล์ติดตั้งแล้วเปิดขึ้นมา</span></li>
+        <li><span>ถ้า Windows แสดงคำเตือนสีน้ำเงิน ให้กด <b>ข้อมูลเพิ่มเติม</b> แล้วกด <b>เรียกใช้อยู่ดี</b> ตัวติดตั้งยังไม่ได้ลงนามดิจิทัล</span></li>
+        <li><span>ปล่อยช่อง <b>Add the panel to Premiere Pro</b> ไว้ตามเดิมแล้วติดตั้งให้เสร็จ</span></li>
+        <li><span>เปิด Premiere ใหม่ เปิดสำเนาของโปรเจกต์ แล้วเลือก <b dir="ltr">Window &gt; Extensions &gt; Vibe Editor</b></span></li>
+        <li><span>กดปุ่ม Claude ที่ด้านบนของแผง วาง API key ของคุณ แล้วเขียนคำขอแรก</span></li>
+      </ol>
+      <a class="btn" href="https://github.com/pzxe/vibe-editor/releases/download/v0.3.0/VibeEditor-0.3.0-with-panel-setup.exe">ดาวน์โหลดสำหรับ Windows</a>
+      <p class="fine"><a href="https://github.com/pzxe/vibe-editor/releases/latest">ไฟล์ทั้งหมดและค่าตรวจสอบ</a></p>
+    </div>
+    <div class="pic"><img src="../img/desktop-th.webp" width="599" height="557" loading="lazy" alt="หน้าต่างแอปเดสก์ท็อปของ Vibe Editor แสดงว่าอะไรพร้อมแล้วและเริ่มต้นอย่างไร"></div>
+  </div>
+  <h3>สิ่งที่ต้องมี</h3>
+  <dl class="need">
+    <div><dt>Windows</dt><dd>10 หรือ 11, 64 บิต</dd></div>
+    <div><dt>Premiere Pro</dt><dd>26.3 ขึ้นไป</dd></div>
+    <div><dt>Claude</dt><dd>API key ของ Anthropic ของคุณเอง Anthropic จะคิดค่าใช้จ่ายตามที่คุณใช้</dd></div>
+    <div><dt>สำหรับคำบรรยายและกราฟิก</dt><dd>Chrome หรือ Edge</dd></div>
+    <div><dt>สำหรับการรู้จำเสียงพูด</dt><dd>ดาวน์โหลดครั้งเดียว 591 MB จากการตั้งค่า</dd></div>
+  </dl>
+</div></section>
+
+<section class="ask-us" id="questions"><div class="wrap cols">
+  <h2>คำถามก่อนดาวน์โหลด</h2>
+  <div>
+    <details name="faq"><summary><span>ฟรีจริงไหม</span></summary><p>จริง Vibe Editor ไม่มีค่าใช้จ่ายและไม่มีบัญชี Anthropic จะคิดค่าใช้จ่ายตามที่คุณใช้ผ่าน API key ของคุณ จำนวนเงินขึ้นอยู่กับโมเดล Claude ที่คุณเลือกและปริมาณที่ขอ</p></details>
+    <details name="faq"><summary><span>เสร็จสมบูรณ์แค่ไหน</span></summary><p>เป็นรุ่นเริ่มต้น ฟีเจอร์ที่มีจุดสีเขียวและหนัง ทำใน Premiere ด้วยรุ่นพัฒนาที่ Claude ตอบผ่าน Claude Code รุ่นที่ดาวน์โหลดใช้ API key ของคุณสำหรับแชต และส่วนนั้นยังไม่เคยลองใน Premiere โปรดทำงานกับสำเนาของโปรเจกต์</p></details>
+    <details name="faq"><summary><span>อะไรที่ยังใช้ไม่ได้</span></summary><p>คำเดียวที่มีสีของตัวเองในชื่อเรื่องไม่แสดงใน Premiere และคำบรรยายสองสไตล์ต้องพึ่งสิ่งนี้ ยังไม่มีมาสก์เคลื่อนไหว วงล้อสี หรือซีเควนซ์ซ้อน และยังเริ่มการถอดเสียงของ Premiere เองไม่ได้</p></details>
+    <details name="faq"><summary><span>จะทำโปรเจกต์ฉันพังไหม</span></summary><p>บันทึกสำเนาของซีเควนซ์ก่อนทุกการเปลี่ยนแปลง และคุณเลิกทำจากแชตได้ แต่ยังเป็นซอฟต์แวร์รุ่นแรกๆ จึงควรเก็บสำเนาของไฟล์โปรเจกต์ไว้ด้วย</p></details>
+    <details name="faq"><summary><span>ต้องตัดต่อเป็นไหม</span></summary><p>เริ่มต้นได้ด้วยการอธิบายผลลัพธ์ที่อยากได้ การรู้จัก Premiere ช่วยเมื่ออยากปรับละเอียด เพราะทุกอย่างออกมาเป็นคลิป ข้อความ และคีย์เฟรมธรรมดา</p></details>
+    <details name="faq"><summary><span>อัปเดต Premiere แล้วจะพังไหม</span></summary><p>พังได้บางส่วน การทำงานบางอย่างใช้ส่วนของ Premiere ที่ Adobe ไม่ได้บันทึกเป็นเอกสาร คุณปิดส่วนนั้นได้ในการตั้งค่า</p></details>
+    <details name="faq"><summary><span>ใช้บน Mac หรือโปรแกรมตัดต่ออื่นได้ไหม</span></summary><p>ไม่ได้ สร้างมาสำหรับ Adobe Premiere Pro บน Windows เท่านั้น</p></details>
+    <details name="faq"><summary><span>ถอนการติดตั้งอย่างไร</span></summary><p>เปิดการตั้งค่า Windows เลือกแอป หา Vibe Editor แล้วถอนการติดตั้ง โปรแกรมจะถามว่าจะลบแชตและการตั้งค่าของคุณด้วยหรือไม่</p></details>
+  </div>
+</div></section>
+
+<section class="world"><div class="wrap">
+  <h2>ใช้ได้ 22 ภาษา</h2>
+  <p class="lead">แผง แอปเดสก์ท็อป และเว็บไซต์นี้มีครบทุกภาษา และคุณแชตเป็นภาษาไหนก็ได้ คำแปลส่วนใหญ่ทำโดย AI ถ้าพบข้อผิดพลาด ช่วยแก้ให้ด้วย <a href="https://github.com/pzxe/vibe-editor/blob/main/docs/TRANSLATING.md">แก้คำแปล</a></p>
+  <ul class="names big"><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="../bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="../it/" lang="it" hreflang="it">Italiano</a></li><li><a href="../ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="../ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="../pt/" lang="pt" hreflang="pt">Português</a></li><li><a href="../ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="../th/" lang="th" hreflang="th" aria-current="page">ไทย</a></li><li><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="../ur/" lang="ur" hreflang="ur">اردو</a></li><li><a href="../vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul>
+</div></section>
+
+<section class="join"><div class="wrap">
+  <h2>มาสร้างไปด้วยกัน</h2>
+  <p>โค้ดเปิดภายใต้ Apache-2.0 และทุกคนยินดีต้อนรับ ไม่ว่าจะเขียนโค้ดหรือแค่ตัดต่อ ดาวหนึ่งดวงช่วยให้คนตัดต่อคนอื่นหาเจอ</p>
+  <div class="actions"><a class="btn main" href="https://github.com/pzxe/vibe-editor" aria-label="ให้ดาวบน GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg>ให้ดาวบน GitHub</a><a class="btn star" href="https://github.com/pzxe/vibe-editor/blob/main/CONTRIBUTING.md">ดูวิธีช่วย</a></div>
+  <ul class="ways">
+    <li><a href="https://github.com/pzxe/vibe-editor/issues"><b>คุณตัดต่อใน Premiere</b><span>ลองกับสำเนาของโปรเจกต์แล้วบอกเราว่าอะไรพัง</span></a></li>
+    <li><a href="https://github.com/pzxe/vibe-editor/issues/new"><b>คุณมีไอเดีย</b><span>เขียนไว้ ประโยคเดียวก็พอ</span></a></li>
+    <li><a href="https://github.com/pzxe/vibe-editor/blob/main/docs/TRANSLATING.md"><b>คุณพูดอีกภาษาหนึ่ง</b><span>แก้คำแปลที่ AI ทำไว้</span></a></li>
+    <li><a href="https://github.com/pzxe/vibe-editor/blob/main/docs/REAL_PREMIERE_CHECKLIST.md"><b>คุณเขียนโค้ด</b><span>เลือกสักอย่างจากรายการสิ่งที่ยังต้องทดสอบ</span></a></li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <nav><a href="https://github.com/pzxe/vibe-editor">โค้ดบน GitHub</a><a href="https://github.com/pzxe/vibe-editor/issues">รายงานปัญหา</a><a href="https://github.com/pzxe/vibe-editor/blob/main/CHANGELOG.md">มีอะไรเปลี่ยนบ้าง</a><a href="https://github.com/pzxe/vibe-editor/blob/main/docs/PLUGIN_CREDITS.md">ผู้สร้างปลั๊กอิน</a><a href="https://github.com/pzxe/vibe-editor/blob/main/LICENSE">สัญญาอนุญาต</a></nav>
+  <p>Vibe Editor เป็นโปรเจกต์อิสระ ไม่ได้สร้างหรือรับรองโดย Adobe หรือ Anthropic Adobe และ Premiere Pro เป็นเครื่องหมายการค้าของ Adobe Claude เป็นเครื่องหมายการค้าของ Anthropic ฟอนต์: IBM Plex Sans Arabic, SIL Open Font License</p>
+</div></footer>
+</body>
+</html>

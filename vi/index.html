@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibe Editor: dựng video bằng AI miễn phí ngay trong Premiere Pro</title>
+<meta name="description" content="Trợ lý AI miễn phí, mã nguồn mở, nằm ngay trong Adobe Premiere Pro trên Windows. Nói bản dựng bạn muốn trong khung chat và Claude làm nó trên timeline của bạn.">
+<meta name="theme-color" content="#1d1026">
+<link rel="canonical" href="https://pzxe.github.io/vibe-editor/vi/">
+<link rel="alternate" hreflang="en" href="https://pzxe.github.io/vibe-editor/">
+<link rel="alternate" hreflang="ar" href="https://pzxe.github.io/vibe-editor/ar/">
+<link rel="alternate" hreflang="bn" href="https://pzxe.github.io/vibe-editor/bn/">
+<link rel="alternate" hreflang="de" href="https://pzxe.github.io/vibe-editor/de/">
+<link rel="alternate" hreflang="es" href="https://pzxe.github.io/vibe-editor/es/">
+<link rel="alternate" hreflang="fa" href="https://pzxe.github.io/vibe-editor/fa/">
+<link rel="alternate" hreflang="fr" href="https://pzxe.github.io/vibe-editor/fr/">
+<link rel="alternate" hreflang="hi" href="https://pzxe.github.io/vibe-editor/hi/">
+<link rel="alternate" hreflang="id" href="https://pzxe.github.io/vibe-editor/id/">
+<link rel="alternate" hreflang="it" href="https://pzxe.github.io/vibe-editor/it/">
+<link rel="alternate" hreflang="ja" href="https://pzxe.github.io/vibe-editor/ja/">
+<link rel="alternate" hreflang="ko" href="https://pzxe.github.io/vibe-editor/ko/">
+<link rel="alternate" hreflang="nl" href="https://pzxe.github.io/vibe-editor/nl/">
+<link rel="alternate" hreflang="pl" href="https://pzxe.github.io/vibe-editor/pl/">
+<link rel="alternate" hreflang="pt" href="https://pzxe.github.io/vibe-editor/pt/">
+<link rel="alternate" hreflang="ru" href="https://pzxe.github.io/vibe-editor/ru/">
+<link rel="alternate" hreflang="th" href="https://pzxe.github.io/vibe-editor/th/">
+<link rel="alternate" hreflang="tr" href="https://pzxe.github.io/vibe-editor/tr/">
+<link rel="alternate" hreflang="ur" href="https://pzxe.github.io/vibe-editor/ur/">
+<link rel="alternate" hreflang="vi" href="https://pzxe.github.io/vibe-editor/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://pzxe.github.io/vibe-editor/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://pzxe.github.io/vibe-editor/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://pzxe.github.io/vibe-editor/">
+<link rel="icon" href="../img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pzxe.github.io/vibe-editor/vi/">
+<meta property="og:title" content="Vibe Editor: dựng video bằng AI miễn phí ngay trong Premiere Pro">
+<meta property="og:description" content="Trợ lý AI miễn phí, mã nguồn mở, nằm ngay trong Adobe Premiere Pro trên Windows. Nói bản dựng bạn muốn trong khung chat và Claude làm nó trên timeline của bạn.">
+<meta property="og:image" content="https://pzxe.github.io/vibe-editor/img/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Written by scripts/site/build.mjs. Change the words in scripts/site/text/vi.json. -->
+<a class="skip" href="#content">Chuyển đến nội dung</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="../img/icon.png" width="36" height="36" alt="">Vibe Editor</a>
+  <nav><a href="#lab">Dùng thử</a><a href="#features">Tính năng</a><a href="#film">Phim</a><a href="#install">Cài đặt</a><a href="#questions">Hỏi đáp</a></nav>
+  <button class="lang" type="button" popovertarget="langs" aria-label="Ngôn ngữ"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M12 3a9 9 0 100 18 9 9 0 000-18zM3.5 9.5h17M3.5 14.5h17M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>Tiếng Việt</span></button>
+  <a class="btn star" href="https://github.com/pzxe/vibe-editor" aria-label="Gắn sao trên GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg>Sao</a>
+</div></header>
+<div id="langs" popover>
+  <div class="langs-head"><h2>Ngôn ngữ</h2><button type="button" popovertarget="langs" popovertargetaction="hide">Đóng</button></div>
+  <ul class="names"><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="../bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="../it/" lang="it" hreflang="it">Italiano</a></li><li><a href="../ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="../ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="../pt/" lang="pt" hreflang="pt">Português</a></li><li><a href="../ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="../th/" lang="th" hreflang="th">ไทย</a></li><li><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="../ur/" lang="ur" hreflang="ur">اردو</a></li><li><a href="../vi/" lang="vi" hreflang="vi" aria-current="page">Tiếng Việt</a></li><li><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul>
+</div>
+
+<main id="content">
+<div class="hero"><div class="wrap">
+  <h1><span class="no">Vibe coding?</span> <span>Nahhhh.<br>Vibe editing.</span></h1>
+  <p>Vibe Editor là trợ lý AI miễn phí nằm ngay trong Adobe Premiere Pro. Nói bản dựng bạn muốn trong khung chat, và Claude làm nó trên timeline của bạn.</p>
+  <div class="actions"><a class="btn main" href="https://github.com/pzxe/vibe-editor/releases/download/v0.3.0/VibeEditor-0.3.0-with-panel-setup.exe">Tải về cho Windows</a><a class="btn star" href="https://github.com/pzxe/vibe-editor" aria-label="Gắn sao trên GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg>Gắn sao trên GitHub</a></div>
+  <p class="facts">75 MB. Windows 10 hoặc 11, Premiere Pro 26.3 trở lên. Bản thử sớm: hãy làm việc trên bản sao dự án của bạn.</p>
+  <fieldset class="scenes"><legend>Đổi cảnh</legend>
+    <label class="pick"><input type="radio" name="scene" id="s-sunset" autocomplete="off" checked><i class="thumb sunset"></i><span>Đồi hoàng hôn</span></label>
+    <label class="pick"><input type="radio" name="scene" id="s-lake" autocomplete="off"><i class="thumb lake"></i><span>Buổi sáng bên hồ</span></label>
+    <label class="pick"><input type="radio" name="scene" id="s-night" autocomplete="off"><i class="thumb night"></i><span>Dải núi ban đêm</span></label>
+  </fieldset>
+  <div class="screen"><video autoplay muted loop playsinline controls width="1440" height="780" poster="../img/window.webp" aria-label="Một tin nhắn trong bảng Vibe Editor cắt ba clip, thêm chuyển cảnh hòa tan và tiêu đề, rồi kết quả được phát trong Premiere Pro"><source src="../img/edit.mp4" type="video/mp4" media="(prefers-reduced-motion: no-preference)"></video></div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>Đừng bấm đi bấm lại một thao tác bốn mươi lần nữa</h2>
+  <p class="lead">Cắt, đóng khoảng trống, zoom, thêm tiêu đề, rồi lại làm lại ở clip kế tiếp. Chỉ cần nói phần đó một lần. Đây là một yêu cầu thật và những gì nhận lại.</p>
+  <div class="story">
+    <div class="pic a1"><img src="../img/request.webp" width="750" height="320" loading="lazy" alt="Yêu cầu trong khung chat và danh sách các thay đổi đã xong, mỗi thay đổi có nút Hoàn tác"></div>
+    <div class="text t1"><h3>Cứ nói như với một trợ lý dựng phim</h3><p>Không có lệnh nào phải học. Claude xem sequence đang mở của bạn trước, rồi kể lại từng việc nó đã làm.</p></div>
+    <div class="text t2"><h3>Kết quả là các clip Premiere bình thường</h3><p>Ba clip được cắt còn bốn giây, hai chuyển cảnh hòa tan và các tiêu đề chuyển động. Không có gì bị ép thành một video hoàn chỉnh, nên bạn có thể tự kéo, cắt gọn và đổi tốc độ tất cả.</p></div>
+    <div class="pic a2"><img src="../img/timeline.webp" width="560" height="186" loading="lazy" alt="Timeline Premiere với ba clip, hai chuyển cảnh hòa tan và các tiêu đề ở những track phía trên"></div>
+    <div class="pic a3"><img src="../img/title.webp" width="1200" height="672" loading="lazy" alt="Tiêu đề Golden Hour đã hoàn thiện trên cảnh hoàng hôn trong khung xem chương trình của Premiere"></div>
+    <div class="text t3"><h3>Quyết định cuối cùng vẫn là của bạn</h3><p>Tiêu đề là chữ của Premiere. Hãy tự sửa một từ, phông chữ hay vị trí, hoặc nói với Claude điều gì chưa ổn và để nó sửa.</p></div>
+  </div>
+</div></section>
+
+<section class="lab" id="lab"><div class="wrap">
+  <h2>Thử trên timeline nhỏ này</h2>
+  <p class="lead">Bấm một yêu cầu và xem timeline thay đổi. Bấm lần nữa để hoàn tác. Đây là hình vẽ làm riêng cho trang này; thứ thật là sequence của chính bạn trong Premiere.</p>
+  <div class="bench">
+    <div class="asks">
+      <label class="say"><input type="checkbox" id="k-cut" autocomplete="off"><span>Cắt mỗi clip còn 4 giây và đóng các khoảng trống</span><b class="do">Thực hiện</b><b class="un">Hoàn tác</b></label>
+      <label class="say"><input type="checkbox" id="k-zoom" autocomplete="off"><span>Zoom tiến chậm vào mọi clip</span><b class="do">Thực hiện</b><b class="un">Hoàn tác</b></label>
+      <label class="say"><input type="checkbox" id="k-dissolve" autocomplete="off"><span>Chuyển cảnh hòa tan ở cả hai điểm cắt</span><b class="do">Thực hiện</b><b class="un">Hoàn tác</b></label>
+      <label class="say"><input type="checkbox" id="k-title" autocomplete="off"><span>Một tiêu đề lớn trên mỗi clip, bật lên đột ngột</span><b class="do">Thực hiện</b><b class="un">Hoàn tác</b></label>
+      <label class="say"><input type="checkbox" id="k-music" autocomplete="off"><span>Thêm nhạc êm dịu và nhỏ dần ở cuối</span><b class="do">Thực hiện</b><b class="un">Hoàn tác</b></label>
+    </div>
+    <div class="monitor" dir="ltr" aria-hidden="true">
+      <div class="shot n0"><i class="sunset"></i><strong>GOLDEN HOUR</strong></div>
+      <div class="shot n1"><i class="lake"></i><strong>STILLNESS</strong></div>
+      <div class="shot n2"><i class="night"></i><strong>NIGHTFALL</strong></div>
+    </div>
+    <div class="line" dir="ltr">
+      <div class="bar"><label class="hold"><input type="checkbox" id="k-hold" autocomplete="off"><span class="p1" dir="auto">Tạm dừng</span><span class="p2" dir="auto">Phát</span></label><output><span class="l1" dir="auto">18 giây</span><span class="l2" dir="auto">12 giây</span></output></div>
+      <div class="tracks" aria-hidden="true">
+        <div class="ruler"><i>00:00</i><i>00:03</i><i>00:06</i><i>00:09</i><i>00:12</i><i>00:15</i></div>
+        <div class="track v2"><i><b>GOLDEN HOUR</b></i><i><b>STILLNESS</b></i><i><b>NIGHTFALL</b></i></div>
+        <div class="track v1"><i class="clip"><u class="sunset"></u></i><i class="clip"><u class="lake"></u></i><i class="clip"><u class="night"></u></i></div>
+        <div class="track a1"><i><b dir="auto">Nhạc</b></i></div>
+        <div class="head"></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="can" id="features"><div class="wrap">
+  <h2>Bạn có thể nhờ những gì</h2>
+  <p class="lead">Mở bất kỳ dòng nào để xem chi tiết và ví dụ. Chấm xanh nghĩa là nó đã hoạt động trong Premiere Pro 26.5.1. Phần còn lại cho đến giờ mới chỉ được thử trên Premiere mô phỏng.</p>
+  <div class="picks">
+    <label class="pick"><input type="radio" name="filter" id="f-all" autocomplete="off" checked><span>Tất cả</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-edit" autocomplete="off"><span>Dựng phim</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-text" autocomplete="off"><span>Chữ</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-sound" autocomplete="off"><span>Âm thanh và media</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-long" autocomplete="off"><span>Bản ghi dài</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-project" autocomplete="off"><span>Tệp và xuất</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-ok" autocomplete="off"><span>Đã hoạt động trong Premiere</span></label>
+  </div>
+  <div class="tools">
+    <details class="tool edit yes" open><summary><span><b>Xem trước khi chỉnh sửa</b><small>Đã hoạt động trong Premiere</small></span></summary><div><p>Claude đọc sequence đang mở của bạn: các clip, thời gian, các track và chữ. Nó cũng có thể xem từng khung hình của hình ảnh hoàn chỉnh để kiểm tra công việc của mình. Nó không xem video chuyển động và không nghe được âm thanh.</p><q class="ask">Timeline của tôi có gì, và bạn sẽ đổi gì?</q></div></details>
+    <details class="tool edit yes"><summary><span><b>Cắt và các chỉnh sửa thường ngày</b><small>Đã hoạt động trong Premiere</small></span></summary><div><p>Cắt clip theo độ dài, di chuyển và cắt gọn chúng, xóa các đoạn và đóng khoảng trống. Nó cũng có thể cắt tại đầu phát, tắt và bật clip, thêm marker và track. Cắt và đóng khoảng trống là những phần đã hoạt động trong Premiere.</p><q class="ask">Cắt mỗi clip còn 4 giây và đóng các khoảng trống</q></div></details>
+    <details class="tool edit yes"><summary><span><b>Zoom và mờ dần</b><small>Đã hoạt động trong Premiere</small></span></summary><div><p>Zoom tiến chậm, zoom giật nhanh và mờ dần, được tạo thành keyframe bình thường trong Effect Controls. Bạn có thể tự di chuyển từng keyframe.</p><q class="ask">Zoom chậm vào clip đầu tiên</q></div></details>
+    <details class="tool edit yes"><summary><span><b>Chuyển cảnh</b><small>Đã hoạt động trong Premiere</small></span></summary><div><p>Đặt chuyển cảnh lên các điểm cắt của bạn. Chuyển cảnh hòa tan đã hoạt động trong Premiere. Các chuyển cảnh khác chưa được thử ở đó.</p><q class="ask">Chuyển cảnh hòa tan ở mọi điểm cắt, dài nửa giây</q></div></details>
+    <details class="tool edit yes"><summary><span><b>Hiệu ứng</b><small>Đã hoạt động trong Premiere</small></span></summary><div><p>Thêm các hiệu ứng video có sẵn của Premiere, đổi thông số và tạo chuyển động cho chúng. Làm mờ và độ sáng đã hoạt động trong Premiere. Các plugin bạn đã cài có thể dùng theo cách tương tự.</p><q class="ask">Cho cảnh ban đêm một không khí lạnh và tối</q></div></details>
+    <details class="tool text yes"><summary><span><b>Tiêu đề và chữ</b><small>Đã hoạt động trong Premiere</small></span></summary><div><p>Viết chữ Premiere thật với phông, cỡ, màu và vị trí. Chữ có thể bật lên, trượt lên hoặc mờ vào. Bấm vào nó trên timeline và sửa lời như chữ bạn tự gõ.</p><q class="ask">Đặt một tiêu đề lớn lên clip đầu tiên và cho nó bật lên</q></div></details>
+    <details class="tool text"><summary><span><b>Phụ đề từ lời nói</b><small>Chỉ thử trên mô phỏng</small></span></summary><div><p>Nhận dạng lời nói ngay trên máy tính của bạn và tạo track phụ đề, hoặc chữ có kiểu dáng chuyển động. Bạn có thể sửa tên và số trong khung chat trước. Nhận dạng giọng nói là một bản tải riêng 591 MB, và phụ đề cần Chrome hoặc Edge.</p><q class="ask">Thêm phụ đề, mỗi lần một từ thật lớn</q></div></details>
+    <details class="tool text"><summary><span><b>Tệp phụ đề</b><small>Chỉ thử trên mô phỏng</small></span></summary><div><p>Lưu lời thoại thành tệp SRT, sẵn sàng cho YouTube. Nó cũng có thể đọc tệp SRT bạn đính kèm.</p><q class="ask">Lưu phụ đề thành tệp SRT</q></div></details>
+    <details class="tool text"><summary><span><b>Đồ họa chuyển động</b><small>Chỉ thử trên mô phỏng</small></span></summary><div><p>Tiêu đề, lower third, bộ đếm, biển neon và khối 3D với nền trong suốt. Chúng trở thành một clip hoàn chỉnh mà bạn không thể sửa trong Premiere, nên Claude hỏi bạn trước.</p><q class="ask">Làm một biển neon ghi Open Late</q></div></details>
+    <details class="tool sound yes"><summary><span><b>Hình ảnh, âm thanh và video</b><small>Đã hoạt động trong Premiere</small></span></summary><div><p>Tìm các tệp có giấy phép mở, đặt chúng lên timeline và cho bạn biết cần ghi nguồn nào. Hình ảnh và âm thanh lấy từ Openverse, video từ Wikimedia Commons.</p><q class="ask">Tìm ảnh NASA chụp sao Mộc và nhạc êm dịu</q></div></details>
+    <details class="tool sound"><summary><span><b>Âm thanh sạch hơn</b><small>Chỉ thử trên mô phỏng</small></span></summary><div><p>Giảm tiếng ồn nền và cân bằng âm lượng. Bản gốc vẫn nằm trên timeline, ở trạng thái tắt. Hãy nghe lại trước khi xuất, vì Claude không nghe được liệu giọng nói có bị đục đi hay không.</p><q class="ask">Làm sạch âm thanh của clip này</q></div></details>
+    <details class="tool sound"><summary><span><b>Marker nhịp</b><small>Chỉ thử trên mô phỏng</small></span></summary><div><p>Tìm các nhịp và tiếng động đột ngột trong bản ghi rồi đặt một marker vào từng chỗ, để các điểm cắt và đồ họa có thể khớp với chúng.</p><q class="ask">Đánh dấu các nhịp trong bài hát này</q></div></details>
+    <details class="tool long"><summary><span><b>Cắt các quãng nghỉ</b><small>Chỉ thử trên mô phỏng</small></span></summary><div><p>Tìm các quãng lặng, cắt chúng đi và đóng khoảng trống. Với nhận dạng giọng nói, nó còn có thể tìm theo nội dung được nói, dành cho các bản ghi có tiếng ồn. Nó không tự xóa những từ như “ừm”.</p><q class="ask">Cắt các quãng nghỉ, nền có tiếng ồn</q></div></details>
+    <details class="tool long"><summary><span><b>Chương YouTube</b><small>Chỉ thử trên mô phỏng</small></span></summary><div><p>Đọc nội dung được nói và viết danh sách chương cho phần mô tả video. Nó cũng có thể thêm marker ở cùng những chỗ đó.</p><q class="ask">Viết các chương YouTube cho video này</q></div></details>
+    <details class="tool long"><summary><span><b>Đoạn nổi bật</b><small>Chỉ thử trên mô phỏng</small></span></summary><div><p>Duyệt qua một bản ghi dài và đánh dấu những khoảnh khắc đáng giữ nhất, kèm ghi chú vì sao chọn từng đoạn.</p><q class="ask">Tìm ba khoảnh khắc hay nhất trong buổi phỏng vấn này</q></div></details>
+    <details class="tool project yes"><summary><span><b>Xuất video</b><small>Đã hoạt động trong Premiere</small></span></summary><div><p>Xuất sequence của bạn thành video H.264. Tệp xuất hiện trong khung chat, kèm một nút để mở nó trong thư mục.</p><q class="ask">Xuất sequence này cho YouTube</q></div></details>
+    <details class="tool project"><summary><span><b>Sắp xếp dự án</b><small>Chỉ thử trên mô phỏng</small></span></summary><div><p>Tạo bin và sequence, sao chép sequence trước một thay đổi lớn, nhập tệp và đặt cho clip những cái tên rõ ràng.</p><q class="ask">Bỏ nhạc và hình ảnh vào các bin riêng</q></div></details>
+    <details class="tool project"><summary><span><b>Tài liệu và tệp</b><small>Chỉ thử trên mô phỏng</small></span></summary><div><p>Đọc và tạo tệp Word, Excel, PDF và ZIP, hình ảnh, video và âm thanh. Đính kèm một kịch bản và nhờ dựng theo nó. Bản gốc của bạn không bao giờ bị thay đổi.</p><q class="ask">Viết kịch bản thành tệp Word</q></div></details>
+  </div>
+</div></section>
+
+<section class="panel"><div class="wrap">
+  <h2>Một bảng, ngay cạnh timeline của bạn</h2>
+  <p class="lead">Vibe Editor mở ngay trong Premiere như mọi bảng khác. Bấm một trang để xem.</p>
+  <div class="tour">
+    <div class="tabs">
+      <label class="tab"><input type="radio" name="panel" id="p-chat" autocomplete="off" checked><b>Trò chuyện</b><span>Viết bằng bất kỳ ngôn ngữ nào. Đính kèm hình ảnh, âm thanh, video hoặc tài liệu bằng nút dấu cộng. Mỗi thay đổi hiện trong khung chat với nút Hoàn tác riêng.</span></label>
+      <label class="tab"><input type="radio" name="panel" id="p-plugins" autocomplete="off"><b>Plugin</b><span>55 plugin và gói miễn phí của những tác giả khác, kèm tên tác giả và giấy phép. Bấm Cài đặt và các tệp được đưa vào nơi Premiere tìm chúng.</span></label>
+      <label class="tab"><input type="radio" name="panel" id="p-settings" autocomplete="off"><b>Cài đặt</b><span>Chọn ngôn ngữ, yêu cầu duyệt mọi thay đổi và bật hoặc tắt từng quy trình. Bạn cũng có thể tắt những phần của Premiere mà Adobe không công bố tài liệu.</span></label>
+      <label class="tab"><input type="radio" name="panel" id="p-about" autocomplete="off"><b>Giới thiệu</b><span>Phiên bản, trang dự án và các nút để gửi góp ý hoặc báo sự cố.</span></label>
+    </div>
+    <div class="views">
+      <img class="v-chat" src="../img/panel-chat.webp" width="870" height="664" loading="lazy" alt="Trò chuyện">
+      <img class="v-plugins" src="../img/panel-plugins.webp" width="870" height="664" loading="lazy" alt="Plugin">
+      <img class="v-settings" src="../img/panel-settings.webp" width="870" height="664" loading="lazy" alt="Cài đặt">
+      <img class="v-about" src="../img/panel-about.webp" width="870" height="664" loading="lazy" alt="Giới thiệu">
+    </div>
+  </div>
+</div></section>
+
+<section class="film" id="film"><div class="wrap">
+  <h2>Một bộ phim 45 giây từ ba tin nhắn</h2>
+  <p class="lead">Tin nhắn đầu tiên yêu cầu một phim tài liệu về Voyager. Claude viết kịch bản, tìm hình ảnh và nhạc, rồi dựng sequence. Hai tin nhắn sau đó chỉnh lại khung hình.</p>
+  <div class="screen"><video controls playsinline preload="none" width="1920" height="1080" poster="../img/voyager.webp" aria-label="Voyager"><source src="../img/voyager.mp4" type="video/mp4"></video></div>
+  <p class="credit">Hình ảnh của NASA, Kevin M. Gill, Justin Cowart và những người khác, một số theo CC BY 2.0, đã được cắt và phóng to. Nhạc của bainmack, CC0. <a href="https://github.com/pzxe/vibe-editor/blob/main/assets/demo/CREDITS.md">Mọi nguồn và giấy phép</a></p>
+</div></section>
+
+<section class="can plug"><div class="wrap">
+  <h2>55 plugin miễn phí của những tác giả khác</h2>
+  <p class="lead">Chọn một loại để xem tên. Mỗi plugin có liên kết đến tác giả của nó. Chúng tôi chưa thử từng cái một trong Premiere.</p>
+  <div class="picks">
+    <label class="pick"><input type="radio" name="plug" id="g-editing" autocomplete="off" checked><em>13</em><span>Dựng phim và phụ đề</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-effects" autocomplete="off"><em>4</em><span>Hiệu ứng video</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-sound" autocomplete="off"><em>13</em><span>Âm thanh</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-overlays" autocomplete="off"><em>14</em><span>Lớp phủ</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-looks" autocomplete="off"><em>5</em><span>Phong cách màu</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-sfx" autocomplete="off"><em>6</em><span>Hiệu ứng âm thanh</span></label>
+  </div>
+  <div class="shelves">
+    <ul class="shelf editing"><li><a href="https://github.com/fayewave/OpenCurve"><b dir="ltr">OpenCurve</b><small>bởi <bdi>Faye</bdi></small></a></li><li><a href="https://github.com/eusouored/dynamic-cut"><b dir="ltr">Dynamic Cut</b><small>bởi <bdi>Dynamic</bdi></small></a></li><li><a href="https://github.com/kimichenn/file-order-randomizer"><b dir="ltr">File Order Randomizer</b><small>bởi <bdi>Kimi Chen</bdi></small></a></li><li><a href="https://github.com/wabimochi/2dActorTools"><b dir="ltr">2dActorTools</b><small>bởi <bdi>wabimochi</bdi></small></a></li><li><a href="https://github.com/Kuredew/adobe-discord-rpc"><b dir="ltr">Discord status</b><small>bởi <bdi>Kuredew</bdi></small></a></li><li><a href="https://github.com/tmoroney/auto-subs"><b dir="ltr">AutoSubs</b><small>bởi <bdi>Tom Moroney</bdi></small></a></li><li><a href="https://github.com/SysAdminDoc/OpenCut"><b dir="ltr">OpenCut</b><small>bởi <bdi>SysAdminDoc</bdi></small></a></li><li><a href="https://github.com/Bulka0a/VoidCutter"><b dir="ltr">VoidCutter</b><small>bởi <bdi>Bulka0a</bdi></small></a></li><li><a href="https://github.com/theakilvijay/premiere-auto-import"><b dir="ltr">Auto Import</b><small>bởi <bdi>theakilvijay</bdi></small></a></li><li><a href="https://github.com/hughminhphan/premiere-folder-watch"><b dir="ltr">Folder Watch</b><small>bởi <bdi>hughminhphan</bdi></small></a></li><li><a href="https://github.com/eusouored/dynamic-anchor"><b dir="ltr">Dynamic Anchor</b><small>bởi <bdi>Dynamic</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">DAEDAL panels</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://github.com/eryukselaskar/premiere-tr-plugin"><b dir="ltr">TR Altyazı</b><small>bởi <bdi>eryukselaskar</bdi></small></a></li></ul>
+    <ul class="shelf effects"><li><a href="https://gyroflow.xyz"><b dir="ltr">Gyroflow</b><small>bởi <bdi>Gyroflow</bdi></small></a></li><li><a href="https://ntsc.rs"><b dir="ltr">ntsc-rs</b><small>bởi <bdi>valadaptive</bdi></small></a></li><li><a href="https://github.com/lukaszomasta/Flomfy_Denoise_OFX"><b dir="ltr">Flomfy Denoise</b><small>bởi <bdi>lukaszomasta</bdi></small></a></li><li><a href="https://github.com/Kemerd/OpenOSV"><b dir="ltr">OpenOSV</b><small>bởi <bdi>Kemerd</bdi></small></a></li></ul>
+    <ul class="shelf sound"><li><a href="https://github.com/werman/noise-suppression-for-voice"><b dir="ltr">RNNoise</b><small>bởi <bdi>werman</bdi></small></a></li><li><a href="https://github.com/lucianodato/noise-repellent"><b dir="ltr">Noise Repellent</b><small>bởi <bdi>lucianodato</bdi></small></a></li><li><a href="https://github.com/ZL-Audio/ZLEqualizer"><b dir="ltr">ZL Equalizer 2</b><small>bởi <bdi>ZL Audio</bdi></small></a></li><li><a href="https://github.com/ZL-Audio/ZLCompressor"><b dir="ltr">ZL Compressor</b><small>bởi <bdi>ZL Audio</bdi></small></a></li><li><a href="https://github.com/ZL-Audio/ZLSplitter"><b dir="ltr">ZL Splitter</b><small>bởi <bdi>ZL Audio</bdi></small></a></li><li><a href="https://github.com/michaelwillis/dragonfly-reverb"><b dir="ltr">Dragonfly Reverb</b><small>bởi <bdi>Michael Willis</bdi></small></a></li><li><a href="https://surge-synthesizer.github.io"><b dir="ltr">Surge XT Effects</b><small>bởi <bdi>Surge Synth Team</bdi></small></a></li><li><a href="https://github.com/jerryuhoo/Fire"><b dir="ltr">Fire</b><small>bởi <bdi>jerryuhoo</bdi></small></a></li><li><a href="https://github.com/mzuther/Squeezer"><b dir="ltr">Squeezer</b><small>bởi <bdi>Martin Zuther</bdi></small></a></li><li><a href="https://github.com/mzuther/K-Meter"><b dir="ltr">K-Meter</b><small>bởi <bdi>Martin Zuther</bdi></small></a></li><li><a href="https://github.com/igorski/transformant"><b dir="ltr">Transformant</b><small>bởi <bdi>Igor Zinken</bdi></small></a></li><li><a href="https://github.com/igorski/homecorrupter"><b dir="ltr">Homecorrupter</b><small>bởi <bdi>Igor Zinken</bdi></small></a></li><li><a href="https://github.com/igorski/regrader"><b dir="ltr">Regrader</b><small>bởi <bdi>Igor Zinken</bdi></small></a></li></ul>
+    <ul class="shelf overlays"><li><a href="https://github.com/Alex25820/Universal-Timer"><b dir="ltr">Universal Timer</b><small>bởi <bdi>Alex25820</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film grain</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film grain, more kinds</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Light leaks and burns</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film burns</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Optical flares</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Bokeh and particles</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Analog distortion</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film damage</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film frames</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Camera overlays</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Split screens</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Letterbox and safe guides</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Countdowns and slates</b><small>bởi <bdi>DAEDAL</bdi></small></a></li></ul>
+    <ul class="shelf looks"><li><a href="https://daedal.art"><b dir="ltr">Cinematic looks</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film and mono looks</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Clean commercial looks</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Travel looks</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Wedding looks</b><small>bởi <bdi>DAEDAL</bdi></small></a></li></ul>
+    <ul class="shelf sfx"><li><a href="https://daedal.art"><b dir="ltr">Transition sounds</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Whoosh library</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Cinematic impacts</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Risers and tension</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Trailer sounds</b><small>bởi <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Interface sounds</b><small>bởi <bdi>DAEDAL</bdi></small></a></li></ul>
+  </div>
+  <p class="fine"><a href="https://github.com/pzxe/vibe-editor/blob/main/docs/PLUGIN_CREDITS.md">Mọi tác giả và giấy phép</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Bạn quyết định điều gì được thay đổi</h2>
+  <div class="rules">
+    <div><h3>Các chỉnh sửa thông thường chạy ngay</h3><p>Di chuyển, cắt gọn, chữ, hiệu ứng và marker được làm tức thì. Một bản sao của sequence được lưu vào dự án của bạn trước.</p></div>
+    <div><h3>Xóa thì chờ bạn đồng ý</h3><p>Trước khi một clip bị xóa, một thẻ liệt kê các bước với nút Thực hiện và Hủy. Bạn cũng có thể yêu cầu thẻ này trước mọi thay đổi.</p></div>
+    <div><h3>Hoàn lại ngay từ khung chat</h3><p>Hoàn tác đưa một thay đổi về lại từng bước. Sau một lần cắt, Khôi phục đưa bản sao đã lưu trở lại. Ctrl+Z của chính Premiere cũng dùng được.</p></div>
+    <div><h3>Có gì hỏng, nó sẽ báo cho bạn</h3><p>Nếu Premiere từ chối một bước hoặc ngừng phản hồi, khung chat cho biết bước nào đã chạy và bước nào chưa.</p></div>
+  </div>
+  <h2 class="second">Cái gì ở lại đây, cái gì đi ra ngoài</h2>
+  <div class="where">
+    <div class="stay"><h3>Ở lại trên máy tính của bạn</h3><ul><li>Các tệp video và âm thanh của bạn</li><li>Nhận dạng giọng nói, cắt quãng nghỉ và làm sạch âm thanh</li><li>Các cuộc trò chuyện, cài đặt và lịch sử thay đổi của bạn</li><li>Khóa API của bạn, được lưu mã hóa</li></ul></div>
+    <div class="go"><h3>Được gửi đến Anthropic</h3><ul><li>Những gì bạn viết và đính kèm trong khung chat</li><li>Thông tin timeline mà Claude đọc</li><li>Từng khung hình mà nó xem</li><li>Văn bản lời thoại, khi nó đọc</li></ul></div>
+    <div class="web"><h3>Dùng internet khi bạn yêu cầu</h3><ul><li>Tìm hình ảnh, âm thanh và video</li><li>Mở một liên kết bạn dán vào</li><li>Tải plugin hoặc bộ nhận dạng giọng nói</li></ul></div>
+  </div>
+  <p class="lead">Vibe Editor không cần tài khoản và không gửi thống kê sử dụng.</p>
+</div></section>
+
+<section class="install" id="install"><div class="wrap">
+  <h2>Cài Vibe Editor trong năm bước</h2>
+  <p class="lead">Nó chỉ cài cho tài khoản Windows của bạn và không làm thay đổi các dự án Premiere của bạn.</p>
+  <div class="cols">
+    <div>
+      <ol class="steps">
+        <li><span>Tải tệp cài đặt về và mở nó.</span></li>
+        <li><span>Nếu Windows hiện cảnh báo màu xanh, bấm <b>Thông tin thêm</b>, rồi bấm <b>Vẫn chạy</b>. Trình cài đặt chưa được ký số.</span></li>
+        <li><span>Giữ nguyên ô <b>Add the panel to Premiere Pro</b> đã chọn và hoàn tất cài đặt.</span></li>
+        <li><span>Khởi động lại Premiere, mở một bản sao của dự án và chọn <b dir="ltr">Window &gt; Extensions &gt; Vibe Editor</b>.</span></li>
+        <li><span>Bấm nút Claude ở đầu bảng, dán khóa API của bạn và viết yêu cầu đầu tiên.</span></li>
+      </ol>
+      <a class="btn" href="https://github.com/pzxe/vibe-editor/releases/download/v0.3.0/VibeEditor-0.3.0-with-panel-setup.exe">Tải về cho Windows</a>
+      <p class="fine"><a href="https://github.com/pzxe/vibe-editor/releases/latest">Mọi tệp và mã kiểm tra</a></p>
+    </div>
+    <div class="pic"><img src="../img/desktop-vi.webp" width="599" height="575" loading="lazy" alt="Cửa sổ ứng dụng Vibe Editor trên máy tính cho thấy những gì đã sẵn sàng và cách bắt đầu"></div>
+  </div>
+  <h3>Bạn cần gì</h3>
+  <dl class="need">
+    <div><dt>Windows</dt><dd>10 hoặc 11, 64-bit</dd></div>
+    <div><dt>Premiere Pro</dt><dd>26.3 trở lên</dd></div>
+    <div><dt>Claude</dt><dd>Khóa Anthropic API của riêng bạn. Anthropic tính phí bạn theo mức bạn dùng.</dd></div>
+    <div><dt>Cho phụ đề và đồ họa</dt><dd>Chrome hoặc Edge</dd></div>
+    <div><dt>Cho nhận dạng giọng nói</dt><dd>Một bản tải 591 MB từ Cài đặt</dd></div>
+  </dl>
+</div></section>
+
+<section class="ask-us" id="questions"><div class="wrap cols">
+  <h2>Hỏi đáp trước khi tải</h2>
+  <div>
+    <details name="faq"><summary><span>Có thật sự miễn phí không?</span></summary><p>Có. Vibe Editor không tốn gì và không cần tài khoản. Anthropic tính phí bạn theo mức dùng bằng khóa API của bạn. Số tiền tùy thuộc vào mô hình Claude bạn chọn và bạn nhờ nhiều đến đâu.</p></details>
+    <details name="faq"><summary><span>Nó hoàn thiện đến mức nào?</span></summary><p>Đây là bản thử sớm. Các tính năng có chấm xanh, và bộ phim, được làm trong Premiere bằng bản phát triển, nơi Claude trả lời qua Claude Code. Bản tải về dùng khóa API của bạn cho khung chat, và điều đó chưa được thử trong Premiere. Hãy làm việc trên bản sao dự án của bạn.</p></details>
+    <details name="faq"><summary><span>Cái gì chưa hoạt động?</span></summary><p>Một từ có màu riêng bên trong tiêu đề không hiện trong Premiere, và hai kiểu phụ đề dựa vào điều đó. Chưa có mặt nạ chuyển động, bánh xe màu hay sequence lồng nhau. Nó không thể khởi động tính năng chép lời của chính Premiere.</p></details>
+    <details name="faq"><summary><span>Nó có thể làm hỏng dự án của tôi không?</span></summary><p>Nó lưu một bản sao của sequence trước mỗi thay đổi, và bạn có thể hoàn tác từ khung chat. Dù vậy đây vẫn là phần mềm mới, nên hãy giữ thêm một bản sao của tệp dự án.</p></details>
+    <details name="faq"><summary><span>Tôi có cần biết dựng phim không?</span></summary><p>Bạn có thể bắt đầu bằng cách mô tả kết quả mình muốn. Biết Premiere sẽ giúp ích khi bạn muốn tinh chỉnh, vì mọi thứ đều là clip, chữ và keyframe bình thường.</p></details>
+    <details name="faq"><summary><span>Bản cập nhật Premiere có thể làm hỏng nó không?</span></summary><p>Có, một số phần. Vài thao tác dùng một phần của Premiere mà Adobe không công bố tài liệu. Bạn có thể tắt phần đó trong Cài đặt.</p></details>
+    <details name="faq"><summary><span>Nó chạy trên Mac hay trong các phần mềm dựng khác không?</span></summary><p>Không. Nó chỉ được làm cho Adobe Premiere Pro trên Windows.</p></details>
+    <details name="faq"><summary><span>Làm sao để gỡ nó?</span></summary><p>Mở Cài đặt của Windows, chọn Ứng dụng, tìm Vibe Editor và gỡ cài đặt. Nó sẽ hỏi bạn có muốn xóa luôn các cuộc trò chuyện và cài đặt hay không.</p></details>
+  </div>
+</div></section>
+
+<section class="world"><div class="wrap">
+  <h2>Hỗ trợ 22 ngôn ngữ</h2>
+  <p class="lead">Bảng điều khiển, ứng dụng máy tính và trang web này đều có đủ cả, và bạn có thể trò chuyện bằng bất kỳ ngôn ngữ nào. Phần lớn bản dịch do AI làm. Nếu thấy lỗi, xin hãy sửa giúp. <a href="https://github.com/pzxe/vibe-editor/blob/main/docs/TRANSLATING.md">Sửa một bản dịch</a></p>
+  <ul class="names big"><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="../bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="../it/" lang="it" hreflang="it">Italiano</a></li><li><a href="../ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="../ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="../pt/" lang="pt" hreflang="pt">Português</a></li><li><a href="../ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="../th/" lang="th" hreflang="th">ไทย</a></li><li><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="../ur/" lang="ur" hreflang="ur">اردو</a></li><li><a href="../vi/" lang="vi" hreflang="vi" aria-current="page">Tiếng Việt</a></li><li><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul>
+</div></section>
+
+<section class="join"><div class="wrap">
+  <h2>Cùng xây dựng với chúng tôi</h2>
+  <p>Mã nguồn mở theo giấy phép Apache-2.0 và ai cũng được chào đón, dù bạn viết mã hay chỉ dựng phim. Một ngôi sao giúp những người dựng phim khác tìm thấy nó.</p>
+  <div class="actions"><a class="btn main" href="https://github.com/pzxe/vibe-editor" aria-label="Gắn sao trên GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg>Gắn sao trên GitHub</a><a class="btn star" href="https://github.com/pzxe/vibe-editor/blob/main/CONTRIBUTING.md">Xem cách giúp sức</a></div>
+  <ul class="ways">
+    <li><a href="https://github.com/pzxe/vibe-editor/issues"><b>Bạn dựng phim trong Premiere</b><span>Thử trên bản sao của một dự án và cho chúng tôi biết cái gì hỏng</span></a></li>
+    <li><a href="https://github.com/pzxe/vibe-editor/issues/new"><b>Bạn có một ý tưởng</b><span>Hãy viết ra. Một câu là đủ</span></a></li>
+    <li><a href="https://github.com/pzxe/vibe-editor/blob/main/docs/TRANSLATING.md"><b>Bạn nói một ngôn ngữ khác</b><span>Sửa bản dịch do AI làm</span></a></li>
+    <li><a href="https://github.com/pzxe/vibe-editor/blob/main/docs/REAL_PREMIERE_CHECKLIST.md"><b>Bạn viết mã</b><span>Chọn một việc trong danh sách những gì còn cần thử nghiệm</span></a></li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <nav><a href="https://github.com/pzxe/vibe-editor">Mã nguồn trên GitHub</a><a href="https://github.com/pzxe/vibe-editor/issues">Báo sự cố</a><a href="https://github.com/pzxe/vibe-editor/blob/main/CHANGELOG.md">Có gì thay đổi</a><a href="https://github.com/pzxe/vibe-editor/blob/main/docs/PLUGIN_CREDITS.md">Tác giả plugin</a><a href="https://github.com/pzxe/vibe-editor/blob/main/LICENSE">Giấy phép</a></nav>
+  <p>Vibe Editor là một dự án độc lập, không do Adobe hay Anthropic tạo ra hoặc bảo trợ. Adobe và Premiere Pro là nhãn hiệu của Adobe. Claude là nhãn hiệu của Anthropic. Phông chữ: IBM Plex Sans Arabic, SIL Open Font License.</p>
+</div></footer>
+</body>
+</html>

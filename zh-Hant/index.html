@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibe Editor：Premiere Pro 裡的免費 AI 剪輯</title>
+<meta name="description" content="Windows 版 Adobe Premiere Pro 裡的免費開源 AI 助理。在對話中說出想要的剪輯，Claude 就在你的時間軸上做出來。">
+<meta name="theme-color" content="#1d1026">
+<link rel="canonical" href="https://pzxe.github.io/vibe-editor/zh-Hant/">
+<link rel="alternate" hreflang="en" href="https://pzxe.github.io/vibe-editor/">
+<link rel="alternate" hreflang="ar" href="https://pzxe.github.io/vibe-editor/ar/">
+<link rel="alternate" hreflang="bn" href="https://pzxe.github.io/vibe-editor/bn/">
+<link rel="alternate" hreflang="de" href="https://pzxe.github.io/vibe-editor/de/">
+<link rel="alternate" hreflang="es" href="https://pzxe.github.io/vibe-editor/es/">
+<link rel="alternate" hreflang="fa" href="https://pzxe.github.io/vibe-editor/fa/">
+<link rel="alternate" hreflang="fr" href="https://pzxe.github.io/vibe-editor/fr/">
+<link rel="alternate" hreflang="hi" href="https://pzxe.github.io/vibe-editor/hi/">
+<link rel="alternate" hreflang="id" href="https://pzxe.github.io/vibe-editor/id/">
+<link rel="alternate" hreflang="it" href="https://pzxe.github.io/vibe-editor/it/">
+<link rel="alternate" hreflang="ja" href="https://pzxe.github.io/vibe-editor/ja/">
+<link rel="alternate" hreflang="ko" href="https://pzxe.github.io/vibe-editor/ko/">
+<link rel="alternate" hreflang="nl" href="https://pzxe.github.io/vibe-editor/nl/">
+<link rel="alternate" hreflang="pl" href="https://pzxe.github.io/vibe-editor/pl/">
+<link rel="alternate" hreflang="pt" href="https://pzxe.github.io/vibe-editor/pt/">
+<link rel="alternate" hreflang="ru" href="https://pzxe.github.io/vibe-editor/ru/">
+<link rel="alternate" hreflang="th" href="https://pzxe.github.io/vibe-editor/th/">
+<link rel="alternate" hreflang="tr" href="https://pzxe.github.io/vibe-editor/tr/">
+<link rel="alternate" hreflang="ur" href="https://pzxe.github.io/vibe-editor/ur/">
+<link rel="alternate" hreflang="vi" href="https://pzxe.github.io/vibe-editor/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://pzxe.github.io/vibe-editor/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://pzxe.github.io/vibe-editor/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://pzxe.github.io/vibe-editor/">
+<link rel="icon" href="../img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pzxe.github.io/vibe-editor/zh-Hant/">
+<meta property="og:title" content="Vibe Editor：Premiere Pro 裡的免費 AI 剪輯">
+<meta property="og:description" content="Windows 版 Adobe Premiere Pro 裡的免費開源 AI 助理。在對話中說出想要的剪輯，Claude 就在你的時間軸上做出來。">
+<meta property="og:image" content="https://pzxe.github.io/vibe-editor/img/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Written by scripts/site/build.mjs. Change the words in scripts/site/text/zh-Hant.json. -->
+<a class="skip" href="#content">跳到內容</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="../img/icon.png" width="36" height="36" alt="">Vibe Editor</a>
+  <nav><a href="#lab">試試看</a><a href="#features">功能</a><a href="#film">短片</a><a href="#install">安裝</a><a href="#questions">常見問題</a></nav>
+  <button class="lang" type="button" popovertarget="langs" aria-label="語言"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M12 3a9 9 0 100 18 9 9 0 000-18zM3.5 9.5h17M3.5 14.5h17M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg><span>繁體中文</span></button>
+  <a class="btn star" href="https://github.com/pzxe/vibe-editor" aria-label="在 GitHub 上加星"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg>加星</a>
+</div></header>
+<div id="langs" popover>
+  <div class="langs-head"><h2>語言</h2><button type="button" popovertarget="langs" popovertargetaction="hide">關閉</button></div>
+  <ul class="names"><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="../bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="../it/" lang="it" hreflang="it">Italiano</a></li><li><a href="../ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="../ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="../pt/" lang="pt" hreflang="pt">Português</a></li><li><a href="../ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="../th/" lang="th" hreflang="th">ไทย</a></li><li><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="../ur/" lang="ur" hreflang="ur">اردو</a></li><li><a href="../vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a></li></ul>
+</div>
+
+<main id="content">
+<div class="hero"><div class="wrap">
+  <h1><span class="no">Vibe coding?</span> <span>Nahhhh.<br>Vibe editing.</span></h1>
+  <p>Vibe Editor 是 Adobe Premiere Pro 裡的免費 AI 助理。在對話中說出想要的剪輯，Claude 就在你的時間軸上做出來。</p>
+  <div class="actions"><a class="btn main" href="https://github.com/pzxe/vibe-editor/releases/download/v0.3.0/VibeEditor-0.3.0-with-panel-setup.exe">下載 Windows 版</a><a class="btn star" href="https://github.com/pzxe/vibe-editor" aria-label="在 GitHub 上加星"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg>在 GitHub 上加星</a></div>
+  <p class="facts">75 MB。Windows 10 或 11，Premiere Pro 26.3 或更新版本。早期版本：請在專案副本上操作。</p>
+  <fieldset class="scenes"><legend>換個場景</legend>
+    <label class="pick"><input type="radio" name="scene" id="s-sunset" autocomplete="off" checked><i class="thumb sunset"></i><span>日落山丘</span></label>
+    <label class="pick"><input type="radio" name="scene" id="s-lake" autocomplete="off"><i class="thumb lake"></i><span>湖邊清晨</span></label>
+    <label class="pick"><input type="radio" name="scene" id="s-night" autocomplete="off"><i class="thumb night"></i><span>夜間山稜</span></label>
+  </fieldset>
+  <div class="screen"><video autoplay muted loop playsinline controls width="1440" height="780" poster="../img/window.webp" aria-label="在 Vibe Editor 面板裡送出一則訊息，就能剪開三個片段並加上溶解和標題，結果直接在 Premiere Pro 裡播放"><source src="../img/edit.mp4" type="video/mp4" media="(prefers-reduced-motion: no-preference)"></video></div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>別再把同一個動作點四十遍</h2>
+  <p class="lead">剪開、補上空隙、放大、加標題，然後在下一個片段上再來一遍。這些只需要說一次。下面是一則真實的請求和得到的結果。</p>
+  <div class="story">
+    <div class="pic a1"><img src="../img/request.webp" width="750" height="320" loading="lazy" alt="對話中的請求，以及附有復原按鈕的已完成變更清單"></div>
+    <div class="text t1"><h3>像對助理剪輯師那樣說</h3><p>沒有指令需要學。Claude 會先查看你開啟的序列，然後告訴你它做了哪些事。</p></div>
+    <div class="text t2"><h3>它們是一般的 Premiere 片段</h3><p>三個剪成四秒的片段、兩個交叉溶解，還有會動的標題。沒有任何東西被壓成一支成品影片，所以拖曳、修剪和改速度都可以自己來。</p></div>
+    <div class="pic a2"><img src="../img/timeline.webp" width="560" height="186" loading="lazy" alt="Premiere 時間軸：三個片段、兩個溶解，上方軌道有標題"></div>
+    <div class="pic a3"><img src="../img/title.webp" width="1200" height="672" loading="lazy" alt="Premiere 節目監看視窗裡，日落畫面上的標題 Golden Hour"></div>
+    <div class="text t3"><h3>最後決定權在你</h3><p>標題是 Premiere 文字。可以手動改字、字型或位置，也可以告訴 Claude 哪裡不對勁，讓它去修。</p></div>
+  </div>
+</div></section>
+
+<section class="lab" id="lab"><div class="wrap">
+  <h2>在這條小時間軸上試試</h2>
+  <p class="lead">按一則請求，看時間軸怎麼變。再按一次就復原。這是專為本頁畫的示意圖，真正的是你在 Premiere 裡的序列。</p>
+  <div class="bench">
+    <div class="asks">
+      <label class="say"><input type="checkbox" id="k-cut" autocomplete="off"><span>把每個片段剪成 4 秒並補上空隙</span><b class="do">執行</b><b class="un">復原</b></label>
+      <label class="say"><input type="checkbox" id="k-zoom" autocomplete="off"><span>每個片段都緩緩推近</span><b class="do">執行</b><b class="un">復原</b></label>
+      <label class="say"><input type="checkbox" id="k-dissolve" autocomplete="off"><span>兩個剪接點加交叉溶解</span><b class="do">執行</b><b class="un">復原</b></label>
+      <label class="say"><input type="checkbox" id="k-title" autocomplete="off"><span>每個片段加一個大標題，彈出出現</span><b class="do">執行</b><b class="un">復原</b></label>
+      <label class="say"><input type="checkbox" id="k-music" autocomplete="off"><span>加一段平靜的音樂，結尾淡出</span><b class="do">執行</b><b class="un">復原</b></label>
+    </div>
+    <div class="monitor" dir="ltr" aria-hidden="true">
+      <div class="shot n0"><i class="sunset"></i><strong>GOLDEN HOUR</strong></div>
+      <div class="shot n1"><i class="lake"></i><strong>STILLNESS</strong></div>
+      <div class="shot n2"><i class="night"></i><strong>NIGHTFALL</strong></div>
+    </div>
+    <div class="line" dir="ltr">
+      <div class="bar"><label class="hold"><input type="checkbox" id="k-hold" autocomplete="off"><span class="p1" dir="auto">暫停</span><span class="p2" dir="auto">播放</span></label><output><span class="l1" dir="auto">18 秒</span><span class="l2" dir="auto">12 秒</span></output></div>
+      <div class="tracks" aria-hidden="true">
+        <div class="ruler"><i>00:00</i><i>00:03</i><i>00:06</i><i>00:09</i><i>00:12</i><i>00:15</i></div>
+        <div class="track v2"><i><b>GOLDEN HOUR</b></i><i><b>STILLNESS</b></i><i><b>NIGHTFALL</b></i></div>
+        <div class="track v1"><i class="clip"><u class="sunset"></u></i><i class="clip"><u class="lake"></u></i><i class="clip"><u class="night"></u></i></div>
+        <div class="track a1"><i><b dir="auto">音樂</b></i></div>
+        <div class="head"></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="can" id="features"><div class="wrap">
+  <h2>你可以請它做什麼</h2>
+  <p class="lead">點開任一行，查看詳細說明和範例。綠點表示已在 Premiere Pro 26.5.1 中成功運作。其餘的到目前為止只在模擬的 Premiere 上測試過。</p>
+  <div class="picks">
+    <label class="pick"><input type="radio" name="filter" id="f-all" autocomplete="off" checked><span>全部</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-edit" autocomplete="off"><span>剪輯</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-text" autocomplete="off"><span>文字</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-sound" autocomplete="off"><span>聲音與素材</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-long" autocomplete="off"><span>長錄音</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-project" autocomplete="off"><span>檔案與匯出</span></label>
+    <label class="pick"><input type="radio" name="filter" id="f-ok" autocomplete="off"><span>已在 Premiere 中成功</span></label>
+  </div>
+  <div class="tools">
+    <details class="tool edit yes" open><summary><span><b>先看，再剪</b><small>已在 Premiere 中成功</small></span></summary><div><p>Claude 會讀取你開啟的序列：片段、它們的時間、軌道和文字。它還能查看成品畫面的單一影格，來檢查自己的工作。它不會看連續播放的影片，也聽不到聲音。</p><q class="ask">我的時間軸上有什麼？你想改什麼？</q></div></details>
+    <details class="tool edit yes"><summary><span><b>剪切與日常剪輯</b><small>已在 Premiere 中成功</small></span></summary><div><p>把片段剪到指定長度，移動、修剪、刪除某些部分並補上空隙。還可以在播放磁頭處剪切、停用或啟用片段，並加入標記和軌道。剪切和補上空隙這兩項已在 Premiere 中成功運作。</p><q class="ask">把每個片段剪成 4 秒並補上空隙</q></div></details>
+    <details class="tool edit yes"><summary><span><b>縮放與淡入淡出</b><small>已在 Premiere 中成功</small></span></summary><div><p>緩慢推近、快速放大和淡入淡出，都做成效果控制裡的一般關鍵影格。每個關鍵影格你都可以自己移動。</p><q class="ask">慢慢放大第一個片段</q></div></details>
+    <details class="tool edit yes"><summary><span><b>轉場</b><small>已在 Premiere 中成功</small></span></summary><div><p>在剪接點上加轉場。交叉溶解已在 Premiere 中成功運作，其他轉場還沒有在 Premiere 裡試過。</p><q class="ask">每個剪接點都加半秒的交叉溶解</q></div></details>
+    <details class="tool edit yes"><summary><span><b>效果</b><small>已在 Premiere 中成功</small></span></summary><div><p>加入 Premiere 內建的視訊效果，調整設定並製作動態。模糊和亮度已在 Premiere 中成功運作。你安裝的外掛也可以用同樣的方式使用。</p><q class="ask">讓夜晚的場景有種冷冷的、暗暗的氣氛</q></div></details>
+    <details class="tool text yes"><summary><span><b>標題與文字</b><small>已在 Premiere 中成功</small></span></summary><div><p>寫出真正的 Premiere 文字，可設定字型、大小、顏色和位置，還能彈出、上滑或淡入。在時間軸上點一下，就能像改自己輸入的文字那樣改字。</p><q class="ask">幫第一個片段加一個大標題，彈出出現</q></div></details>
+    <details class="tool text"><summary><span><b>語音產生字幕</b><small>僅模擬測試</small></span></summary><div><p>在你自己的電腦上辨識語音，產生字幕軌道，或帶動態樣式的文字。人名和數字可以先在對話中更正。語音辨識需要另外下載 591 MB，字幕還需要 Chrome 或 Edge。</p><q class="ask">加字幕，一次一個大字</q></div></details>
+    <details class="tool text"><summary><span><b>字幕檔</b><small>僅模擬測試</small></span></summary><div><p>把說的話存成 SRT 檔，可直接用於 YouTube。也能讀取你附上的 SRT 檔。</p><q class="ask">把字幕存成 SRT 檔</q></div></details>
+    <details class="tool text"><summary><span><b>動態圖形</b><small>僅模擬測試</small></span></summary><div><p>標題、下三分之一字幕、計數器、霓虹燈招牌和 3D 形狀，背景透明。它們會變成成品片段，無法在 Premiere 裡修改，所以 Claude 會先問你。</p><q class="ask">做一個寫著 Open Late 的霓虹燈招牌</q></div></details>
+    <details class="tool sound yes"><summary><span><b>圖片、聲音與影片</b><small>已在 Premiere 中成功</small></span></summary><div><p>搜尋開放授權的檔案，放到時間軸上，並告訴你需要標示哪些作者。圖片和聲音來自 Openverse，影片來自 Wikimedia Commons。</p><q class="ask">找幾張 NASA 的木星照片和平靜的音樂</q></div></details>
+    <details class="tool sound"><summary><span><b>清理聲音</b><small>僅模擬測試</small></span></summary><div><p>降低背景雜音並讓音量更平均。原始素材會留在時間軸上，處於關閉狀態。匯出前請先聽一聽，因為 Claude 聽不出人聲是不是變悶了。</p><q class="ask">清理這個片段的聲音</q></div></details>
+    <details class="tool sound"><summary><span><b>節拍標記</b><small>僅模擬測試</small></span></summary><div><p>找出錄音裡的節拍和突然的聲音，在每個位置放一個標記，讓剪切和圖形可以對上它們。</p><q class="ask">幫這首歌標出節拍</q></div></details>
+    <details class="tool long"><summary><span><b>剪掉停頓</b><small>僅模擬測試</small></span></summary><div><p>找出無聲的停頓，剪掉並補上空隙。搭配語音辨識，還能依據說的內容來找，適合有雜音的錄音。它不會自己去掉「嗯」這類的詞。</p><q class="ask">剪掉停頓，背景有雜音</q></div></details>
+    <details class="tool long"><summary><span><b>YouTube 章節</b><small>僅模擬測試</small></span></summary><div><p>讀取說的內容，寫出用於影片說明的章節清單。也可以在同樣的位置加入標記。</p><q class="ask">幫這支影片寫 YouTube 章節</q></div></details>
+    <details class="tool long"><summary><span><b>精華片段</b><small>僅模擬測試</small></span></summary><div><p>瀏覽一段長錄音，標出最值得保留的時刻，並說明每一處為什麼入選。</p><q class="ask">找出這段訪談裡最精彩的三個時刻</q></div></details>
+    <details class="tool project yes"><summary><span><b>匯出</b><small>已在 Premiere 中成功</small></span></summary><div><p>把序列匯出成 H.264 影片。檔案會出現在對話裡，旁邊有個按鈕，可以在資料夾中顯示它。</p><q class="ask">把這個序列匯出成適合 YouTube 的版本</q></div></details>
+    <details class="tool project"><summary><span><b>專案整理</b><small>僅模擬測試</small></span></summary><div><p>建立項目匣和序列，在大幅變更之前複製序列，匯入檔案，替片段取清楚的名稱。</p><q class="ask">把音樂和圖片分別放進各自的項目匣</q></div></details>
+    <details class="tool project"><summary><span><b>文件與檔案</b><small>僅模擬測試</small></span></summary><div><p>讀取並產生 Word、Excel、PDF 和 ZIP 檔，以及圖片、影片和聲音。附上一份腳本，就能請它照著剪。你的原始檔案不會被更動。</p><q class="ask">把腳本寫成 Word 檔</q></div></details>
+  </div>
+</div></section>
+
+<section class="panel"><div class="wrap">
+  <h2>一個面板，就在時間軸旁邊</h2>
+  <p class="lead">Vibe Editor 和其他面板一樣在 Premiere 裡開啟。按一個頁面看看。</p>
+  <div class="tour">
+    <div class="tabs">
+      <label class="tab"><input type="radio" name="panel" id="p-chat" autocomplete="off" checked><b>對話</b><span>用任何語言書寫。用加號按鈕附上圖片、聲音、影片或文件。每項變更都會出現在對話裡，並附有各自的復原。</span></label>
+      <label class="tab"><input type="radio" name="panel" id="p-plugins" autocomplete="off"><b>外掛</b><span>55 個由其他作者製作的免費外掛和套件，附有作者姓名和授權。按安裝，檔案就會放到 Premiere 尋找的位置。</span></label>
+      <label class="tab"><input type="radio" name="panel" id="p-settings" autocomplete="off"><b>設定</b><span>選擇語言，要求每次變更都先經你核准，單獨開關各個工作流程。你也可以關閉用到 Adobe 未公開說明的 Premiere 功能的部分。</span></label>
+      <label class="tab"><input type="radio" name="panel" id="p-about" autocomplete="off"><b>關於</b><span>版本、專案頁面，以及傳送建議或回報問題的按鈕。</span></label>
+    </div>
+    <div class="views">
+      <img class="v-chat" src="../img/panel-chat.webp" width="870" height="664" loading="lazy" alt="對話">
+      <img class="v-plugins" src="../img/panel-plugins.webp" width="870" height="664" loading="lazy" alt="外掛">
+      <img class="v-settings" src="../img/panel-settings.webp" width="870" height="664" loading="lazy" alt="設定">
+      <img class="v-about" src="../img/panel-about.webp" width="870" height="664" loading="lazy" alt="關於">
+    </div>
+  </div>
+</div></section>
+
+<section class="film" id="film"><div class="wrap">
+  <h2>三則訊息做出的 45 秒短片</h2>
+  <p class="lead">第一則訊息要求做一部關於 Voyager 的紀錄片。Claude 寫了腳本，找到圖片和音樂，搭好了序列。另外兩則訊息修正了畫面構圖。</p>
+  <div class="screen"><video controls playsinline preload="none" width="1920" height="1080" poster="../img/voyager.webp" aria-label="Voyager"><source src="../img/voyager.mp4" type="video/mp4"></video></div>
+  <p class="credit">圖片來自 NASA、Kevin M. Gill、Justin Cowart 等，部分採用 CC BY 2.0，經過裁切和放大。音樂：bainmack，CC0。 <a href="https://github.com/pzxe/vibe-editor/blob/main/assets/demo/CREDITS.md">所有來源與授權</a></p>
+</div></section>
+
+<section class="can plug"><div class="wrap">
+  <h2>55 個來自其他作者的免費外掛</h2>
+  <p class="lead">選一個類別查看名稱。每個都連結到作者的頁面。我們沒有在 Premiere 裡逐一測試過。</p>
+  <div class="picks">
+    <label class="pick"><input type="radio" name="plug" id="g-editing" autocomplete="off" checked><em>13</em><span>剪輯與字幕</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-effects" autocomplete="off"><em>4</em><span>視訊效果</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-sound" autocomplete="off"><em>13</em><span>聲音</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-overlays" autocomplete="off"><em>14</em><span>疊加素材</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-looks" autocomplete="off"><em>5</em><span>調色風格</span></label>
+    <label class="pick"><input type="radio" name="plug" id="g-sfx" autocomplete="off"><em>6</em><span>音效</span></label>
+  </div>
+  <div class="shelves">
+    <ul class="shelf editing"><li><a href="https://github.com/fayewave/OpenCurve"><b dir="ltr">OpenCurve</b><small>作者： <bdi>Faye</bdi></small></a></li><li><a href="https://github.com/eusouored/dynamic-cut"><b dir="ltr">Dynamic Cut</b><small>作者： <bdi>Dynamic</bdi></small></a></li><li><a href="https://github.com/kimichenn/file-order-randomizer"><b dir="ltr">File Order Randomizer</b><small>作者： <bdi>Kimi Chen</bdi></small></a></li><li><a href="https://github.com/wabimochi/2dActorTools"><b dir="ltr">2dActorTools</b><small>作者： <bdi>wabimochi</bdi></small></a></li><li><a href="https://github.com/Kuredew/adobe-discord-rpc"><b dir="ltr">Discord status</b><small>作者： <bdi>Kuredew</bdi></small></a></li><li><a href="https://github.com/tmoroney/auto-subs"><b dir="ltr">AutoSubs</b><small>作者： <bdi>Tom Moroney</bdi></small></a></li><li><a href="https://github.com/SysAdminDoc/OpenCut"><b dir="ltr">OpenCut</b><small>作者： <bdi>SysAdminDoc</bdi></small></a></li><li><a href="https://github.com/Bulka0a/VoidCutter"><b dir="ltr">VoidCutter</b><small>作者： <bdi>Bulka0a</bdi></small></a></li><li><a href="https://github.com/theakilvijay/premiere-auto-import"><b dir="ltr">Auto Import</b><small>作者： <bdi>theakilvijay</bdi></small></a></li><li><a href="https://github.com/hughminhphan/premiere-folder-watch"><b dir="ltr">Folder Watch</b><small>作者： <bdi>hughminhphan</bdi></small></a></li><li><a href="https://github.com/eusouored/dynamic-anchor"><b dir="ltr">Dynamic Anchor</b><small>作者： <bdi>Dynamic</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">DAEDAL panels</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://github.com/eryukselaskar/premiere-tr-plugin"><b dir="ltr">TR Altyazı</b><small>作者： <bdi>eryukselaskar</bdi></small></a></li></ul>
+    <ul class="shelf effects"><li><a href="https://gyroflow.xyz"><b dir="ltr">Gyroflow</b><small>作者： <bdi>Gyroflow</bdi></small></a></li><li><a href="https://ntsc.rs"><b dir="ltr">ntsc-rs</b><small>作者： <bdi>valadaptive</bdi></small></a></li><li><a href="https://github.com/lukaszomasta/Flomfy_Denoise_OFX"><b dir="ltr">Flomfy Denoise</b><small>作者： <bdi>lukaszomasta</bdi></small></a></li><li><a href="https://github.com/Kemerd/OpenOSV"><b dir="ltr">OpenOSV</b><small>作者： <bdi>Kemerd</bdi></small></a></li></ul>
+    <ul class="shelf sound"><li><a href="https://github.com/werman/noise-suppression-for-voice"><b dir="ltr">RNNoise</b><small>作者： <bdi>werman</bdi></small></a></li><li><a href="https://github.com/lucianodato/noise-repellent"><b dir="ltr">Noise Repellent</b><small>作者： <bdi>lucianodato</bdi></small></a></li><li><a href="https://github.com/ZL-Audio/ZLEqualizer"><b dir="ltr">ZL Equalizer 2</b><small>作者： <bdi>ZL Audio</bdi></small></a></li><li><a href="https://github.com/ZL-Audio/ZLCompressor"><b dir="ltr">ZL Compressor</b><small>作者： <bdi>ZL Audio</bdi></small></a></li><li><a href="https://github.com/ZL-Audio/ZLSplitter"><b dir="ltr">ZL Splitter</b><small>作者： <bdi>ZL Audio</bdi></small></a></li><li><a href="https://github.com/michaelwillis/dragonfly-reverb"><b dir="ltr">Dragonfly Reverb</b><small>作者： <bdi>Michael Willis</bdi></small></a></li><li><a href="https://surge-synthesizer.github.io"><b dir="ltr">Surge XT Effects</b><small>作者： <bdi>Surge Synth Team</bdi></small></a></li><li><a href="https://github.com/jerryuhoo/Fire"><b dir="ltr">Fire</b><small>作者： <bdi>jerryuhoo</bdi></small></a></li><li><a href="https://github.com/mzuther/Squeezer"><b dir="ltr">Squeezer</b><small>作者： <bdi>Martin Zuther</bdi></small></a></li><li><a href="https://github.com/mzuther/K-Meter"><b dir="ltr">K-Meter</b><small>作者： <bdi>Martin Zuther</bdi></small></a></li><li><a href="https://github.com/igorski/transformant"><b dir="ltr">Transformant</b><small>作者： <bdi>Igor Zinken</bdi></small></a></li><li><a href="https://github.com/igorski/homecorrupter"><b dir="ltr">Homecorrupter</b><small>作者： <bdi>Igor Zinken</bdi></small></a></li><li><a href="https://github.com/igorski/regrader"><b dir="ltr">Regrader</b><small>作者： <bdi>Igor Zinken</bdi></small></a></li></ul>
+    <ul class="shelf overlays"><li><a href="https://github.com/Alex25820/Universal-Timer"><b dir="ltr">Universal Timer</b><small>作者： <bdi>Alex25820</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film grain</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film grain, more kinds</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Light leaks and burns</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film burns</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Optical flares</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Bokeh and particles</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Analog distortion</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film damage</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film frames</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Camera overlays</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Split screens</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Letterbox and safe guides</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Countdowns and slates</b><small>作者： <bdi>DAEDAL</bdi></small></a></li></ul>
+    <ul class="shelf looks"><li><a href="https://daedal.art"><b dir="ltr">Cinematic looks</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Film and mono looks</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Clean commercial looks</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Travel looks</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Wedding looks</b><small>作者： <bdi>DAEDAL</bdi></small></a></li></ul>
+    <ul class="shelf sfx"><li><a href="https://daedal.art"><b dir="ltr">Transition sounds</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Whoosh library</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Cinematic impacts</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Risers and tension</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Trailer sounds</b><small>作者： <bdi>DAEDAL</bdi></small></a></li><li><a href="https://daedal.art"><b dir="ltr">Interface sounds</b><small>作者： <bdi>DAEDAL</bdi></small></a></li></ul>
+  </div>
+  <p class="fine"><a href="https://github.com/pzxe/vibe-editor/blob/main/docs/PLUGIN_CREDITS.md">所有作者與授權</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>改什麼，由你決定</h2>
+  <div class="rules">
+    <div><h3>一般剪輯立即執行</h3><p>移動、修剪、文字、效果和標記會馬上完成。事先會在你的專案裡儲存一份序列副本。</p></div>
+    <div><h3>刪除要等你點頭</h3><p>刪除片段之前，會出現一張列出各步驟的卡片，附有「執行」和「取消」。你也可以要求每次變更前都出現這張卡片。</p></div>
+    <div><h3>在對話裡就能撤回</h3><p>「復原」會一步一步退回變更。剪切之後，「還原」會找回儲存的副本。Premiere 內建的 Ctrl+Z 也同樣有效。</p></div>
+    <div><h3>出問題時會告訴你</h3><p>如果 Premiere 拒絕了某一步，或是不再回應，對話裡會說明哪些步驟執行了，哪些沒有。</p></div>
+  </div>
+  <h2 class="second">哪些留在本機，哪些會送出去</h2>
+  <div class="where">
+    <div class="stay"><h3>留在你的電腦上</h3><ul><li>你的影片和聲音檔</li><li>語音辨識、停頓剪切和聲音清理</li><li>你的對話、設定和變更記錄</li><li>你的 API 金鑰，加密儲存</li></ul></div>
+    <div class="go"><h3>傳送給 Anthropic</h3><ul><li>你在對話裡寫的和附上的內容</li><li>Claude 讀取的時間軸資訊</li><li>它查看的單一影格</li><li>說話內容的文字（在它讀取時）</li></ul></div>
+    <div class="web"><h3>你提出要求時才會連網</h3><ul><li>搜尋圖片、聲音和影片</li><li>開啟你貼上的連結</li><li>下載外掛或語音辨識</li></ul></div>
+  </div>
+  <p class="lead">Vibe Editor 沒有帳號，也不會傳送使用統計。</p>
+</div></section>
+
+<section class="install" id="install"><div class="wrap">
+  <h2>五步安裝 Vibe Editor</h2>
+  <p class="lead">只為你的 Windows 帳號安裝，不會更動你的 Premiere 專案。</p>
+  <div class="cols">
+    <div>
+      <ol class="steps">
+        <li><span>下載安裝檔並開啟。</span></li>
+        <li><span>如果 Windows 跳出藍色警告，按<b>其他資訊</b>，再按<b>仍要執行</b>。安裝程式目前還沒有簽章。</span></li>
+        <li><span>保持勾選<b>Add the panel to Premiere Pro</b> (將面板加入 Premiere Pro)，完成安裝。</span></li>
+        <li><span>重新啟動 Premiere，開啟一個專案副本，選擇 <b dir="ltr">Window &gt; Extensions &gt; Vibe Editor</b>。</span></li>
+        <li><span>按面板頂端的 Claude 按鈕，貼上你的 API 金鑰，寫下第一則請求。</span></li>
+      </ol>
+      <a class="btn" href="https://github.com/pzxe/vibe-editor/releases/download/v0.3.0/VibeEditor-0.3.0-with-panel-setup.exe">下載 Windows 版</a>
+      <p class="fine"><a href="https://github.com/pzxe/vibe-editor/releases/latest">所有檔案與檢查碼</a></p>
+    </div>
+    <div class="pic"><img src="../img/desktop-zh-Hant.webp" width="599" height="557" loading="lazy" alt="Vibe Editor 桌面視窗，顯示哪些已就緒以及如何開始"></div>
+  </div>
+  <h3>你需要準備</h3>
+  <dl class="need">
+    <div><dt>Windows</dt><dd>10 或 11，64 位元</dd></div>
+    <div><dt>Premiere Pro</dt><dd>26.3 或更新版本</dd></div>
+    <div><dt>Claude</dt><dd>你自己的 Anthropic API 金鑰。費用由 Anthropic 依你的用量向你收取。</dd></div>
+    <div><dt>字幕和圖形</dt><dd>Chrome 或 Edge</dd></div>
+    <div><dt>語音辨識</dt><dd>在設定中下載一次 591 MB</dd></div>
+  </dl>
+</div></section>
+
+<section class="ask-us" id="questions"><div class="wrap cols">
+  <h2>下載之前的常見問題</h2>
+  <div>
+    <details name="faq"><summary><span>真的免費嗎？</span></summary><p>是的。Vibe Editor 不收費，也不需要帳號。使用 API 金鑰產生的費用由 Anthropic 向你收取，金額取決於你選的 Claude 模型和你的用量。</p></details>
+    <details name="faq"><summary><span>完成度如何？</span></summary><p>這是早期版本。帶綠點的功能和那支短片，都是在 Premiere 裡用開發版做的，其中 Claude 透過 Claude Code 回答。下載版的聊天使用你自己的 API 金鑰，這一點還沒有在 Premiere 裡試過。請在專案副本上操作。</p></details>
+    <details name="faq"><summary><span>還有什麼不能用？</span></summary><p>標題裡單一個詞使用獨立顏色，在 Premiere 裡不會顯示，有兩種字幕樣式依賴這一點。沒有動態遮罩、色輪和巢狀序列。它也無法啟動 Premiere 內建的轉錄。</p></details>
+    <details name="faq"><summary><span>會把我的專案搞壞嗎？</span></summary><p>每次變更之前它都會儲存序列副本，你也可以在對話裡復原。它畢竟還是早期軟體，所以請另外保留一份專案檔的副本。</p></details>
+    <details name="faq"><summary><span>需要會剪輯嗎？</span></summary><p>可以從描述你想要的結果開始。想細部調整時，懂 Premiere 會有幫助，因為所有東西都是一般的片段、文字和關鍵影格。</p></details>
+    <details name="faq"><summary><span>Premiere 更新後會失效嗎？</span></summary><p>會，部分功能可能失效。有些操作用到了 Adobe 未公開說明的 Premiere 功能。你可以在設定中關閉這一部分。</p></details>
+    <details name="faq"><summary><span>能用在 Mac 或其他剪輯軟體上嗎？</span></summary><p>不能。它只為 Windows 版 Adobe Premiere Pro 製作。</p></details>
+    <details name="faq"><summary><span>怎麼解除安裝？</span></summary><p>開啟 Windows 設定，選擇「應用程式」，找到 Vibe Editor 並解除安裝。它會詢問是否一併刪除你的對話和設定。</p></details>
+  </div>
+</div></section>
+
+<section class="world"><div class="wrap">
+  <h2>支援 22 種語言</h2>
+  <p class="lead">面板、桌面應用程式和本網站都提供所有這些語言，聊天時你可以使用任何語言。大部分翻譯是 AI 完成的。如果發現錯誤，請幫忙更正。 <a href="https://github.com/pzxe/vibe-editor/blob/main/docs/TRANSLATING.md">更正翻譯</a></p>
+  <ul class="names big"><li><a href="../" lang="en" hreflang="en">English</a></li><li><a href="../ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="../bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="../de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../fa/" lang="fa" hreflang="fa">فارسی</a></li><li><a href="../fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="../hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="../id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="../it/" lang="it" hreflang="it">Italiano</a></li><li><a href="../ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="../ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="../pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="../pt/" lang="pt" hreflang="pt">Português</a></li><li><a href="../ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="../th/" lang="th" hreflang="th">ไทย</a></li><li><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="../ur/" lang="ur" hreflang="ur">اردو</a></li><li><a href="../vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="../zh-Hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="../zh-Hant/" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a></li></ul>
+</div></section>
+
+<section class="join"><div class="wrap">
+  <h2>一起來做吧</h2>
+  <p>程式碼以 Apache-2.0 開源，無論你寫程式或只做剪輯，都歡迎。幫它加個星，能讓更多剪輯師找到它。</p>
+  <div class="actions"><a class="btn main" href="https://github.com/pzxe/vibe-editor" aria-label="在 GitHub 上加星"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg>在 GitHub 上加星</a><a class="btn star" href="https://github.com/pzxe/vibe-editor/blob/main/CONTRIBUTING.md">看看怎麼幫忙</a></div>
+  <ul class="ways">
+    <li><a href="https://github.com/pzxe/vibe-editor/issues"><b>你在用 Premiere 剪輯</b><span>在專案副本上試試，告訴我們哪裡出了問題</span></a></li>
+    <li><a href="https://github.com/pzxe/vibe-editor/issues/new"><b>你有個想法</b><span>寫下來，一句話就夠</span></a></li>
+    <li><a href="https://github.com/pzxe/vibe-editor/blob/main/docs/TRANSLATING.md"><b>你會說其他語言</b><span>更正 AI 做的翻譯</span></a></li>
+    <li><a href="https://github.com/pzxe/vibe-editor/blob/main/docs/REAL_PREMIERE_CHECKLIST.md"><b>你會寫程式</b><span>從還需要測試的清單裡挑一項</span></a></li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <nav><a href="https://github.com/pzxe/vibe-editor">GitHub 上的程式碼</a><a href="https://github.com/pzxe/vibe-editor/issues">回報問題</a><a href="https://github.com/pzxe/vibe-editor/blob/main/CHANGELOG.md">更新內容</a><a href="https://github.com/pzxe/vibe-editor/blob/main/docs/PLUGIN_CREDITS.md">外掛作者</a><a href="https://github.com/pzxe/vibe-editor/blob/main/LICENSE">授權</a></nav>
+  <p>Vibe Editor 是獨立專案，並非由 Adobe 或 Anthropic 製作或認可。Adobe 和 Premiere Pro 是 Adobe 的商標。Claude 是 Anthropic 的商標。字型：IBM Plex Sans Arabic，SIL Open Font License。</p>
+</div></footer>
+</body>
+</html>
