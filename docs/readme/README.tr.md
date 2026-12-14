@@ -1,8 +1,8 @@
-<p align="center"><img src="../../assets/brand/logo-512.png" alt="Vibe Editor" width="150"></p>
+<p align="center"><img src="../../assets/brand/banner.png" alt="Vibe coding? Nahhhh. Vibe editing." width="100%"></p>
 
 <h1 align="center">Vibe Editor</h1>
 
-<p align="center"><b>Adobe Premiere Pro'nun içinde çalışan, ücretsiz ve açık kaynaklı bir yapay zekâ asistanı.</b><br>Ne istediğini sohbete yaz, zaman çizelgeni düzenlesin. Başlıklar, altyazılar ve hareket Premiere’in kendi metni ve anahtar kareleri olarak kalır; sonradan elle değiştirebilirsin.</p>
+<p align="center"><b>Vibe coding? Nahhhh. Vibe editing.</b><br><b>Adobe Premiere Pro'nun içinde çalışan, ücretsiz ve açık kaynaklı bir yapay zekâ asistanı.</b><br>Ne istediğini sohbete yaz, zaman çizelgeni düzenlesin. Başlıklar, altyazılar ve hareket Premiere’in kendi metni ve anahtar kareleri olarak kalır; sonradan elle değiştirebilirsin.</p>
 
 <p align="center"><a href="https://github.com/pzxe/vibe-editor/releases"><b>Windows için indir</b></a> · Sürüm 0.3.0 · Ücretsiz · Apache-2.0</p>
 
@@ -102,6 +102,10 @@ Eklentiler sayfası şu kişilerin çalışmalarına götürür. Teşekkürler:
 [@fayewave](https://github.com/fayewave) · [@eusouored](https://github.com/eusouored) · [@kimichenn](https://github.com/kimichenn) · [@wabimochi](https://github.com/wabimochi) · [@Kuredew](https://github.com/Kuredew) · [@tmoroney](https://github.com/tmoroney) · [@SysAdminDoc](https://github.com/SysAdminDoc) · [@Bulka0a](https://github.com/Bulka0a) · [@theakilvijay](https://github.com/theakilvijay) · [@hughminhphan](https://github.com/hughminhphan) · [@gyroflow](https://github.com/gyroflow) · [@ntsc-rs](https://github.com/ntsc-rs) · [@lukaszomasta](https://github.com/lukaszomasta) · [@Kemerd](https://github.com/Kemerd) · [@werman](https://github.com/werman) · [@lucianodato](https://github.com/lucianodato) · [@ZL-Audio](https://github.com/ZL-Audio) · [@michaelwillis](https://github.com/michaelwillis) · [@surge-synthesizer](https://github.com/surge-synthesizer) · [@jerryuhoo](https://github.com/jerryuhoo) · [@mzuther](https://github.com/mzuther) · [@igorski](https://github.com/igorski) · [@Alex25820](https://github.com/Alex25820) · [@luciansofronie](https://github.com/luciansofronie) · [@eryukselaskar](https://github.com/eryukselaskar)
 
 [Lisanslarla birlikte tam liste](../PLUGIN_CREDITS.md)
+
+## Gel, birlikte geliştirelim
+
+Vibe Editor ücretsiz, kodu açık ve geliştirilecek çok şey var. Kod yazan da yalnızca kurgu yapan da, herkes davetli. Dene ve [neyin bozulduğunu söyle](https://github.com/pzxe/vibe-editor/issues), bir fikir yaz, bir çeviriyi düzelt ya da kodu değiştir. Projeyi kopyalayıp kendi aracını da yapabilirsin. [Nasıl katkı verilir](../../CONTRIBUTING.md)
 
 ## Yardım ve fikirler
 

@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/brand/logo-512.png" alt="Vibe Editor" width="150"></p>
+<p align="center"><img src="assets/brand/banner.png" alt="Vibe coding? Nahhhh. Vibe editing." width="100%"></p>
 
 <h1 align="center">Vibe Editor</h1>
 
-<p align="center"><b>A free, open-source AI assistant inside Adobe Premiere Pro.</b><br>Say what you want in the chat and it edits your timeline. Titles, captions and movement stay Premiere's own text and keyframes, so you can change them by hand afterwards.</p>
+<p align="center"><b>Vibe coding? Nahhhh. Vibe editing.</b><br>Vibe Editor is a free, open-source AI assistant inside Adobe Premiere Pro. Say the edit in the chat and it lands on your timeline. Titles, captions and movement stay Premiere's own text and keyframes, so you can change them by hand afterwards.</p>
 
 <p align="center"><a href="https://github.com/pzxe/vibe-editor/releases"><b>Download for Windows</b></a> · Version 0.3.0 · Free · Apache-2.0</p>
 
@@ -11,6 +11,12 @@
 ![One message in the chat cuts three clips, adds movement, dissolves and titles, and the result plays in Premiere Pro](assets/demo/edit.gif)
 
 > **Early version. Please read this first.** Cutting, movement, cross dissolves, text, picture and music search and export have worked in Premiere Pro 26.5.1. Much of the rest has been tested only on a simulated Premiere. Work on a copy of your project, and [tell us](https://github.com/pzxe/vibe-editor/issues) what goes wrong.
+
+## What is vibe editing?
+
+You describe the cut and keep your eyes on the picture. "Make every clip four seconds, push in slowly, put a big title on the first one." Claude does the clicking in your open sequence. You watch it, say what feels off, and it changes that.
+
+You can grab any clip, title or keyframe yourself at any moment, because it is all normal Premiere material.
 
 ## Why Vibe Editor
 
@@ -116,6 +122,31 @@ The Plugins page points to the work of these people. Thank you:
 [@fayewave](https://github.com/fayewave) · [@eusouored](https://github.com/eusouored) · [@kimichenn](https://github.com/kimichenn) · [@wabimochi](https://github.com/wabimochi) · [@Kuredew](https://github.com/Kuredew) · [@tmoroney](https://github.com/tmoroney) · [@SysAdminDoc](https://github.com/SysAdminDoc) · [@Bulka0a](https://github.com/Bulka0a) · [@theakilvijay](https://github.com/theakilvijay) · [@hughminhphan](https://github.com/hughminhphan) · [@gyroflow](https://github.com/gyroflow) · [@ntsc-rs](https://github.com/ntsc-rs) · [@lukaszomasta](https://github.com/lukaszomasta) · [@Kemerd](https://github.com/Kemerd) · [@werman](https://github.com/werman) · [@lucianodato](https://github.com/lucianodato) · [@ZL-Audio](https://github.com/ZL-Audio) · [@michaelwillis](https://github.com/michaelwillis) · [@surge-synthesizer](https://github.com/surge-synthesizer) · [@jerryuhoo](https://github.com/jerryuhoo) · [@mzuther](https://github.com/mzuther) · [@igorski](https://github.com/igorski) · [@Alex25820](https://github.com/Alex25820) · [@luciansofronie](https://github.com/luciansofronie) · [@eryukselaskar](https://github.com/eryukselaskar)
 
 [The full list, with licenses](docs/PLUGIN_CREDITS.md)
+
+## Come build it with us
+
+Vibe Editor is free, the code is open under Apache-2.0, and it has plenty left to improve. Everyone is welcome to work on it, whether you write code or only edit.
+
+| If you | You can |
+|---|---|
+| Edit in Premiere | Try it on a copy of a project and [tell us what broke](https://github.com/pzxe/vibe-editor/issues) |
+| Have an idea | [Write it down](https://github.com/pzxe/vibe-editor/issues/new). One sentence is enough |
+| Speak another language | Correct [one of the 21 AI-made translations](docs/TRANSLATING.md) |
+| Write code | Pick a row that failed or was never run in [the Premiere checklist](docs/REAL_PREMIERE_CHECKLIST.md). Giving one word its own color is a good first one |
+| Make plugins | Ask us to add yours to the Plugins page, or to change how it is listed |
+
+You can also copy the project and turn it into something of your own. [How to contribute](CONTRIBUTING.md).
+
+## Spread the vibe
+
+If you know an editor who is tired of doing the same cut two hundred times, send them this page. A post you can copy:
+
+> Vibe coding? Nahhhh. Vibe editing.
+> I say the edit, and it lands on my Premiere Pro timeline. Free and open source: https://github.com/pzxe/vibe-editor
+
+The [banner](assets/brand/banner.png) and the [GIFs](assets/demo) may be used in posts and videos about Vibe Editor. The Voyager film needs [its credits](assets/demo/CREDITS.md) next to it. Made something with it? Show it in [Issues](https://github.com/pzxe/vibe-editor/issues).
+
+The words on this page were written with the help of [marketingskills](https://github.com/coreyhaines31/marketingskills) by [@coreyhaines31](https://github.com/coreyhaines31), a free collection of marketing guides for AI assistants (MIT). One of its rules fits this project well: claim only what you can show. That is why this page also lists what does not work yet.
 
 ## Help and ideas
 

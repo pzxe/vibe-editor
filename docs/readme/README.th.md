@@ -1,8 +1,8 @@
-<p align="center"><img src="../../assets/brand/logo-512.png" alt="Vibe Editor" width="150"></p>
+<p align="center"><img src="../../assets/brand/banner.png" alt="Vibe coding? Nahhhh. Vibe editing." width="100%"></p>
 
 <h1 align="center">Vibe Editor</h1>
 
-<p align="center"><b>ผู้ช่วย AI ฟรีแบบโอเพนซอร์สใน Adobe Premiere Pro</b><br>พิมพ์สิ่งที่ต้องการในแชต แล้วโปรแกรมจะแก้ไทม์ไลน์ให้ ชื่อเรื่อง คำบรรยาย และการเคลื่อนไหวยังเป็นข้อความและคีย์เฟรมของ Premiere เอง คุณจึงแก้ด้วยมือทีหลังได้</p>
+<p align="center"><b>Vibe coding? Nahhhh. Vibe editing.</b><br><b>ผู้ช่วย AI ฟรีแบบโอเพนซอร์สใน Adobe Premiere Pro</b><br>พิมพ์สิ่งที่ต้องการในแชต แล้วโปรแกรมจะแก้ไทม์ไลน์ให้ ชื่อเรื่อง คำบรรยาย และการเคลื่อนไหวยังเป็นข้อความและคีย์เฟรมของ Premiere เอง คุณจึงแก้ด้วยมือทีหลังได้</p>
 
 <p align="center"><a href="https://github.com/pzxe/vibe-editor/releases"><b>ดาวน์โหลดสำหรับ Windows</b></a> · เวอร์ชัน 0.3.0 · ฟรี · Apache-2.0</p>
 
@@ -102,6 +102,10 @@
 [@fayewave](https://github.com/fayewave) · [@eusouored](https://github.com/eusouored) · [@kimichenn](https://github.com/kimichenn) · [@wabimochi](https://github.com/wabimochi) · [@Kuredew](https://github.com/Kuredew) · [@tmoroney](https://github.com/tmoroney) · [@SysAdminDoc](https://github.com/SysAdminDoc) · [@Bulka0a](https://github.com/Bulka0a) · [@theakilvijay](https://github.com/theakilvijay) · [@hughminhphan](https://github.com/hughminhphan) · [@gyroflow](https://github.com/gyroflow) · [@ntsc-rs](https://github.com/ntsc-rs) · [@lukaszomasta](https://github.com/lukaszomasta) · [@Kemerd](https://github.com/Kemerd) · [@werman](https://github.com/werman) · [@lucianodato](https://github.com/lucianodato) · [@ZL-Audio](https://github.com/ZL-Audio) · [@michaelwillis](https://github.com/michaelwillis) · [@surge-synthesizer](https://github.com/surge-synthesizer) · [@jerryuhoo](https://github.com/jerryuhoo) · [@mzuther](https://github.com/mzuther) · [@igorski](https://github.com/igorski) · [@Alex25820](https://github.com/Alex25820) · [@luciansofronie](https://github.com/luciansofronie) · [@eryukselaskar](https://github.com/eryukselaskar)
 
 [รายการทั้งหมดพร้อมสัญญาอนุญาต](../PLUGIN_CREDITS.md)
+
+## มาสร้างด้วยกัน
+
+Vibe Editor ใช้ฟรี โค้ดเปิดเผย และยังปรับปรุงได้อีกมาก ยินดีต้อนรับทุกคน ไม่ว่าจะเขียนโค้ดหรือตัดต่ออย่างเดียว ลองใช้แล้ว[บอกเราว่าอะไรใช้ไม่ได้](https://github.com/pzxe/vibe-editor/issues) เขียนไอเดีย แก้คำแปล หรือแก้โค้ดก็ได้ จะคัดลอกโปรเจกต์ไปสร้างเป็นของตัวเองก็ได้เช่นกัน [วิธีมีส่วนร่วม](../../CONTRIBUTING.md)
 
 ## ขอความช่วยเหลือและเสนอความคิด
 

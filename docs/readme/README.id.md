@@ -1,8 +1,8 @@
-<p align="center"><img src="../../assets/brand/logo-512.png" alt="Vibe Editor" width="150"></p>
+<p align="center"><img src="../../assets/brand/banner.png" alt="Vibe coding? Nahhhh. Vibe editing." width="100%"></p>
 
 <h1 align="center">Vibe Editor</h1>
 
-<p align="center"><b>Asisten AI gratis dan open source di dalam Adobe Premiere Pro.</b><br>Tulis keinginanmu di chat dan ia mengedit timeline-mu. Judul, teks terjemahan, dan gerakan tetap berupa teks dan keyframe milik Premiere, jadi kamu bisa mengubahnya sendiri setelahnya.</p>
+<p align="center"><b>Vibe coding? Nahhhh. Vibe editing.</b><br><b>Asisten AI gratis dan open source di dalam Adobe Premiere Pro.</b><br>Tulis keinginanmu di chat dan ia mengedit timeline-mu. Judul, teks terjemahan, dan gerakan tetap berupa teks dan keyframe milik Premiere, jadi kamu bisa mengubahnya sendiri setelahnya.</p>
 
 <p align="center"><a href="https://github.com/pzxe/vibe-editor/releases"><b>Unduh untuk Windows</b></a> · Versi 0.3.0 · Gratis · Apache-2.0</p>
 
@@ -102,6 +102,10 @@ Halaman Plugin mengarah ke karya mereka. Terima kasih kepada:
 [@fayewave](https://github.com/fayewave) · [@eusouored](https://github.com/eusouored) · [@kimichenn](https://github.com/kimichenn) · [@wabimochi](https://github.com/wabimochi) · [@Kuredew](https://github.com/Kuredew) · [@tmoroney](https://github.com/tmoroney) · [@SysAdminDoc](https://github.com/SysAdminDoc) · [@Bulka0a](https://github.com/Bulka0a) · [@theakilvijay](https://github.com/theakilvijay) · [@hughminhphan](https://github.com/hughminhphan) · [@gyroflow](https://github.com/gyroflow) · [@ntsc-rs](https://github.com/ntsc-rs) · [@lukaszomasta](https://github.com/lukaszomasta) · [@Kemerd](https://github.com/Kemerd) · [@werman](https://github.com/werman) · [@lucianodato](https://github.com/lucianodato) · [@ZL-Audio](https://github.com/ZL-Audio) · [@michaelwillis](https://github.com/michaelwillis) · [@surge-synthesizer](https://github.com/surge-synthesizer) · [@jerryuhoo](https://github.com/jerryuhoo) · [@mzuther](https://github.com/mzuther) · [@igorski](https://github.com/igorski) · [@Alex25820](https://github.com/Alex25820) · [@luciansofronie](https://github.com/luciansofronie) · [@eryukselaskar](https://github.com/eryukselaskar)
 
 [Daftar lengkap beserta lisensinya](../PLUGIN_CREDITS.md)
+
+## Ayo bangun bersama
+
+Vibe Editor gratis, kodenya terbuka, dan masih banyak yang bisa diperbaiki. Semua orang dipersilakan ikut, baik kamu menulis kode maupun hanya mengedit. Coba dan [beri tahu kami apa yang rusak](https://github.com/pzxe/vibe-editor/issues), tulis ide, perbaiki terjemahan, atau ubah kodenya. Kamu juga boleh menyalin proyek ini dan membuat versimu sendiri. [Cara berkontribusi](../../CONTRIBUTING.md)
 
 ## Bantuan dan ide
 

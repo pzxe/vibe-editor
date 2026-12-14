@@ -1,8 +1,8 @@
-<p align="center"><img src="../../assets/brand/logo-512.png" alt="Vibe Editor" width="150"></p>
+<p align="center"><img src="../../assets/brand/banner.png" alt="Vibe coding? Nahhhh. Vibe editing." width="100%"></p>
 
 <h1 align="center">Vibe Editor</h1>
 
-<p align="center"><b>Adobe Premiere Pro 안에서 쓰는 무료 오픈 소스 AI 어시스턴트.</b><br>채팅에 원하는 것을 쓰면 타임라인을 편집합니다. 제목, 자막, 움직임은 Premiere 자체의 텍스트와 키프레임으로 남으므로 나중에 직접 바꿀 수 있습니다.</p>
+<p align="center"><b>Vibe coding? Nahhhh. Vibe editing.</b><br><b>Adobe Premiere Pro 안에서 쓰는 무료 오픈 소스 AI 어시스턴트.</b><br>채팅에 원하는 것을 쓰면 타임라인을 편집합니다. 제목, 자막, 움직임은 Premiere 자체의 텍스트와 키프레임으로 남으므로 나중에 직접 바꿀 수 있습니다.</p>
 
 <p align="center"><a href="https://github.com/pzxe/vibe-editor/releases"><b>Windows용 다운로드</b></a> · 버전 0.3.0 · 무료 · Apache-2.0</p>
 
@@ -102,6 +102,10 @@ Claude를 쓰면 내 메시지와, Claude에 필요한 이미지, 텍스트, 타
 [@fayewave](https://github.com/fayewave) · [@eusouored](https://github.com/eusouored) · [@kimichenn](https://github.com/kimichenn) · [@wabimochi](https://github.com/wabimochi) · [@Kuredew](https://github.com/Kuredew) · [@tmoroney](https://github.com/tmoroney) · [@SysAdminDoc](https://github.com/SysAdminDoc) · [@Bulka0a](https://github.com/Bulka0a) · [@theakilvijay](https://github.com/theakilvijay) · [@hughminhphan](https://github.com/hughminhphan) · [@gyroflow](https://github.com/gyroflow) · [@ntsc-rs](https://github.com/ntsc-rs) · [@lukaszomasta](https://github.com/lukaszomasta) · [@Kemerd](https://github.com/Kemerd) · [@werman](https://github.com/werman) · [@lucianodato](https://github.com/lucianodato) · [@ZL-Audio](https://github.com/ZL-Audio) · [@michaelwillis](https://github.com/michaelwillis) · [@surge-synthesizer](https://github.com/surge-synthesizer) · [@jerryuhoo](https://github.com/jerryuhoo) · [@mzuther](https://github.com/mzuther) · [@igorski](https://github.com/igorski) · [@Alex25820](https://github.com/Alex25820) · [@luciansofronie](https://github.com/luciansofronie) · [@eryukselaskar](https://github.com/eryukselaskar)
 
 [라이선스가 포함된 전체 목록](../PLUGIN_CREDITS.md)
+
+## 함께 만들어요
+
+Vibe Editor는 무료이고 코드가 공개되어 있으며, 개선할 것이 아직 많습니다. 코드를 쓰는 분도, 편집만 하는 분도 모두 환영합니다. 써 보고 [무엇이 안 됐는지 알려 주세요](https://github.com/pzxe/vibe-editor/issues). 아이디어를 적거나 번역을 고치거나 코드를 바꿔도 좋습니다. 프로젝트를 복사해 자신만의 도구를 만들어도 됩니다. [참여 방법](../../CONTRIBUTING.md)
 
 ## 도움말과 의견
 

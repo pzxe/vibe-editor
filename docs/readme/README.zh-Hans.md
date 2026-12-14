@@ -1,8 +1,8 @@
-<p align="center"><img src="../../assets/brand/logo-512.png" alt="Vibe Editor" width="150"></p>
+<p align="center"><img src="../../assets/brand/banner.png" alt="Vibe coding? Nahhhh. Vibe editing." width="100%"></p>
 
 <h1 align="center">Vibe Editor</h1>
 
-<p align="center"><b>Adobe Premiere Pro 内置的免费开源 AI 助手。</b><br>在聊天中写下你想要的，它就会编辑你的时间轴。标题、字幕和动作仍然是 Premiere 自己的文字和关键帧，之后你可以亲手修改。</p>
+<p align="center"><b>Vibe coding? Nahhhh. Vibe editing.</b><br><b>Adobe Premiere Pro 内置的免费开源 AI 助手。</b><br>在聊天中写下你想要的，它就会编辑你的时间轴。标题、字幕和动作仍然是 Premiere 自己的文字和关键帧，之后你可以亲手修改。</p>
 
 <p align="center"><a href="https://github.com/pzxe/vibe-editor/releases"><b>下载 Windows 版</b></a> · 版本 0.3.0 · 免费 · Apache-2.0</p>
 
@@ -102,6 +102,10 @@
 [@fayewave](https://github.com/fayewave) · [@eusouored](https://github.com/eusouored) · [@kimichenn](https://github.com/kimichenn) · [@wabimochi](https://github.com/wabimochi) · [@Kuredew](https://github.com/Kuredew) · [@tmoroney](https://github.com/tmoroney) · [@SysAdminDoc](https://github.com/SysAdminDoc) · [@Bulka0a](https://github.com/Bulka0a) · [@theakilvijay](https://github.com/theakilvijay) · [@hughminhphan](https://github.com/hughminhphan) · [@gyroflow](https://github.com/gyroflow) · [@ntsc-rs](https://github.com/ntsc-rs) · [@lukaszomasta](https://github.com/lukaszomasta) · [@Kemerd](https://github.com/Kemerd) · [@werman](https://github.com/werman) · [@lucianodato](https://github.com/lucianodato) · [@ZL-Audio](https://github.com/ZL-Audio) · [@michaelwillis](https://github.com/michaelwillis) · [@surge-synthesizer](https://github.com/surge-synthesizer) · [@jerryuhoo](https://github.com/jerryuhoo) · [@mzuther](https://github.com/mzuther) · [@igorski](https://github.com/igorski) · [@Alex25820](https://github.com/Alex25820) · [@luciansofronie](https://github.com/luciansofronie) · [@eryukselaskar](https://github.com/eryukselaskar)
 
 [附许可证的完整列表](../PLUGIN_CREDITS.md)
+
+## 一起来开发
+
+Vibe Editor 免费，代码开放，还有很多地方可以改进。无论你写代码还是只做剪辑，都欢迎参与。试用后[告诉我们哪里出了问题](https://github.com/pzxe/vibe-editor/issues)，写下一个想法，修正翻译，或者修改代码。你也可以复制这个项目，做成自己的工具。[如何参与](../../CONTRIBUTING.md)
 
 ## 帮助与建议
 

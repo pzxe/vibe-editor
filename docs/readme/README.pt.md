@@ -1,8 +1,8 @@
-<p align="center"><img src="../../assets/brand/logo-512.png" alt="Vibe Editor" width="150"></p>
+<p align="center"><img src="../../assets/brand/banner.png" alt="Vibe coding? Nahhhh. Vibe editing." width="100%"></p>
 
 <h1 align="center">Vibe Editor</h1>
 
-<p align="center"><b>Um assistente de IA gratuito e de código aberto dentro do Adobe Premiere Pro.</b><br>Escreva no chat o que você quer e ele edita a sua timeline. Títulos, legendas e movimento continuam sendo texto e quadros-chave do próprio Premiere, então depois você pode mudá-los à mão.</p>
+<p align="center"><b>Vibe coding? Nahhhh. Vibe editing.</b><br><b>Um assistente de IA gratuito e de código aberto dentro do Adobe Premiere Pro.</b><br>Escreva no chat o que você quer e ele edita a sua timeline. Títulos, legendas e movimento continuam sendo texto e quadros-chave do próprio Premiere, então depois você pode mudá-los à mão.</p>
 
 <p align="center"><a href="https://github.com/pzxe/vibe-editor/releases"><b>Baixar para Windows</b></a> · Versão 0.3.0 · Grátis · Apache-2.0</p>
 
@@ -102,6 +102,10 @@ A página de plugins leva ao trabalho destas pessoas. Obrigado a:
 [@fayewave](https://github.com/fayewave) · [@eusouored](https://github.com/eusouored) · [@kimichenn](https://github.com/kimichenn) · [@wabimochi](https://github.com/wabimochi) · [@Kuredew](https://github.com/Kuredew) · [@tmoroney](https://github.com/tmoroney) · [@SysAdminDoc](https://github.com/SysAdminDoc) · [@Bulka0a](https://github.com/Bulka0a) · [@theakilvijay](https://github.com/theakilvijay) · [@hughminhphan](https://github.com/hughminhphan) · [@gyroflow](https://github.com/gyroflow) · [@ntsc-rs](https://github.com/ntsc-rs) · [@lukaszomasta](https://github.com/lukaszomasta) · [@Kemerd](https://github.com/Kemerd) · [@werman](https://github.com/werman) · [@lucianodato](https://github.com/lucianodato) · [@ZL-Audio](https://github.com/ZL-Audio) · [@michaelwillis](https://github.com/michaelwillis) · [@surge-synthesizer](https://github.com/surge-synthesizer) · [@jerryuhoo](https://github.com/jerryuhoo) · [@mzuther](https://github.com/mzuther) · [@igorski](https://github.com/igorski) · [@Alex25820](https://github.com/Alex25820) · [@luciansofronie](https://github.com/luciansofronie) · [@eryukselaskar](https://github.com/eryukselaskar)
 
 [A lista completa, com licenças](../PLUGIN_CREDITS.md)
+
+## Venha construir com a gente
+
+O Vibe Editor é gratuito, o código é aberto e ainda há muito o que melhorar. Todo mundo é bem-vindo, quem programa e quem só edita. Experimente e [conte o que deu errado](https://github.com/pzxe/vibe-editor/issues), escreva uma ideia, corrija uma tradução ou mude o código. Você também pode copiar o projeto e criar algo seu. [Como contribuir](../../CONTRIBUTING.md)
 
 ## Ajuda e ideias
 

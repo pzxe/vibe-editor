@@ -1,6 +1,14 @@
 # Contributing to Vibe Editor
 
-Thank you for helping. The project is at an early stage, so the most valuable contributions right now are test results from real Premiere Pro versions, bug reports, and review of the design documents in `docs/`.
+Everyone is welcome here, and you do not have to write code. Useful right now:
+
+- **Use it on a copy of a project** and [report what broke](https://github.com/pzxe/vibe-editor/issues): what you asked for, what happened, and your Premiere version.
+- **Write down an idea.** One sentence is enough.
+- **Correct a translation.** 21 of them were made by AI. See [docs/TRANSLATING.md](docs/TRANSLATING.md).
+- **Try a row** of [the Premiere checklist](docs/REAL_PREMIERE_CHECKLIST.md) and send the result.
+- **Fix something.** A good first one: one word in its own color inside a text does not show in Premiere (row D37).
+
+Asking a question is fine too. The rest of this page is for people who change the code.
 
 ## Getting set up
 
@@ -17,8 +25,8 @@ pnpm dev
 
 These come from the project's design and are not negotiable in a pull request:
 
-1. **No project change without user approval.** Anything that modifies a Premiere project goes through the plan-and-approval pipeline. Do not add tools that mutate directly.
-2. **Documented APIs only.** No undocumented Premiere interfaces, no QE DOM, no patching of Adobe software, and nothing that circumvents licensing or DRM.
+1. **Every change can be taken back.** Anything that modifies a Premiere project goes through the edit pipeline, which checks it, saves a checkpoint and asks before removing things. Do not add tools that go around it.
+2. **Documented APIs first.** The one undocumented interface in use, QE, is used only where the documented ones cannot do the job, and only while *Full control of Premiere* is on in Settings. No patching of Adobe software, and nothing that circumvents licensing or DRM.
 3. **Be honest about capability.** If the Premiere API cannot do something, the tool must say so. Never report success for an operation that did not happen.
 4. **No secrets in the repository.** No API keys, tokens, account details or personal file paths, in code, tests, fixtures, logs or documentation.
 5. **The bridge stays local.** It binds to `127.0.0.1` only.

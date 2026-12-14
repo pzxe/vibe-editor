@@ -1,8 +1,8 @@
-<p align="center"><img src="../../assets/brand/logo-512.png" alt="Vibe Editor" width="150"></p>
+<p align="center"><img src="../../assets/brand/banner.png" alt="Vibe coding? Nahhhh. Vibe editing." width="100%"></p>
 
 <h1 align="center">Vibe Editor</h1>
 
-<p align="center"><b>Trợ lý AI miễn phí, mã nguồn mở, nằm ngay trong Adobe Premiere Pro.</b><br>Viết điều bạn muốn trong khung chat và nó chỉnh sửa timeline của bạn. Tiêu đề, phụ đề và chuyển động vẫn là chữ và keyframe của chính Premiere, nên sau đó bạn có thể tự tay thay đổi.</p>
+<p align="center"><b>Vibe coding? Nahhhh. Vibe editing.</b><br><b>Trợ lý AI miễn phí, mã nguồn mở, nằm ngay trong Adobe Premiere Pro.</b><br>Viết điều bạn muốn trong khung chat và nó chỉnh sửa timeline của bạn. Tiêu đề, phụ đề và chuyển động vẫn là chữ và keyframe của chính Premiere, nên sau đó bạn có thể tự tay thay đổi.</p>
 
 <p align="center"><a href="https://github.com/pzxe/vibe-editor/releases"><b>Tải về cho Windows</b></a> · Phiên bản 0.3.0 · Miễn phí · Apache-2.0</p>
 
@@ -102,6 +102,10 @@ Trang Plugin dẫn tới sản phẩm của những người này. Xin cảm ơn
 [@fayewave](https://github.com/fayewave) · [@eusouored](https://github.com/eusouored) · [@kimichenn](https://github.com/kimichenn) · [@wabimochi](https://github.com/wabimochi) · [@Kuredew](https://github.com/Kuredew) · [@tmoroney](https://github.com/tmoroney) · [@SysAdminDoc](https://github.com/SysAdminDoc) · [@Bulka0a](https://github.com/Bulka0a) · [@theakilvijay](https://github.com/theakilvijay) · [@hughminhphan](https://github.com/hughminhphan) · [@gyroflow](https://github.com/gyroflow) · [@ntsc-rs](https://github.com/ntsc-rs) · [@lukaszomasta](https://github.com/lukaszomasta) · [@Kemerd](https://github.com/Kemerd) · [@werman](https://github.com/werman) · [@lucianodato](https://github.com/lucianodato) · [@ZL-Audio](https://github.com/ZL-Audio) · [@michaelwillis](https://github.com/michaelwillis) · [@surge-synthesizer](https://github.com/surge-synthesizer) · [@jerryuhoo](https://github.com/jerryuhoo) · [@mzuther](https://github.com/mzuther) · [@igorski](https://github.com/igorski) · [@Alex25820](https://github.com/Alex25820) · [@luciansofronie](https://github.com/luciansofronie) · [@eryukselaskar](https://github.com/eryukselaskar)
 
 [Danh sách đầy đủ kèm giấy phép](../PLUGIN_CREDITS.md)
+
+## Hãy cùng xây dựng
+
+Vibe Editor miễn phí, mã nguồn mở và còn nhiều chỗ để cải thiện. Ai cũng được chào đón, dù bạn viết mã hay chỉ dựng phim. Hãy dùng thử và [cho chúng tôi biết điều gì bị lỗi](https://github.com/pzxe/vibe-editor/issues), viết một ý tưởng, sửa bản dịch hoặc thay đổi mã. Bạn cũng có thể sao chép dự án và làm thành công cụ của riêng mình. [Cách đóng góp](../../CONTRIBUTING.md)
 
 ## Trợ giúp và ý tưởng
 

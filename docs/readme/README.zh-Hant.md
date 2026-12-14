@@ -1,8 +1,8 @@
-<p align="center"><img src="../../assets/brand/logo-512.png" alt="Vibe Editor" width="150"></p>
+<p align="center"><img src="../../assets/brand/banner.png" alt="Vibe coding? Nahhhh. Vibe editing." width="100%"></p>
 
 <h1 align="center">Vibe Editor</h1>
 
-<p align="center"><b>Adobe Premiere Pro 內建的免費開源 AI 助理。</b><br>在聊天中寫下你想要的，它就會剪輯你的時間軸。標題、字幕和動態仍然是 Premiere 自己的文字和關鍵影格，之後你可以親手修改。</p>
+<p align="center"><b>Vibe coding? Nahhhh. Vibe editing.</b><br><b>Adobe Premiere Pro 內建的免費開源 AI 助理。</b><br>在聊天中寫下你想要的，它就會剪輯你的時間軸。標題、字幕和動態仍然是 Premiere 自己的文字和關鍵影格，之後你可以親手修改。</p>
 
 <p align="center"><a href="https://github.com/pzxe/vibe-editor/releases"><b>下載 Windows 版</b></a> · 版本 0.3.0 · 免費 · Apache-2.0</p>
 
@@ -102,6 +102,10 @@
 [@fayewave](https://github.com/fayewave) · [@eusouored](https://github.com/eusouored) · [@kimichenn](https://github.com/kimichenn) · [@wabimochi](https://github.com/wabimochi) · [@Kuredew](https://github.com/Kuredew) · [@tmoroney](https://github.com/tmoroney) · [@SysAdminDoc](https://github.com/SysAdminDoc) · [@Bulka0a](https://github.com/Bulka0a) · [@theakilvijay](https://github.com/theakilvijay) · [@hughminhphan](https://github.com/hughminhphan) · [@gyroflow](https://github.com/gyroflow) · [@ntsc-rs](https://github.com/ntsc-rs) · [@lukaszomasta](https://github.com/lukaszomasta) · [@Kemerd](https://github.com/Kemerd) · [@werman](https://github.com/werman) · [@lucianodato](https://github.com/lucianodato) · [@ZL-Audio](https://github.com/ZL-Audio) · [@michaelwillis](https://github.com/michaelwillis) · [@surge-synthesizer](https://github.com/surge-synthesizer) · [@jerryuhoo](https://github.com/jerryuhoo) · [@mzuther](https://github.com/mzuther) · [@igorski](https://github.com/igorski) · [@Alex25820](https://github.com/Alex25820) · [@luciansofronie](https://github.com/luciansofronie) · [@eryukselaskar](https://github.com/eryukselaskar)
 
 [附授權條款的完整清單](../PLUGIN_CREDITS.md)
+
+## 一起來開發
+
+Vibe Editor 免費，程式碼開放，還有很多地方可以改進。無論你寫程式還是只做剪輯，都歡迎參與。試用後[告訴我們哪裡出了問題](https://github.com/pzxe/vibe-editor/issues)，寫下一個想法，修正翻譯，或者修改程式碼。你也可以複製這個專案，做成自己的工具。[如何參與](../../CONTRIBUTING.md)
 
 ## 說明與建議
 

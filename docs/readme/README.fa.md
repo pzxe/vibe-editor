@@ -1,8 +1,8 @@
-<p align="center"><img src="../../assets/brand/logo-512.png" alt="Vibe Editor" width="150"></p>
+<p align="center"><img src="../../assets/brand/banner.png" alt="Vibe coding? Nahhhh. Vibe editing." width="100%"></p>
 
 <h1 align="center">Vibe Editor</h1>
 
-<p align="center"><b>یک دستیار هوش مصنوعی رایگان و متن‌باز داخل Adobe Premiere Pro.</b><br>هر چه می‌خواهید در گفتگو بنویسید تا تایم‌لاین شما را ویرایش کند. عنوان‌ها، زیرنویس‌ها و حرکت، متن و کی‌فریم خود Premiere می‌مانند و بعداً می‌توانید با دست تغییرشان دهید.</p>
+<p align="center"><b>Vibe coding? Nahhhh. Vibe editing.</b><br><b>یک دستیار هوش مصنوعی رایگان و متن‌باز داخل Adobe Premiere Pro.</b><br>هر چه می‌خواهید در گفتگو بنویسید تا تایم‌لاین شما را ویرایش کند. عنوان‌ها، زیرنویس‌ها و حرکت، متن و کی‌فریم خود Premiere می‌مانند و بعداً می‌توانید با دست تغییرشان دهید.</p>
 
 <p align="center"><a href="https://github.com/pzxe/vibe-editor/releases"><b>دانلود برای Windows</b></a> · نسخهٔ 0.3.0 · رایگان · Apache-2.0</p>
 
@@ -104,6 +104,10 @@
 [@fayewave](https://github.com/fayewave) · [@eusouored](https://github.com/eusouored) · [@kimichenn](https://github.com/kimichenn) · [@wabimochi](https://github.com/wabimochi) · [@Kuredew](https://github.com/Kuredew) · [@tmoroney](https://github.com/tmoroney) · [@SysAdminDoc](https://github.com/SysAdminDoc) · [@Bulka0a](https://github.com/Bulka0a) · [@theakilvijay](https://github.com/theakilvijay) · [@hughminhphan](https://github.com/hughminhphan) · [@gyroflow](https://github.com/gyroflow) · [@ntsc-rs](https://github.com/ntsc-rs) · [@lukaszomasta](https://github.com/lukaszomasta) · [@Kemerd](https://github.com/Kemerd) · [@werman](https://github.com/werman) · [@lucianodato](https://github.com/lucianodato) · [@ZL-Audio](https://github.com/ZL-Audio) · [@michaelwillis](https://github.com/michaelwillis) · [@surge-synthesizer](https://github.com/surge-synthesizer) · [@jerryuhoo](https://github.com/jerryuhoo) · [@mzuther](https://github.com/mzuther) · [@igorski](https://github.com/igorski) · [@Alex25820](https://github.com/Alex25820) · [@luciansofronie](https://github.com/luciansofronie) · [@eryukselaskar](https://github.com/eryukselaskar)
 
 [فهرست کامل همراه با مجوزها](../PLUGIN_CREDITS.md)
+
+## بیایید با هم بسازیمش
+
+Vibe Editor رایگان است، کدش باز است و هنوز جای پیشرفت زیادی دارد. همه خوش آمدید، چه برنامه‌نویس باشید چه فقط تدوین کنید. امتحانش کنید و [بگویید چه چیزی خراب شد](https://github.com/pzxe/vibe-editor/issues)، ایده‌ای بنویسید، ترجمه‌ای را درست کنید یا کد را تغییر دهید. می‌توانید پروژه را کپی کنید و چیز خودتان را بسازید. [چگونه مشارکت کنیم](../../CONTRIBUTING.md)
 
 ## کمک و پیشنهاد
 
