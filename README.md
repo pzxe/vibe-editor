@@ -91,6 +91,10 @@ You need Windows 10 or 11 (64-bit), Premiere Pro 26.3 or newer, and Chrome or Ed
 4. Start Premiere, open a copy of your project and choose **Window > Extensions > Vibe Editor**.
 5. For captions: open **Settings** in the panel and download speech recognition once (591 MB). A slower and more accurate model is there too (3.1 GB).
 
+The desktop app, **Vibe Editor**, shows what is ready and what is missing:
+
+<img src="assets/screenshots/desktop-en.png" alt="The Vibe Editor desktop window: Premiere Pro, the panel, Claude Code and the assistant are ready, with steps to start" width="480">
+
 To remove it, use Windows Settings > Apps.
 
 ## Connect Claude
