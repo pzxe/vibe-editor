@@ -1,0 +1,22 @@
+<!-- Guide lines for checking a layout. Meant to be taken off the timeline before the video is finished. -->
+<body>
+<script>
+const ctx = fullCanvas();
+const W = V.width, H = V.height, K = Math.min(W, H) / 1080;
+const line = (x1, y1, x2, y2) => { ctx.beginPath(); ctx.moveTo(x1 * W, y1 * H); ctx.lineTo(x2 * W, y2 * H); ctx.stroke(); };
+const label = (text, x, y) => { ctx.font = `600 ${26 * K}px ${FONT}`; const w = ctx.measureText(text).width + 20 * K; ctx.fillStyle = "rgba(0,0,0,.7)"; ctx.fillRect(x, y, w, 40 * K); ctx.fillStyle = P.color; ctx.textBaseline = "middle"; ctx.fillText(text, x + 10 * K, y + 21 * K); };
+const box = (m, name, x = m) => { ctx.strokeRect(m * W, m * H, (1 - 2 * m) * W, (1 - 2 * m) * H); label(name, x * W, m * H); };
+ctx.strokeStyle = P.color; ctx.lineWidth = Math.max(2, 3 * K); ctx.setLineDash([18 * K, 12 * K]);
+if (P.guide === "tv") { box(0.035, "Action 93%", 0.4); box(0.05, "Text 90%"); line(0.5, 0.47, 0.5, 0.53); line(0.485, 0.5, 0.515, 0.5); }
+else if (P.guide === "thirds") { for (const k of [1 / 3, 2 / 3]) { line(k, 0, k, 1); line(0, k, 1, k); } }
+else {
+  const { top, bottom, left, right } = P;
+  ctx.fillStyle = "rgba(255,40,60,.3)";
+  ctx.fillRect(0, 0, W, top * H); ctx.fillRect(0, (1 - bottom) * H, W, bottom * H); ctx.fillRect(0, top * H, left * W, (1 - top - bottom) * H); ctx.fillRect((1 - right) * W, top * H, right * W, (1 - top - bottom) * H);
+  ctx.strokeRect(left * W, top * H, (1 - left - right) * W, (1 - top - bottom) * H);
+  label("Keep text and faces in here", left * W, top * H);
+}
+label("GUIDE: remove before finishing", W * 0.5 - 200 * K, H - 60 * K);
+window.vibeFrame = () => "hold";
+</script>
+</body>

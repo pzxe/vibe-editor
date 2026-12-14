@@ -1,0 +1,54 @@
+<!-- An old television over the picture: scan lines, a rolling band, noise, dark rounded corners, and glitches at chosen moments. -->
+<body>
+<script>
+const ctx = fullCanvas();
+const W = V.width, H = V.height, K = H / 1080;
+const base = el("canvas"); base.width = W; base.height = H;
+const b = base.getContext("2d");
+const gap = Math.max(3, Math.round(5 * K));
+b.fillStyle = `rgba(0,0,0,${0.6 * P.lines})`;
+for (let y = 0; y < H; y += gap) b.fillRect(0, y, W, Math.max(1, Math.round(gap * 0.4)));
+if (P.corners) {
+  const g = b.createRadialGradient(W / 2, H / 2, H * 0.45, W / 2, H / 2, Math.hypot(W, H) / 2);
+  g.addColorStop(0, "rgba(0,0,0,0)"); g.addColorStop(1, "rgba(0,0,0,.75)"); b.fillStyle = g; b.fillRect(0, 0, W, H);
+  b.fillStyle = "#000"; b.beginPath(); b.rect(0, 0, W, H); b.roundRect(0, 0, W, H, 90 * K); b.fill("evenodd");
+}
+const tiles = P.noise ? Array.from({ length: 4 }, (_, i) => speckTile(i + 1)) : [];
+const loud = speckTile(9);
+const glitches = P.glitchesAt.map(frameOf), GL = Math.max(3, frameOf(0.4));
+function glitch(n, f) {
+  const random = seeded(Math.floor(n / Math.max(1, Math.round(V.fps / 20))) * 37 + f * 101 + 1), k = 1 - n / GL;
+  for (let i = 0; i < 9; i++) {
+    const y = random() * H, h = (6 + random() * 70) * K, x = (random() - 0.5) * W * 0.5;
+    ctx.globalAlpha = k * (0.35 + 0.5 * random());
+    ctx.fillStyle = ["#00f0ff", "#ff0055", "#ffffff", "#0a0a12", "#35ff6b"][Math.floor(random() * 5)];
+    ctx.fillRect(x, y, W * (0.3 + random() * 0.8), h * 0.35);
+  }
+  ctx.globalAlpha = 0.8 * k;
+  for (let i = 0; i < 2; i++) { const y = random() * H, h = (60 + random() * 150) * K; ctx.save(); ctx.beginPath(); ctx.rect(0, y, W, h); ctx.clip(); tileOver(ctx, loud, f * 5 + n + i, 3, 1); ctx.restore(); }
+  ctx.globalAlpha = 1;
+}
+window.vibeFrame = (t, f) => {
+  ctx.clearRect(0, 0, W, H);
+  ctx.drawImage(base, 0, 0);
+  const i = Math.floor(t * 15 + 1e-6) % 8;
+  if (tiles.length) tileOver(ctx, tiles[i % 4], i, Math.max(1, Math.round(2 * K)), 0.35 * P.noise);
+  if (P.roll) {
+    const h = H * 0.22, y = ((t / 5) % 1) * (H + h) - h, g = ctx.createLinearGradient(0, y, 0, y + h);
+    g.addColorStop(0, "rgba(255,255,255,0)"); g.addColorStop(0.85, "rgba(255,255,255,.13)"); g.addColorStop(1, "rgba(0,0,0,.2)");
+    ctx.fillStyle = g; ctx.fillRect(0, y, W, h);
+  }
+  let hit = false, first = false;
+  glitches.forEach((at, n) => { const age = f - at; if (age >= 0 && age < GL) { hit = true; first ||= age === 0; glitch(age, n + 1); } });
+  if (P.label) {
+    const on = Math.floor(t) % 2 === 0;
+    ctx.font = `700 ${52 * K}px Consolas, "Courier New", monospace`; ctx.textBaseline = "top"; ctx.fillStyle = "#f4f4f4"; ctx.shadowColor = "rgba(0,0,0,.8)"; ctx.shadowBlur = 8 * K;
+    ctx.fillText(P.label, 130 * K, 90 * K); ctx.shadowBlur = 0;
+    if (on) { ctx.fillStyle = "#ff2d2d"; ctx.beginPath(); ctx.arc(102 * K, 114 * K, 14 * K, 0, 7); ctx.fill(); }
+  }
+  if (first) return "glitch" + f;
+  if (P.roll || hit) return null;
+  return tiles.length ? `loop:${i}${P.label ? Math.floor(t) % 2 : ""}` : P.label ? `loop:${Math.floor(t) % 2}` : "hold";
+};
+</script>
+</body>

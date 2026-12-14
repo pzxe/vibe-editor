@@ -1,0 +1,9 @@
+{
+  "id": "zoom",
+  "title": "Zooms and fades",
+  "description": "Ready-made moves for a clip: punch-in zooms at chosen moments, a slow zoom, a pop, and fades. Each is ordinary keyframes you can adjust afterwards.",
+  "whenToUse": "The person wants a punch-in or zoom at moments, a slow push-in, a clip to pop in, or a fade in or out.",
+  "version": "1.0.0",
+  "author": "Vibe Editor",
+  "uses": ["sequence.read", "motion.plan", "timeline.edit", "effect.setKeyframes"]
+}

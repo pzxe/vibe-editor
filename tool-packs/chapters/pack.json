@@ -1,0 +1,15 @@
+{
+  "id": "chapters",
+  "title": "YouTube chapters",
+  "description": "Reads what is said and writes the chapter list for the video's description, and adds markers if you want them.",
+  "whenToUse": "The person wants chapters, timestamps or a table of contents for a video.",
+  "version": "1.0.0",
+  "author": "Vibe Editor",
+  "uses": [
+    "sequence.read",
+    "media.transcribe",
+    "chapters.plan",
+    "timeline.edit",
+    "marker.add"
+  ]
+}

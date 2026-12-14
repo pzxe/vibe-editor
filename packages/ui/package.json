@@ -1,0 +1,27 @@
+{
+  "name": "@vibe/ui",
+  "private": true,
+  "version": "0.3.0",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/*.test.ts\""
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans-arabic": "5.2.8",
+    "@vibe/panel": "workspace:*",
+    "@vibe/protocol": "workspace:*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vibe/bridge": "workspace:*",
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest"
+  },
+  "license": "Apache-2.0"
+}

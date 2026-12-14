@@ -1,0 +1,49 @@
+<!-- Flashes at chosen moments: a plain flash, a film burn, a blink, or a strobe. The moment itself is the fullest frame, so a cut there is hidden. -->
+<body>
+<script>
+const ctx = fullCanvas();
+const W = V.width, H = V.height;
+const moments = P.at.map((t, i) => ({ f: frameOf(t), seed: 11 + i * 29 }));
+const len = Math.max(2, frameOf(P.length));
+const rise = Math.max(1, Math.min(frameOf(0.07), Math.floor(len / 3)));
+function burn(k, seed) {
+  const random = seeded(seed);
+  for (let i = 0; i < 5; i++) {
+    const side = random() < 0.5 ? -0.05 : 1.05, y = random() * H, r = W * (0.35 + random() * 0.5) * (0.4 + 0.8 * k), x = side * W + (side < 0 ? 1 : -1) * W * 0.5 * k * random();
+    const g = ctx.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, `rgba(255,250,225,${k * P.strength})`); g.addColorStop(0.35, `rgba(255,170,60,${0.85 * k * P.strength})`); g.addColorStop(0.7, `rgba(225,60,20,${0.45 * k * P.strength})`); g.addColorStop(1, "rgba(190,20,10,0)");
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  }
+  ctx.fillStyle = `rgba(255,244,214,${clamp((k - 0.55) / 0.45) * P.strength})`; ctx.fillRect(0, 0, W, H);
+}
+window.vibeFrame = (t, f) => {
+  ctx.clearRect(0, 0, W, H);
+  let key = "empty"; // "peak" marks the moment itself; null while it is changing
+  for (const m of moments) {
+    const n = f - m.f;
+    if (P.style === "strobe") {
+      if (n < 0 || n >= len) continue;
+      const on = Math.floor((n / V.fps) * 10) % 2 === 0; // at most five flashes a second
+      if (on) { ctx.fillStyle = tone(P.color, P.strength); ctx.fillRect(0, 0, W, H); }
+      key = on ? "on" : "empty";
+    } else if (P.style === "blink") {
+      const half = Math.max(2, len / 2);
+      if (Math.abs(n) >= half) continue;
+      const k = clamp(1.12 * (1 - Math.abs(n) / half)), shut = k * k * (3 - 2 * k);
+      ctx.fillStyle = "#000";
+      for (const top of [true, false]) {
+        const edge = top ? H * 0.5 * shut : H - H * 0.5 * shut, bow = (top ? -1 : 1) * H * 0.22 * (1 - shut), out = top ? -2 : H + 2;
+        ctx.beginPath(); ctx.moveTo(0, out); ctx.lineTo(0, edge - bow * -0.4 + (top ? 1 : -1)); ctx.quadraticCurveTo(W / 2, edge + bow * 1.6 + (top ? 1 : -1), W, edge + bow * 0.4 + (top ? 1 : -1)); ctx.lineTo(W, out); ctx.fill();
+      }
+      key = n === 0 ? "peak" + f : null;
+    } else {
+      if (n < -rise || n >= len) continue;
+      const k = n <= 0 ? (n + rise + 1) / (rise + 1) : Math.pow(1 - n / len, 2);
+      if (P.style === "burn") burn(k, m.seed); else { ctx.fillStyle = tone(P.color, k * P.strength); ctx.fillRect(0, 0, W, H); }
+      key = n === 0 ? "peak" + f : null;
+    }
+  }
+  return key;
+};
+</script>
+</body>

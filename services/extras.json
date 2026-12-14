@@ -1,0 +1,1120 @@
+{
+ "items": [
+  {
+   "id": "opencurve",
+   "name": "OpenCurve",
+   "publisher": "Faye",
+   "licence": "Free",
+   "version": "2.1.0",
+   "kind": "panel",
+   "group": "editing",
+   "about": "Smooth, curved movement for your keyframes",
+   "page": "https://github.com/fayewave/OpenCurve",
+   "url": "https://github.com/fayewave/OpenCurve/releases/download/v2.1.0/OpenCurve-2.1.0.zxp",
+   "bytes": 217381,
+   "sha256": "f9c93b7d7efc14d417f09cfb825ddee01d13198dd6b9b911b960e7cf6a4f5521",
+   "folder": "com.fayelab.opencurve.cep"
+  },
+  {
+   "id": "dynamic-cut",
+   "name": "Dynamic Cut",
+   "publisher": "Dynamic",
+   "licence": "MIT, Commons Clause",
+   "version": "1.22.0",
+   "kind": "panel",
+   "group": "editing",
+   "about": "Finds silences and lets you check each cut",
+   "page": "https://github.com/eusouored/dynamic-cut",
+   "url": "https://github.com/eusouored/dynamic-cut/releases/download/v1.22.0/Dynamic-Cut-1.22.0.zxp",
+   "bytes": 16293662,
+   "sha256": "a37d0612f4624d7449b12d2802a15e2de39e874029623199cfc9dfb6fe104215",
+   "folder": "com.dynamic.cut"
+  },
+  {
+   "id": "file-order-randomizer",
+   "name": "File Order Randomizer",
+   "publisher": "Kimi Chen",
+   "licence": "MIT",
+   "version": "3.1.0",
+   "kind": "panel",
+   "group": "editing",
+   "about": "Puts clips in a random order",
+   "page": "https://github.com/kimichenn/file-order-randomizer",
+   "url": "https://github.com/kimichenn/file-order-randomizer/releases/download/v3.1.0/File-Order-Randomizer-3.1.0.zxp",
+   "bytes": 69585,
+   "sha256": "1a384701d596dcd3dbc6c4b1ac3eced28fb5edce26e23d96c14e5d72a8ac84bc",
+   "folder": "file.order.randomizer"
+  },
+  {
+   "id": "2dactortools",
+   "name": "2dActorTools",
+   "publisher": "wabimochi",
+   "licence": "MIT",
+   "version": "1.3.8",
+   "kind": "panel",
+   "group": "editing",
+   "about": "Makes drawn characters talk and blink",
+   "page": "https://github.com/wabimochi/2dActorTools",
+   "url": "https://github.com/wabimochi/2dActorTools/releases/download/v1.3.8/2dActorTools.zxp",
+   "bytes": 48008999,
+   "sha256": "61a971d67c32b8589ee97c918654854ecf6083349216d5803f2eba0336ba920c",
+   "folder": "com.mochi.2dActorTools"
+  },
+  {
+   "id": "discord-status",
+   "name": "Discord status",
+   "publisher": "Kuredew",
+   "licence": "MIT",
+   "version": "3.1.2",
+   "kind": "panel",
+   "group": "editing",
+   "about": "Shows on Discord that you are editing",
+   "page": "https://github.com/Kuredew/adobe-discord-rpc",
+   "url": "https://github.com/Kuredew/adobe-discord-rpc/releases/download/v3.1.2/com.kureichi.discordrpc.zxp",
+   "bytes": 609966,
+   "sha256": "bf36b0fe605e4bb0d615139a8a064c5af9a090d1e9b9af23e84ae158fc5c0a82",
+   "folder": "com.kureichi.discordrpc"
+  },
+  {
+   "id": "autosubs",
+   "name": "AutoSubs",
+   "publisher": "Tom Moroney",
+   "licence": "MIT",
+   "version": "3.11.0",
+   "kind": "installer",
+   "group": "editing",
+   "about": "Subtitles by AI, with a link to Premiere",
+   "page": "https://github.com/tmoroney/auto-subs",
+   "url": "https://github.com/tmoroney/auto-subs/releases/download/v3.11.0/AutoSubs-windows-x86_64.exe",
+   "bytes": 69650744,
+   "sha256": "225bdeabf41f26d90ea474e4d898d35538b68e22f049a86e7fe6ea79a843dacb",
+   "program": "AutoSubs"
+  },
+  {
+   "id": "opencut",
+   "name": "OpenCut",
+   "publisher": "SysAdminDoc",
+   "licence": "MIT",
+   "version": "1.57.0",
+   "kind": "installer",
+   "group": "editing",
+   "about": "Many AI editing tools in one panel",
+   "page": "https://github.com/SysAdminDoc/OpenCut",
+   "url": "https://github.com/SysAdminDoc/OpenCut/releases/download/v1.57.0/OpenCut-Setup-1.57.0.exe",
+   "bytes": 495861110,
+   "sha256": "0bf2570b81f583b6cde9898233f750054dd9f66c73e278d55b195ec953426575",
+   "program": "OpenCut"
+  },
+  {
+   "id": "voidcutter",
+   "name": "VoidCutter",
+   "publisher": "Bulka0a",
+   "licence": "MIT",
+   "version": "1.0.0",
+   "kind": "uxp",
+   "group": "editing",
+   "about": "Removes silences and finds retakes and Shorts",
+   "page": "https://github.com/Bulka0a/VoidCutter",
+   "url": "https://github.com/Bulka0a/VoidCutter/releases/download/v1.0.0/VoidCutter-1.0.0.ccx",
+   "bytes": 146272,
+   "sha256": "bd1b19fe66cca2d95c59ce743b8c67f3987d014f01f78b41f69951f48e473060",
+   "folder": "com.voidcutter.panel"
+  },
+  {
+   "id": "auto-import",
+   "name": "Auto Import",
+   "publisher": "theakilvijay",
+   "licence": "MIT",
+   "version": "1.2.2",
+   "kind": "uxp",
+   "group": "editing",
+   "about": "Imports new files from a folder by itself",
+   "page": "https://github.com/theakilvijay/premiere-auto-import",
+   "url": "https://github.com/theakilvijay/premiere-auto-import/releases/download/v1.2.2/AutoImport.ccx",
+   "bytes": 10640,
+   "sha256": "e55462587bf798373429c7fbf5bf9d2a5e93054d45815ba347d2f1015500144d",
+   "folder": "com.autoimport.premiere"
+  },
+  {
+   "id": "folder-watch",
+   "name": "Folder Watch",
+   "publisher": "hughminhphan",
+   "licence": "MIT",
+   "version": "1.0.0",
+   "kind": "uxp",
+   "group": "editing",
+   "about": "Keeps a folder and your project the same",
+   "page": "https://github.com/hughminhphan/premiere-folder-watch",
+   "url": "https://github.com/hughminhphan/premiere-folder-watch/releases/download/v1.0.0/folder-watch-1.0.0.ccx",
+   "bytes": 93626,
+   "sha256": "7b01824306a16e4fb1c4a34bf4331012bcb98320da0ee807acce9a10dbee261f",
+   "folder": "com.hughp.folderwatch"
+  },
+  {
+   "id": "dynamic-anchor",
+   "name": "Dynamic Anchor",
+   "publisher": "Dynamic",
+   "licence": "MIT, Commons Clause",
+   "version": "1.7.7",
+   "kind": "uxp",
+   "group": "editing",
+   "about": "Follows a face and reframes the picture",
+   "page": "https://github.com/eusouored/dynamic-anchor",
+   "url": "https://github.com/eusouored/dynamic-anchor/releases/download/v1.7.7/Dynamic-Anchor-1.7.7.ccx",
+   "bytes": 249152425,
+   "sha256": "f44cbdb12e03e58239d2529101326c97b4c3075cc33795206f034316500091df",
+   "folder": "com.dynamic.anchor"
+  },
+  {
+   "id": "gyroflow",
+   "name": "Gyroflow",
+   "publisher": "Gyroflow",
+   "licence": "GPL-3.0",
+   "version": "3.0.1",
+   "kind": "effect",
+   "group": "effects",
+   "about": "Steadies video with the camera's own motion data",
+   "page": "https://gyroflow.xyz",
+   "url": "https://github.com/gyroflow/gyroflow-plugins/releases/download/v3.0.1/Gyroflow-Adobe-windows.aex",
+   "bytes": 27112960,
+   "sha256": "16b6d3322b450b3f98787842c159c63db26e30b6afbd7c2dfea7dc5b6b77830e",
+   "parts": [
+    {
+     "from": "",
+     "to": "Gyroflow.aex"
+    }
+   ]
+  },
+  {
+   "id": "ntsc-rs",
+   "name": "ntsc-rs",
+   "publisher": "valadaptive",
+   "licence": "MIT / Apache-2.0 / ISC",
+   "version": "0.9.7",
+   "kind": "effect",
+   "group": "effects",
+   "about": "The look of old television and VHS tape",
+   "page": "https://ntsc.rs",
+   "url": "https://github.com/ntsc-rs/ntsc-rs/releases/download/v0.9.7/ntsc-rs-windows-afterfx.zip",
+   "bytes": 417894,
+   "sha256": "2975688c415989f74364b02089d9aa4d8611e32b8dfc480750979ea53bc9486d",
+   "parts": [
+    {
+     "from": "ntsc-rs-windows-afterfx/ntsc-rs-ae.aex",
+     "to": "ntsc-rs-ae.aex"
+    }
+   ]
+  },
+  {
+   "id": "flomfy-denoise",
+   "name": "Flomfy Denoise",
+   "publisher": "lukaszomasta",
+   "licence": "MIT",
+   "version": "1.1.0",
+   "kind": "effect",
+   "group": "effects",
+   "about": "Cleans grain and noise out of dark video",
+   "page": "https://github.com/lukaszomasta/Flomfy_Denoise_OFX",
+   "url": "https://github.com/lukaszomasta/Flomfy_Denoise_OFX/releases/download/v1.1.0/FlomfyDenoise-v1.1.0-AfterEffects.zip",
+   "bytes": 996495,
+   "sha256": "66077d9c264e08797a7c967181fd2ec863929d6041476bd48cc8fd10eda63e2c",
+   "parts": [
+    {
+     "from": "Windows/FlomfyDenoise.aex",
+     "to": "FlomfyDenoise.aex"
+    }
+   ]
+  },
+  {
+   "id": "openosv",
+   "name": "OpenOSV",
+   "publisher": "Kemerd",
+   "licence": "Apache-2.0",
+   "version": "0.6.5",
+   "kind": "effect",
+   "group": "effects",
+   "about": "Opens and reframes DJI 360 video",
+   "page": "https://github.com/Kemerd/OpenOSV",
+   "url": "https://github.com/Kemerd/OpenOSV/releases/download/v0.6.5/OpenOSV-0.6.5-premiere-windows-x64.zip",
+   "bytes": 88844933,
+   "sha256": "fc8ffccb905b5989c4bc3a77cff97034f98fd535968a4d0d817a3cd0661ac511",
+   "parts": [
+    {
+     "from": "OpenOSV-0.6.5-premiere-windows-x64/plugins/OpenOSV",
+     "to": "OpenOSV"
+    }
+   ]
+  },
+  {
+   "id": "rnnoise",
+   "name": "RNNoise",
+   "publisher": "werman",
+   "licence": "GPL-3.0",
+   "version": "1.22",
+   "kind": "sound",
+   "group": "sound",
+   "about": "Removes background noise from a voice",
+   "page": "https://github.com/werman/noise-suppression-for-voice",
+   "url": "https://github.com/werman/noise-suppression-for-voice/releases/download/v1.22/win-rnnoise.zip",
+   "bytes": 14047985,
+   "sha256": "7fc1a031438c27cb5731bdd4b627cc890387752c26436fd7e7b29a9c67cc708e",
+   "parts": [
+    {
+     "from": "win-rnnoise/rnnoise.vst3",
+     "to": "rnnoise.vst3"
+    }
+   ]
+  },
+  {
+   "id": "noise-repellent",
+   "name": "Noise Repellent",
+   "publisher": "lucianodato",
+   "licence": "GPL-3.0",
+   "version": "0.4.2",
+   "kind": "sound",
+   "group": "sound",
+   "about": "Learns a noise and takes it out",
+   "page": "https://github.com/lucianodato/noise-repellent",
+   "url": "https://github.com/lucianodato/noise-repellent/releases/download/v0.4.2/noise-repellent-windows-x64-0.4.2.zip",
+   "bytes": 3978941,
+   "sha256": "6148fd3c75b77feea3914d606dc70ae0e757e012ff1c1ce7cfd385685093515d",
+   "parts": [
+    {
+     "from": "Noise Repellent.vst3",
+     "to": "Noise Repellent.vst3"
+    }
+   ]
+  },
+  {
+   "id": "zl-equalizer",
+   "name": "ZL Equalizer 2",
+   "publisher": "ZL Audio",
+   "licence": "AGPL-3.0",
+   "version": "1.4.2",
+   "kind": "sound",
+   "group": "sound",
+   "about": "A precise equaliser that reacts to the sound",
+   "page": "https://github.com/ZL-Audio/ZLEqualizer",
+   "url": "https://github.com/ZL-Audio/ZLEqualizer/releases/download/1.4.2/ZL.Equalizer.2-1.4.2-Windows-x86-64.msi",
+   "bytes": 10375168,
+   "sha256": "fd890296db3887443d9a0dc1133df80b0b0c504d94dc30bcd4cb85a57ffad4a9",
+   "parts": [
+    {
+     "from": "CFiles64/VST3/ZL Equalizer 2.vst3",
+     "to": "ZL Equalizer 2.vst3"
+    }
+   ]
+  },
+  {
+   "id": "zl-compressor",
+   "name": "ZL Compressor",
+   "publisher": "ZL Audio",
+   "licence": "AGPL-3.0",
+   "version": "0.6.1",
+   "kind": "sound",
+   "group": "sound",
+   "about": "Keeps a voice at an even loudness",
+   "page": "https://github.com/ZL-Audio/ZLCompressor",
+   "url": "https://github.com/ZL-Audio/ZLCompressor/releases/download/0.6.1/ZL.Compressor-0.6.1-Windows-x86-64.msi",
+   "bytes": 10944512,
+   "sha256": "4e6e14da03cbd4513d890fac01889982e3cd96b2cdeb73678507a09b0c463f7f",
+   "parts": [
+    {
+     "from": "CFiles64/VST3/ZL Compressor.vst3",
+     "to": "ZL Compressor.vst3"
+    }
+   ]
+  },
+  {
+   "id": "zl-splitter",
+   "name": "ZL Splitter",
+   "publisher": "ZL Audio",
+   "licence": "AGPL-3.0",
+   "version": "0.4.0",
+   "kind": "sound",
+   "group": "sound",
+   "about": "Splits a sound into parts you treat separately",
+   "page": "https://github.com/ZL-Audio/ZLSplitter",
+   "url": "https://github.com/ZL-Audio/ZLSplitter/releases/download/0.4.0/ZL.Splitter-0.4.0-Windows-x86-64.msi",
+   "bytes": 5685248,
+   "sha256": "3a7300b1289ea053fd9d69cd754dac16857fb848c0a790ad8de67b22eec6a071",
+   "parts": [
+    {
+     "from": "CFiles64/VST3/ZL Splitter.vst3",
+     "to": "ZL Splitter.vst3"
+    }
+   ]
+  },
+  {
+   "id": "dragonfly-reverb",
+   "name": "Dragonfly Reverb",
+   "publisher": "Michael Willis",
+   "licence": "GPL-3.0",
+   "version": "3.2.10",
+   "kind": "sound",
+   "group": "sound",
+   "about": "Four natural echoes: room, hall, plate, reflections",
+   "page": "https://github.com/michaelwillis/dragonfly-reverb",
+   "url": "https://github.com/michaelwillis/dragonfly-reverb/releases/download/3.2.10/dragonfly-reverb-3.2.10-win64.zip",
+   "bytes": 22447365,
+   "sha256": "ca5f35f9dcd9a33f06490d3c92f04061a1a798cb81257d5ca5851bdda0824c66",
+   "parts": [
+    {
+     "from": "dragonfly-reverb-3.2.10/DragonflyRoomReverb.vst3",
+     "to": "DragonflyRoomReverb.vst3"
+    },
+    {
+     "from": "dragonfly-reverb-3.2.10/DragonflyHallReverb.vst3",
+     "to": "DragonflyHallReverb.vst3"
+    },
+    {
+     "from": "dragonfly-reverb-3.2.10/DragonflyPlateReverb.vst3",
+     "to": "DragonflyPlateReverb.vst3"
+    },
+    {
+     "from": "dragonfly-reverb-3.2.10/DragonflyEarlyReflections.vst3",
+     "to": "DragonflyEarlyReflections.vst3"
+    }
+   ]
+  },
+  {
+   "id": "surge-effects",
+   "name": "Surge XT Effects",
+   "publisher": "Surge Synth Team",
+   "licence": "GPL-3.0",
+   "version": "1.3.4",
+   "kind": "sound",
+   "group": "sound",
+   "about": "Dozens of sound effects in one plugin",
+   "page": "https://surge-synthesizer.github.io",
+   "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-pluginsonly.zip",
+   "bytes": 49093875,
+   "sha256": "564e162c560af07ad4ed47fe1bfcd827cf97a575de30d06c48249aad2e7c35e6",
+   "parts": [
+    {
+     "from": "Surge XT Effects.vst3",
+     "to": "Surge XT Effects.vst3"
+    }
+   ]
+  },
+  {
+   "id": "fire",
+   "name": "Fire",
+   "publisher": "jerryuhoo",
+   "licence": "AGPL-3.0",
+   "version": "2.1.1",
+   "kind": "sound",
+   "group": "sound",
+   "about": "Distortion you can shape by frequency",
+   "page": "https://github.com/jerryuhoo/Fire",
+   "url": "https://github.com/jerryuhoo/Fire/releases/download/v2.1.1/Fire-2.1.1-Windows.zip",
+   "bytes": 25781534,
+   "sha256": "9f5570c77c00232016320eee0dd8974c842bf8c04d47d80f402f6677aad22453",
+   "parts": [
+    {
+     "from": "VST3/Fire.vst3",
+     "to": "Fire.vst3"
+    }
+   ]
+  },
+  {
+   "id": "squeezer",
+   "name": "Squeezer",
+   "publisher": "Martin Zuther",
+   "licence": "GPL-3.0",
+   "version": "2.5.4",
+   "kind": "sound",
+   "group": "sound",
+   "about": "A compressor for voice and music",
+   "page": "https://github.com/mzuther/Squeezer",
+   "url": "https://github.com/mzuther/Squeezer/releases/download/v2.5.4/squeezer-w64-vst3_2.5.4.zip",
+   "bytes": 2682832,
+   "sha256": "d98a867a862078e32f7f10d6574de525cbb67fd6b629de1e1ecef2f571d47d39",
+   "parts": [
+    {
+     "from": "squeezer-w64-vst3_2.5.4",
+     "to": "Squeezer"
+    }
+   ]
+  },
+  {
+   "id": "k-meter",
+   "name": "K-Meter",
+   "publisher": "Martin Zuther",
+   "licence": "GPL-3.0",
+   "version": "2.8.2",
+   "kind": "sound",
+   "group": "sound",
+   "about": "Measures how loud your sound really is",
+   "page": "https://github.com/mzuther/K-Meter",
+   "url": "https://github.com/mzuther/K-Meter/releases/download/v2.8.2/kmeter-w64-vst3_2.8.2.zip",
+   "bytes": 4559557,
+   "sha256": "ecd9d894259777f33220c69de55123464bc4a556de98d0c5a217d40cae3b83ea",
+   "parts": [
+    {
+     "from": "kmeter-w64-vst3_2.8.2",
+     "to": "K-Meter"
+    }
+   ]
+  },
+  {
+   "id": "transformant",
+   "name": "Transformant",
+   "publisher": "Igor Zinken",
+   "licence": "MIT",
+   "version": "1.1.0",
+   "kind": "sound",
+   "group": "sound",
+   "about": "Changes the character of a voice",
+   "page": "https://github.com/igorski/transformant",
+   "url": "https://github.com/igorski/transformant/releases/download/1.1.0/transformant.1.1.0_windows.zip",
+   "bytes": 1954890,
+   "sha256": "f0b3394fe43c4ccdf489a22b1d625970885e2c5b409117798eb255bf8d53fa7c",
+   "parts": [
+    {
+     "from": "Windows 64-Bit/VST3/transformant.vst3",
+     "to": "transformant.vst3"
+    }
+   ]
+  },
+  {
+   "id": "homecorrupter",
+   "name": "Homecorrupter",
+   "publisher": "Igor Zinken",
+   "licence": "MIT",
+   "version": "1.2.0",
+   "kind": "sound",
+   "group": "sound",
+   "about": "Makes sound low-quality, like old devices",
+   "page": "https://github.com/igorski/homecorrupter",
+   "url": "https://github.com/igorski/homecorrupter/releases/download/1.2.0/homecorrupter.1.2.0_windows.zip",
+   "bytes": 2352030,
+   "sha256": "358cd3c09ebc37fea8979aae649cdbfbe066696a080d63efdd2cf6dd10d6d6ab",
+   "parts": [
+    {
+     "from": "Windows 64-Bit/VST3/homecorrupter.vst3",
+     "to": "homecorrupter.vst3"
+    }
+   ]
+  },
+  {
+   "id": "regrader",
+   "name": "Regrader",
+   "publisher": "Igor Zinken",
+   "licence": "MIT",
+   "version": "1.0.5",
+   "kind": "sound",
+   "group": "sound",
+   "about": "A worn, fading echo",
+   "page": "https://github.com/igorski/regrader",
+   "url": "https://github.com/igorski/regrader/releases/download/1.0.5/regrader.1.0.5_windows.zip",
+   "bytes": 2858396,
+   "sha256": "3141f43f3e6445f154395c1da1221c2931b1dfd5140f0207b8a4b8052b8fb574",
+   "parts": [
+    {
+     "from": "Windows 64-Bit/VST3/regrader.vst3",
+     "to": "regrader.vst3"
+    }
+   ]
+  },
+  {
+   "id": "universal-timer",
+   "name": "Universal Timer",
+   "publisher": "Alex25820",
+   "licence": "CC0",
+   "version": "2",
+   "kind": "template",
+   "group": "overlays",
+   "about": "A timer and countdown you can edit",
+   "page": "https://github.com/Alex25820/Universal-Timer",
+   "url": "https://github.com/Alex25820/Universal-Timer/releases/download/V2/Universal-Timer-V2.mogrt",
+   "bytes": 27933,
+   "sha256": "beaa6b2b20c8ba157e0c8cd7fe6480c8e1a2f14f4a17cfaa96acee3559ccd7ca",
+   "parts": [
+    {
+     "from": "",
+     "to": "Universal Timer.mogrt"
+    }
+   ]
+  },
+  {
+   "id": "luts-cinematic",
+   "name": "Cinematic looks",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "look",
+   "group": "looks",
+   "about": "Film colours: teal and orange, moody, desert",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Cinematic_Pack.zip",
+   "bytes": 2821215,
+   "sha256": "cbece54c88dd4189b86416359686431099c9914638633f42dac11b00ab7296f6",
+   "parts": [
+    {
+     "from": "DAEDAL Cinematic Pack/LUTs/DAEDAL_01_Teal_Orange.cube",
+     "to": "Cinematic - Teal Orange.cube"
+    },
+    {
+     "from": "DAEDAL Cinematic Pack/LUTs/DAEDAL_02_Blockbuster.cube",
+     "to": "Cinematic - Blockbuster.cube"
+    },
+    {
+     "from": "DAEDAL Cinematic Pack/LUTs/DAEDAL_03_Nordic.cube",
+     "to": "Cinematic - Nordic.cube"
+    },
+    {
+     "from": "DAEDAL Cinematic Pack/LUTs/DAEDAL_04_Desert.cube",
+     "to": "Cinematic - Desert.cube"
+    },
+    {
+     "from": "DAEDAL Cinematic Pack/LUTs/DAEDAL_05_Moody.cube",
+     "to": "Cinematic - Moody.cube"
+    },
+    {
+     "from": "DAEDAL Cinematic Pack/LUTs/DAEDAL_06_Bleach_Bypass.cube",
+     "to": "Cinematic - Bleach Bypass.cube"
+    },
+    {
+     "from": "DAEDAL Cinematic Pack/LUTs/DAEDAL_07_Night_City.cube",
+     "to": "Cinematic - Night City.cube"
+    },
+    {
+     "from": "DAEDAL Cinematic Pack/LUTs/DAEDAL_08_Forest.cube",
+     "to": "Cinematic - Forest.cube"
+    }
+   ]
+  },
+  {
+   "id": "luts-film",
+   "name": "Film and mono looks",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "look",
+   "group": "looks",
+   "about": "Old film stocks and black and white",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Film_and_Mono_Pack.zip",
+   "bytes": 2285754,
+   "sha256": "b289fd50d32f9027843b4dd6ed2d3c291159be765d0bb3e67f73045b5e6e752f",
+   "parts": [
+    {
+     "from": "DAEDAL Film and Mono Pack/LUTs/DAEDAL_01_Stock_250D.cube",
+     "to": "Film and mono - Stock 250D.cube"
+    },
+    {
+     "from": "DAEDAL Film and Mono Pack/LUTs/DAEDAL_02_Stock_500T.cube",
+     "to": "Film and mono - Stock 500T.cube"
+    },
+    {
+     "from": "DAEDAL Film and Mono Pack/LUTs/DAEDAL_03_Portrait_400.cube",
+     "to": "Film and mono - Portrait 400.cube"
+    },
+    {
+     "from": "DAEDAL Film and Mono Pack/LUTs/DAEDAL_04_Reversal_100.cube",
+     "to": "Film and mono - Reversal 100.cube"
+    },
+    {
+     "from": "DAEDAL Film and Mono Pack/LUTs/DAEDAL_05_Expired.cube",
+     "to": "Film and mono - Expired.cube"
+    },
+    {
+     "from": "DAEDAL Film and Mono Pack/LUTs/DAEDAL_06_Home_Movie.cube",
+     "to": "Film and mono - Home Movie.cube"
+    },
+    {
+     "from": "DAEDAL Film and Mono Pack/LUTs/DAEDAL_07_Mono_Silver.cube",
+     "to": "Film and mono - Mono Silver.cube"
+    },
+    {
+     "from": "DAEDAL Film and Mono Pack/LUTs/DAEDAL_08_Mono_Contrast.cube",
+     "to": "Film and mono - Mono Contrast.cube"
+    }
+   ]
+  },
+  {
+   "id": "luts-commercial",
+   "name": "Clean commercial looks",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "look",
+   "group": "looks",
+   "about": "Clean colours for adverts and products",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Clean_Commercial_Pack.zip",
+   "bytes": 2359638,
+   "sha256": "9dc9c285441e02172ad02ebe97ccad53c866e414246570586039c5ad0a2c9570",
+   "parts": [
+    {
+     "from": "DAEDAL Clean Commercial Pack/LUTs/DAEDAL_01_Clean_Bright.cube",
+     "to": "Clean commercial - Clean Bright.cube"
+    },
+    {
+     "from": "DAEDAL Clean Commercial Pack/LUTs/DAEDAL_02_Product_Pop.cube",
+     "to": "Clean commercial - Product Pop.cube"
+    },
+    {
+     "from": "DAEDAL Clean Commercial Pack/LUTs/DAEDAL_03_Beauty_Soft.cube",
+     "to": "Clean commercial - Beauty Soft.cube"
+    },
+    {
+     "from": "DAEDAL Clean Commercial Pack/LUTs/DAEDAL_04_Fashion_Cool.cube",
+     "to": "Clean commercial - Fashion Cool.cube"
+    },
+    {
+     "from": "DAEDAL Clean Commercial Pack/LUTs/DAEDAL_05_Corporate_Neutral.cube",
+     "to": "Clean commercial - Corporate Neutral.cube"
+    },
+    {
+     "from": "DAEDAL Clean Commercial Pack/LUTs/DAEDAL_06_Tech_Blue.cube",
+     "to": "Clean commercial - Tech Blue.cube"
+    },
+    {
+     "from": "DAEDAL Clean Commercial Pack/LUTs/DAEDAL_07_Food_Warm.cube",
+     "to": "Clean commercial - Food Warm.cube"
+    },
+    {
+     "from": "DAEDAL Clean Commercial Pack/LUTs/DAEDAL_08_Luxury_Contrast.cube",
+     "to": "Clean commercial - Luxury Contrast.cube"
+    }
+   ]
+  },
+  {
+   "id": "luts-travel",
+   "name": "Travel looks",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "look",
+   "group": "looks",
+   "about": "Colours for travel and documentary",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Travel_and_Documentary_Pack.zip",
+   "bytes": 3946723,
+   "sha256": "737adb64a09048162e66dcbfae3794af8a921496da158b3b5e4857ea0edac480",
+   "parts": [
+    {
+     "from": "DAEDAL Travel and Documentary Pack/LUTs/DAEDAL_01_Natural_Vivid.cube",
+     "to": "Travel - Natural Vivid.cube"
+    },
+    {
+     "from": "DAEDAL Travel and Documentary Pack/LUTs/DAEDAL_02_Alpine.cube",
+     "to": "Travel - Alpine.cube"
+    },
+    {
+     "from": "DAEDAL Travel and Documentary Pack/LUTs/DAEDAL_03_Coastal.cube",
+     "to": "Travel - Coastal.cube"
+    },
+    {
+     "from": "DAEDAL Travel and Documentary Pack/LUTs/DAEDAL_04_Golden_Light.cube",
+     "to": "Travel - Golden Light.cube"
+    },
+    {
+     "from": "DAEDAL Travel and Documentary Pack/LUTs/DAEDAL_05_Green_Forest.cube",
+     "to": "Travel - Green Forest.cube"
+    },
+    {
+     "from": "DAEDAL Travel and Documentary Pack/LUTs/DAEDAL_06_Overcast_Fix.cube",
+     "to": "Travel - Overcast Fix.cube"
+    },
+    {
+     "from": "DAEDAL Travel and Documentary Pack/LUTs/DAEDAL_07_Urban_Concrete.cube",
+     "to": "Travel - Urban Concrete.cube"
+    },
+    {
+     "from": "DAEDAL Travel and Documentary Pack/LUTs/DAEDAL_08_Street_Night.cube",
+     "to": "Travel - Street Night.cube"
+    },
+    {
+     "from": "DAEDAL Travel and Documentary Pack/LUTs/DAEDAL_09_Autumn.cube",
+     "to": "Travel - Autumn.cube"
+    },
+    {
+     "from": "DAEDAL Travel and Documentary Pack/LUTs/DAEDAL_10_Nordic_Doc.cube",
+     "to": "Travel - Nordic Doc.cube"
+    },
+    {
+     "from": "DAEDAL Travel and Documentary Pack/LUTs/DAEDAL_11_Clean_Doc.cube",
+     "to": "Travel - Clean Doc.cube"
+    },
+    {
+     "from": "DAEDAL Travel and Documentary Pack/LUTs/DAEDAL_12_Desert_Road.cube",
+     "to": "Travel - Desert Road.cube"
+    }
+   ]
+  },
+  {
+   "id": "luts-wedding",
+   "name": "Wedding looks",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "look",
+   "group": "looks",
+   "about": "Soft colours for weddings and portraits",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Wedding_Pack.zip",
+   "bytes": 4279808,
+   "sha256": "24689edc83160cc19227a0cd791cecec6da7d0a3fddffa39ec94f8096bc93aaf",
+   "parts": [
+    {
+     "from": "DAEDAL Wedding Pack/LUTs/DAEDAL_01_Ivory.cube",
+     "to": "Wedding - Ivory.cube"
+    },
+    {
+     "from": "DAEDAL Wedding Pack/LUTs/DAEDAL_02_Golden_Hour.cube",
+     "to": "Wedding - Golden Hour.cube"
+    },
+    {
+     "from": "DAEDAL Wedding Pack/LUTs/DAEDAL_03_Pastel_Bloom.cube",
+     "to": "Wedding - Pastel Bloom.cube"
+    },
+    {
+     "from": "DAEDAL Wedding Pack/LUTs/DAEDAL_04_Soft_Matte.cube",
+     "to": "Wedding - Soft Matte.cube"
+    },
+    {
+     "from": "DAEDAL Wedding Pack/LUTs/DAEDAL_05_Champagne.cube",
+     "to": "Wedding - Champagne.cube"
+    },
+    {
+     "from": "DAEDAL Wedding Pack/LUTs/DAEDAL_06_Romance.cube",
+     "to": "Wedding - Romance.cube"
+    },
+    {
+     "from": "DAEDAL Wedding Pack/LUTs/DAEDAL_07_Clean_Airy.cube",
+     "to": "Wedding - Clean Airy.cube"
+    },
+    {
+     "from": "DAEDAL Wedding Pack/LUTs/DAEDAL_08_Evening_Glow.cube",
+     "to": "Wedding - Evening Glow.cube"
+    },
+    {
+     "from": "DAEDAL Wedding Pack/LUTs/DAEDAL_09_Natural_Skin.cube",
+     "to": "Wedding - Natural Skin.cube"
+    },
+    {
+     "from": "DAEDAL Wedding Pack/LUTs/DAEDAL_10_Elegant_Contrast.cube",
+     "to": "Wedding - Elegant Contrast.cube"
+    },
+    {
+     "from": "DAEDAL Wedding Pack/LUTs/DAEDAL_11_Golden_Reception.cube",
+     "to": "Wedding - Golden Reception.cube"
+    },
+    {
+     "from": "DAEDAL Wedding Pack/LUTs/DAEDAL_12_Moody_Wedding.cube",
+     "to": "Wedding - Moody Wedding.cube"
+    }
+   ]
+  },
+  {
+   "id": "film-grain",
+   "name": "Film grain",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Real-looking grain to lay over video",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Film_Grain_Pack.zip",
+   "bytes": 506644813,
+   "sha256": "4bb7552cc051a5c598ff4ff725fcc5f276f09e70c194514d160d9876a18d810c",
+   "folder": "Film grain"
+  },
+  {
+   "id": "film-grain-extra",
+   "name": "Film grain, more kinds",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Extra kinds of film grain",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Film_Grain_Extra_Pack.zip",
+   "bytes": 417339711,
+   "sha256": "25d566d267b25e7eb82bd2425e8cd8d3b015e3ef6ba9698ea184f4bd514717b6",
+   "folder": "Film grain, more kinds"
+  },
+  {
+   "id": "light-leaks",
+   "name": "Light leaks and burns",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Warm light that washes over the picture",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Light_Leaks_and_Burns_Pack.zip",
+   "bytes": 262902513,
+   "sha256": "5be67e9a52d9cb830967bc11e1a0f60f70f4ee9e93ab0004515a6e0d87add3b8",
+   "folder": "Light leaks and burns"
+  },
+  {
+   "id": "film-burns",
+   "name": "Film burns",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Burning film to use between two shots",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Film_Burns_Collection.zip",
+   "bytes": 256056054,
+   "sha256": "d727bb5852880adee8b3a115ffed0aba714805829cd77750474a5915ec50cef0",
+   "folder": "Film burns"
+  },
+  {
+   "id": "flares",
+   "name": "Optical flares",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Lens flares and light effects",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Optical_Flares_and_Light_FX_Pack.zip",
+   "bytes": 28955470,
+   "sha256": "8ac1729eeafcf3873ddeb44d956798a0e8b71619c170190ee3d27a9c6dd04c09",
+   "folder": "Optical flares"
+  },
+  {
+   "id": "bokeh",
+   "name": "Bokeh and particles",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Soft lights and floating dust",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Bokeh_and_Particles_Pack.zip",
+   "bytes": 35525100,
+   "sha256": "dcec36fe3211ac8cc0e0326e93b078242f8bc9e9fe3ee2aaa0256cb80f6dde54",
+   "folder": "Bokeh and particles"
+  },
+  {
+   "id": "analog-distortion",
+   "name": "Analog distortion",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Tape glitches and bad signal",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Analog_Distortion_Pack.zip",
+   "bytes": 104922898,
+   "sha256": "eb49c8b6bde3bc9f9a50a6a901d2bd352df014ead6979271bcff94a285518f33",
+   "folder": "Analog distortion"
+  },
+  {
+   "id": "film-damage",
+   "name": "Film damage",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Dust, hair and scratches",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Film_Damage_Pack.zip",
+   "bytes": 1418109,
+   "sha256": "0e6131ba638c67d193db73f8bfc5090d164c0077f7b278444cf2de44ff36bd3a",
+   "folder": "Film damage"
+  },
+  {
+   "id": "film-frames",
+   "name": "Film frames",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Borders that look like film",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Film_Frames_Pack.zip",
+   "bytes": 746537,
+   "sha256": "bb60f2efa7dabc46cb0a2d344d725c3fb03f3ba6be59e2bea3ae6f62c5244922",
+   "folder": "Film frames"
+  },
+  {
+   "id": "camera-overlays",
+   "name": "Camera overlays",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Viewfinder, security camera and VHS screens",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Camera_Overlays_Pack.zip",
+   "bytes": 296195,
+   "sha256": "eee89590f49ad2ba4aad097c4a6440cdf6dd65a00d472c2a56b1c807f6bd16a7",
+   "folder": "Camera overlays"
+  },
+  {
+   "id": "split-screens",
+   "name": "Split screens",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Frames and masks for several pictures at once",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Split_Screen_Pack.zip",
+   "bytes": 584810,
+   "sha256": "d97d8e9a872cb60a90b163587c5b86acce192b530b1a26dfbf87ce653fd0e1a1",
+   "folder": "Split screens"
+  },
+  {
+   "id": "guides",
+   "name": "Letterbox and safe guides",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Cinema bars and safe areas",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Letterbox_and_Safe_Guides_Pack.zip",
+   "bytes": 102056,
+   "sha256": "e4f5a802183678933aa2590ee6abb3189eed3762e05fd89bee1af3ceebbd1314",
+   "folder": "Letterbox and safe guides"
+  },
+  {
+   "id": "countdowns",
+   "name": "Countdowns and slates",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "overlays",
+   "about": "Countdown leaders and slates",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Timecode_Tools_Pack.zip",
+   "bytes": 1311281,
+   "sha256": "3f3705e707892b9369aea45ee6968be759fced077088ab40342c200c5475f00b",
+   "folder": "Countdowns and slates"
+  },
+  {
+   "id": "transition-sounds",
+   "name": "Transition sounds",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "sfx",
+   "about": "Whooshes, glitches, clicks and pops",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Transition_SFX_Pack.zip",
+   "bytes": 17433080,
+   "sha256": "5bf4492fd0b3ddf1b59f6b9f8857a854e3771ab8967e5f25411f615b9b55f0f3",
+   "folder": "Transition sounds"
+  },
+  {
+   "id": "whooshes",
+   "name": "Whoosh library",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "sfx",
+   "about": "A large set of whooshes",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Whoosh_Library.zip",
+   "bytes": 44998378,
+   "sha256": "37d53c13ebf040c20b586d527975fc33bd19f203c2958a8ab4ed041eaec837a0",
+   "folder": "Whoosh library"
+  },
+  {
+   "id": "impacts",
+   "name": "Cinematic impacts",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "sfx",
+   "about": "Deep hits for big moments",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Cinematic_Impacts.zip",
+   "bytes": 36565639,
+   "sha256": "acc239f259eb7f9a31deb00f3474e1c428da06d8b79adac7475caa7077816e6a",
+   "folder": "Cinematic impacts"
+  },
+  {
+   "id": "risers",
+   "name": "Risers and tension",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "sfx",
+   "about": "Sounds that build up to a moment",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Risers_and_Tension.zip",
+   "bytes": 82930355,
+   "sha256": "c29fa5037bf01935146a3c38d56d77ffcd3484b909c1ed310c5aa5052e271833",
+   "folder": "Risers and tension"
+  },
+  {
+   "id": "trailer-sounds",
+   "name": "Trailer sounds",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "sfx",
+   "about": "Booms, drones and hits for trailers",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_Trailer_Design.zip",
+   "bytes": 43864565,
+   "sha256": "c753d892b81d48414893188d40da7c14859a94480841162ff14ef61f3a078c5c",
+   "folder": "Trailer sounds"
+  },
+  {
+   "id": "ui-sounds",
+   "name": "Interface sounds",
+   "publisher": "DAEDAL",
+   "licence": "CC0",
+   "version": "1",
+   "kind": "media",
+   "group": "sfx",
+   "about": "Clicks, pops and notifications",
+   "page": "https://daedal.art",
+   "url": "https://github.com/luciansofronie/daedal-downloads/releases/download/packs-v1/DAEDAL_UI_Sounds.zip",
+   "bytes": 3923390,
+   "sha256": "4eb5311a9f99e09ffcf7fa369b3b61dc04a183eaf8537de4a40d94bee01d3431",
+   "folder": "Interface sounds"
+  },
+  {
+   "id": "daedal-panels",
+   "name": "DAEDAL panels",
+   "publisher": "DAEDAL",
+   "licence": "Free",
+   "version": "",
+   "kind": "link",
+   "group": "editing",
+   "about": "Eight panels: beats, export, bins, voice and more",
+   "page": "https://daedal.art"
+  },
+  {
+   "id": "tr-altyazi",
+   "name": "TR Altyazı",
+   "publisher": "eryukselaskar",
+   "licence": "MIT",
+   "version": "",
+   "kind": "link",
+   "group": "editing",
+   "about": "Turkish subtitles by AI",
+   "page": "https://github.com/eryukselaskar/premiere-tr-plugin"
+  }
+ ]
+}

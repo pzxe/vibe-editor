@@ -1,0 +1,14 @@
+{
+  "id": "captions",
+  "title": "Captions from speech",
+  "description": "Listens to a clip on your computer and puts what is said on the timeline as captions you can edit in Premiere.",
+  "whenToUse": "The person wants captions or subtitles for what is said in a clip.",
+  "version": "2.0.0",
+  "author": "Vibe Editor",
+  "uses": [
+    "sequence.read",
+    "captions.make",
+    "transcript.fix",
+    "timeline.edit"
+  ]
+}

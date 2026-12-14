@@ -1,0 +1,42 @@
+<!-- Words that follow a line: a wave, a circle, an arc, a slope, or a line drawn through given points. -->
+<body>
+<script>
+const W = V.width, H = V.height, NS = "http://www.w3.org/2000/svg";
+const size = 84 * U, cx = P.x * W, cy = P.y * H;
+function points(list) { // a smooth line through the points (Catmull-Rom as Béziers)
+  const q = list.map((p) => (Array.isArray(p) ? [p[0] * W, p[1] * H] : [p.x * W, p.y * H])); let d = `M${q[0]}`;
+  for (let i = 0; i < q.length - 1; i++) { const a = q[i - 1] ?? q[i], b = q[i], c = q[i + 1], e = q[i + 2] ?? c; d += `C${b[0] + (c[0] - a[0]) / 6},${b[1] + (c[1] - a[1]) / 6} ${c[0] - (e[0] - b[0]) / 6},${c[1] - (e[1] - b[1]) / 6} ${c[0]},${c[1]}`; }
+  return d;
+}
+const circle = (r) => `M${cx - r},${cy}` + `a${r},${r} 0 1 1 ${2 * r},0a${r},${r} 0 1 1 ${-2 * r},0`.repeat(2);
+// a tall picture gets fewer, gentler waves
+const bends = W < H ? 4 : 8, swing = W < H ? 0.04 * (W / H) * 1.78 : 0.07;
+const D = { wave: () => points(Array.from({ length: bends + 1 }, (_, i) => [-0.06 + (i / bends) * 1.12, P.y + (i % 2 ? -swing : swing)])), circle: () => circle(230 * U), arc: () => `M${cx - W * 0.36},${cy + H * 0.12}Q${cx},${cy - H * 0.24} ${cx + W * 0.36},${cy + H * 0.12}`, slope: () => points([[-0.05, P.y + 0.2], [0.3, P.y + 0.12], [0.7, P.y - 0.12], [1.05, P.y - 0.2]]), points: () => points(P.points) }[P.line]();
+const svg = document.createElementNS(NS, "svg"); svg.setAttribute("width", W); svg.setAttribute("height", H); svg.style.cssText = "position:absolute;left:0;top:0;overflow:visible";
+const make = (tag, attributes) => { const n = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attributes)) n.setAttribute(k, v); return n; };
+const path = make("path", { id: "line", d: D, fill: "none", stroke: P.showLine ? P.accent : "none", "stroke-width": 8 * U, "stroke-linecap": "round" });
+const text = make("text", { "font-family": FONT, "font-size": size, "font-weight": 800, fill: P.color, stroke: "rgba(0,0,0,.55)", "stroke-width": 8 * U, "stroke-linejoin": "round", "paint-order": "stroke", // above the line when it is shown; otherwise centred on it, so letters do not crowd each other in the dips
+  dy: P.showLine ? -0.28 * size : P.line === "circle" || P.line === "arc" ? 0 : 0.34 * size });
+const along = make("textPath", { href: "#line" }); along.textContent = P.text;
+text.append(along); svg.append(path, text); document.body.appendChild(svg);
+const letters = Array.from(P.text), rtl = /[֐-ࣿיִ-ﻼ]/.test(P.text);
+if (!rtl) text.style.letterSpacing = "0.03em"; // joined scripts must not be spaced out
+if (rtl) text.setAttribute("direction", "rtl");
+const L = path.getTotalLength(), room = L * (P.line === "circle" ? 0.97 : 0.84);
+// words that stay put, or go round, are made small enough to fit on the line
+if (P.motion !== "travel" || P.line === "circle") text.setAttribute("font-size", size * Math.min(1, room / text.getComputedTextLength()));
+const N = text.getComputedTextLength(), loop = P.line === "circle";
+const at = (x) => along.setAttribute("startOffset", rtl ? x + N : x);
+const rest = loop ? Math.max(0, L / 8 + (L / 4 - N) / 2) : Math.max(0, (L - N) / 2);
+path.style.strokeDasharray = L;
+window.vibeFrame = (t) => {
+  const fade = envelope(t + 0.5 / V.fps, 0.3, 0.35), k = t / V.durationSeconds;
+  svg.style.opacity = fade;
+  path.style.strokeDashoffset = L * (1 - easeOut(t / 0.8));
+  if (P.motion === "travel") { at(loop ? (rest + (k * L) / 2) : (rtl ? L - k * (L + N) : -N + k * (L + N))); return null; }
+  at(rest);
+  if (P.motion === "write") { const n = Math.round(letters.length * clamp(t / Math.min(2, V.durationSeconds * 0.5))); along.textContent = letters.slice(0, n).join("") || "​"; }
+  return t > 2.05 && fade >= 1 ? "hold" : null;
+};
+</script>
+</body>

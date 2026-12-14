@@ -1,0 +1,75 @@
+<!-- Solid or wire-frame 3D shapes that pop in, turn slowly and float. -->
+<body>
+<script>
+const ctx = fullCanvas();
+const W = V.width, H = V.height, TAU = Math.PI * 2, FAR = 4.2;
+/** points over a surface given by two numbers from 0 to 1, and the four-sided faces between them */
+function surface(nu, nv, at, wrapV) {
+  const v = [], f = [];
+  for (let i = 0; i < nu; i++) for (let j = 0; j <= nv; j++) v.push(at(i / nu, j / nv));
+  const id = (i, j) => (i % nu) * (nv + 1) + (wrapV ? j % nv : j);
+  for (let i = 0; i < nu; i++) for (let j = 0; j < nv; j++) f.push([id(i, j), id(i + 1, j), id(i + 1, j + 1), id(i, j + 1)]);
+  return { v, f };
+}
+const MESH = {
+  cube: () => ({ v: [-1, 1].flatMap((x) => [-1, 1].flatMap((y) => [-1, 1].map((z) => [x * 0.75, y * 0.75, z * 0.75]))), f: [[0, 1, 3, 2], [4, 6, 7, 5], [0, 4, 5, 1], [2, 3, 7, 6], [0, 2, 6, 4], [1, 5, 7, 3]] }),
+  pyramid: () => ({ v: [[0, -1, 0], [-0.9, 0.7, -0.9], [0.9, 0.7, -0.9], [0.9, 0.7, 0.9], [-0.9, 0.7, 0.9]], f: [[0, 1, 2], [0, 2, 3], [0, 3, 4], [0, 4, 1], [1, 4, 3, 2]] }),
+  gem: () => {
+    const rim = Array.from({ length: 8 }, (_, i) => [Math.cos((i / 8) * TAU), Math.sin((i / 8) * TAU)]);
+    const v = [[0, 1.1, 0], ...rim.map(([x, z]) => [x, -0.25, z]), ...rim.map(([x, z]) => [x * 0.6, -0.7, z * 0.6])], f = [rim.map((_, i) => 9 + i)];
+    for (let i = 0; i < 8; i++) { const n = (i + 1) % 8; f.push([0, 1 + i, 1 + n], [1 + i, 9 + i, 9 + n, 1 + n]); }
+    return { v, f };
+  },
+  sphere: () => surface(28, 16, (u, w) => [Math.cos(u * TAU) * Math.sin(w * Math.PI), Math.cos(w * Math.PI), Math.sin(u * TAU) * Math.sin(w * Math.PI)]),
+  ring: () => surface(40, 16, (u, w) => { const r = 0.78 + 0.3 * Math.cos(w * TAU); return [r * Math.cos(u * TAU), r * Math.sin(u * TAU), 0.3 * Math.sin(w * TAU)]; }, true),
+}[P.shape]();
+const ring = P.shape === "ring", fine = ring || P.shape === "sphere";
+/** The direction a face looks (Newell's method, which also copes with corners that meet). */
+function direction(points) {
+  const n = [0, 0, 0];
+  points.forEach((p, j) => { const q = points[(j + 1) % points.length]; n[0] += (p[1] - q[1]) * (p[2] + q[2]); n[1] += (p[2] - q[2]) * (p[0] + q[0]); n[2] += (p[0] - q[0]) * (p[1] + q[1]); });
+  const size = Math.hypot(...n) || 1;
+  return n.map((x) => x / size);
+}
+const middle = (points) => [0, 1, 2].map((k) => points.reduce((sum, p) => sum + p[k], 0) / points.length);
+const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+// Every face is turned to look outward: away from the centre, or for a ring away from the middle of its tube.
+const FACES = MESH.f.map((f) => {
+  const points = f.map((i) => MESH.v[i]), c = middle(points), n = direction(points), r = Math.hypot(c[0], c[1]) || 1;
+  const from = ring ? [(c[0] / r) * 0.78, (c[1] / r) * 0.78, 0] : [0, 0, 0];
+  return { f, c, n: dot(n, c.map((x, k) => x - from[k])) < 0 ? n.map((x) => -x) : n };
+});
+const random = seeded(P.count * 97 + 11);
+const places = P.places ?? (P.count === 1 ? [{ x: 0.5, y: 0.5 }] : Array.from({ length: P.count }, (_, i) => { const a = (i / P.count) * TAU + 0.5, reach = 0.36 + random() * 0.07; return { x: 0.5 + Math.cos(a) * reach, y: 0.5 + Math.sin(a) * reach }; }));
+const things = places.map((p, i) => ({ ...p, r: (places.length === 1 ? 260 : 110 + random() * 50) * U, color: P.colors[i % P.colors.length], a: random() * TAU, b: P.shape === "gem" ? 0.12 + random() * 0.1 : 0.35 + random() * 0.4, wait: i * 0.07 }));
+const LIGHT = (() => { const l = [-0.5, -0.75, -0.65], n = Math.hypot(...l); return l.map((x) => x / n); })();
+function drawOne(o, t, scale) {
+  const a = o.a + t * P.spin, b = o.b + Math.sin(t * 0.7 + o.a) * (P.shape === "gem" ? 0.1 : 0.25), sa = Math.sin(a), ca = Math.cos(a), sb = Math.sin(b), cb = Math.cos(b);
+  const x0 = o.x * W, y0 = o.y * H + Math.sin(t * 1.3 + o.a) * 14 * U, r = o.r * scale;
+  const turn = ([x, y, z]) => { const z1 = z * ca - x * sa; return [x * ca + z * sa, y * cb - z1 * sb, y * sb + z1 * cb]; };
+  const v = MESH.v.map(turn);
+  const put = (p) => { const k = FAR / (FAR + p[2]); return [x0 + p[0] * r * k, y0 + p[1] * r * k]; };
+  const faces = FACES.map(({ f, c, n }) => ({ f, c: turn(c), n: turn(n) })).sort((p, q) => q.c[2] - p.c[2]);
+  ctx.lineJoin = "round";
+  for (const { f, c, n } of faces) {
+    const facing = dot(n, [c[0], c[1], c[2] + FAR]) < 0;
+    if (P.style === "solid" && !facing) continue;
+    ctx.beginPath();
+    f.forEach((i, j) => { const [x, y] = put(v[i]); if (j) ctx.lineTo(x, y); else ctx.moveTo(x, y); });
+    ctx.closePath();
+    if (P.style === "wire") { ctx.strokeStyle = tone(o.color, facing ? 1 : 0.3); ctx.lineWidth = (fine ? 2 : 5) * U; ctx.stroke(); continue; }
+    const lit = clamp(dot(n, LIGHT));
+    ctx.fillStyle = ctx.strokeStyle = shade(o.color, 0.34 + 0.72 * lit + 0.7 * Math.pow(lit, 14));
+    ctx.lineWidth = 1.2;
+    ctx.fill();
+    ctx.stroke();
+  }
+}
+window.vibeFrame = (t) => {
+  ctx.clearRect(0, 0, W, H);
+  const out = easeOut((V.durationSeconds - t) / 0.35);
+  for (const o of things) { const k = easeOutBack((t - o.wait) / 0.55) * out; if (k > 0.01) drawOne(o, t, k); }
+  return null;
+};
+</script>
+</body>

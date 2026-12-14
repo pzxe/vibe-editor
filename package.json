@@ -1,0 +1,28 @@
+{
+  "name": "vibe-editor",
+  "private": true,
+  "version": "0.3.0",
+  "description": "Vibe Editor - open-source AI editing assistant for Adobe Premiere Pro (pre-alpha)",
+  "packageManager": "pnpm@12.11.2",
+  "scripts": {
+    "build:panel": "pnpm --filter @vibe/panel build",
+    "build:ui": "pnpm --filter @vibe/ui build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r --if-present test",
+    "bridge": "pnpm --filter @vibe/bridge start",
+    "dev": "node scripts/dev.mjs",
+    "fixtures": "node scripts/make-fixtures.mjs",
+    "live": "pnpm --filter @vibe/mock-premiere live",
+    "test:premiere": "pnpm --filter @vibe/mock-premiere integration",
+    "package": "node scripts/package/build.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  },
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.18"
+  }
+}

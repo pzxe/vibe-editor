@@ -1,0 +1,9 @@
+{
+  "id": "highlights",
+  "title": "Find the highlights",
+  "description": "Looks and listens through a long clip and marks the moments most worth keeping, with a note on why each was chosen.",
+  "whenToUse": "The person wants the best moments, highlights or clip-worthy parts of a long recording found or marked.",
+  "version": "1.0.0",
+  "author": "Vibe Editor",
+  "uses": ["sequence.read", "media.overview", "media.sounds", "timeline.edit", "marker.add"]
+}

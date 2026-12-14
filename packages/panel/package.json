@@ -1,0 +1,28 @@
+{
+  "name": "@vibe/panel",
+  "private": true,
+  "version": "0.3.0",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:cep": "node build-cep.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/*.test.ts\""
+  },
+  "devDependencies": {
+    "@adobe/premierepro": "26.5.1",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "@vibe/bridge": "workspace:*",
+    "@vibe/renderer": "workspace:*",
+    "ws": "^8.23.2",
+    "@types/ws": "^8.5.13",
+    "@types/node": "^24.0.0"
+  },
+  "license": "Apache-2.0",
+  "exports": { "./cep-page": "./src/cep-page.ts" },
+  "dependencies": {
+    "@vibe/executor-core": "workspace:*",
+    "@vibe/protocol": "workspace:*"
+  },
+  "type": "module"
+}

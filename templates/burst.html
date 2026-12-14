@@ -1,0 +1,18 @@
+<!-- Bursts of small squares or circles thrown out from chosen points at chosen times. -->
+<body>
+<script>
+const ctx = fullCanvas();
+const bursts = P.bursts.map((b, i) => ({ first: frameOf(b.at), x: b.x * V.width, y: b.y * V.height, seed: 31 + i * 17 }));
+window.vibeFrame = (t, f) => {
+  ctx.clearRect(0, 0, V.width, V.height);
+  let active = false;
+  for (const b of bursts) {
+    const age = (f - b.first) / V.fps;
+    if (age < 0 || age > P.life) continue;
+    active = true;
+    drawBurst(ctx, b.x, b.y, age, { count: P.count, reach: 420 * U, size: 30 * U, colors: P.colors, shape: P.shape, life: P.life, seed: b.seed });
+  }
+  return active ? null : "empty";
+};
+</script>
+</body>

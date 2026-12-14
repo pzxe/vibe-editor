@@ -1,0 +1,9 @@
+{
+  "id": "sync",
+  "title": "Mark the beats",
+  "description": "Finds the hits, beats or sudden sounds in a recording and puts a marker on each, so cuts and graphics can be lined up to them.",
+  "whenToUse": "The person wants markers on beats, hits or sudden sounds, or wants clips or graphics lined up to the music or to sounds.",
+  "version": "1.0.0",
+  "author": "Vibe Editor",
+  "uses": ["sequence.read", "media.sounds", "timeline.edit", "marker.add"]
+}

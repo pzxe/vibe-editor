@@ -1,0 +1,9 @@
+Please read this first
+
+This is an early version of Vibe Editor. It has been tested only with a simulated Premiere, never inside the real Adobe Premiere Pro.
+
+The panel for Premiere Pro is still being tested and is not part of this version. What you can do today is run the assistant and try it on a made-up timeline ("Vibe Editor (try without Premiere)" in the Start menu).
+
+What is installed: Vibe Editor itself, with its own copies of Node.js and FFmpeg. Nothing is installed into Premiere Pro, no administrator rights are used, and nothing is downloaded now. Larger extras, such as speech recognition, are offered later inside Vibe Editor, each with its size and only if you ask.
+
+To talk to Claude, Vibe Editor uses your own Anthropic API key. At the end, this setup shows what it found on this computer.

@@ -1,0 +1,10 @@
+{
+  "name": "@vibe/executor-core",
+  "private": true,
+  "version": "0.3.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "typecheck": "tsc --noEmit" },
+  "dependencies": { "@vibe/protocol": "workspace:*" }
+}

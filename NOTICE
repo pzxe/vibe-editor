@@ -1,0 +1,26 @@
+Vibe Editor
+Copyright 2026 The Vibe Editor Authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Vibe Editor is an independent open-source project. It is not affiliated with,
+endorsed by, or sponsored by Adobe Inc. or Anthropic PBC. "Adobe" and
+"Premiere Pro" are trademarks of Adobe Inc. "Claude" is a trademark of
+Anthropic PBC.
+
+Third-party software is not included in this repository. It is installed from
+the npm registry under each package's own licence. A release built with
+"pnpm package" does contain third-party code; their licences are listed in
+THIRD-PARTY-NOTICES.txt inside it. Notable cases:
+
+- @adobe/premierepro (type definitions, development only): Apache-2.0.
+- The real-Premiere adapter follows usage patterns shown in Adobe's sample panels
+  (github.com/AdobeDocs/uxp-premiere-pro-samples, Apache-2.0). No code was copied.
+- Claude Code: proprietary; use is governed by Anthropic's terms. It is not a
+  dependency and is never included: Vibe Editor starts the copy a person installed
+  themselves, unmodified. See docs/ANTHROPIC_TERMS.md.
+- Node.js (MIT and others) and FFmpeg (an LGPL build) are included unchanged in a
+  release, as separate programs, with their licences and source links.
+- IBM Plex Sans Arabic (Copyright IBM Corp., SIL Open Font License 1.1) is the font
+  of the Arabic interface. A release contains it unchanged.
+- All other direct dependencies are MIT or Apache-2.0 licensed.

@@ -1,0 +1,11 @@
+﻿Please read this first
+
+This is an early version of Vibe Editor. Cutting, movement, dissolves, text, media search and export have worked in Premiere Pro 26.5.1. Much of the rest has been tested only on a simulated Premiere.
+
+Please work on a copy of your project, or on a new one with a few clips.
+
+How the panel is added: one folder, com.vibeeditor.cep, is copied to where Premiere looks for the panels of your Windows account. No other program is needed for it, no program of Adobe's is changed, and no Adobe setting is changed. Uninstalling Vibe Editor takes the folder away again.
+
+Then: start Premiere Pro 26.3 or later and open Window > Extensions > Vibe Editor. The panel starts Vibe Editor by itself, without a window and without a code, and Vibe Editor stops when you close Premiere.
+
+You ask for everything in the chat, and the chat needs your own Anthropic API key. Or connect your own Claude Code to Vibe Editor and ask there.

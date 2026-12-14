@@ -1,0 +1,15 @@
+{
+  "id": "sound",
+  "title": "Clean up sound",
+  "description": "Makes a cleaner copy of a recording's sound and puts it beside the original, which is kept and turned off.",
+  "whenToUse": "The person says a recording is noisy, hissing, humming, rumbling or too quiet.",
+  "version": "1.0.0",
+  "author": "Vibe Editor",
+  "uses": [
+    "sequence.read",
+    "audio.clean",
+    "timeline.edit",
+    "asset.place",
+    "clip.setDisabled"
+  ]
+}

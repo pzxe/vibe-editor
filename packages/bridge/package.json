@@ -1,0 +1,39 @@
+{
+  "name": "@vibe/bridge",
+  "private": true,
+  "version": "0.3.0",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=../../.env src/main.ts",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@vibe/protocol": "workspace:*",
+    "@vibe/renderer": "workspace:*",
+    "ws": "^8.23.2",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.5.13"
+  },
+  "license": "Apache-2.0",
+  "exports": {
+    ".": "./src/server.ts",
+    "./config": "./src/config.ts",
+    "./logger": "./src/logger.ts",
+    "./plans": "./src/plans/manager.ts",
+    "./registry": "./src/registry/tools.ts",
+    "./history": "./src/history/store.ts",
+    "./engines": "./src/engines/index.ts",
+    "./engines/testing": "./src/engines/testing.ts",
+    "./secrets": "./src/secrets/store.ts",
+    "./chat": "./src/chat/service.ts",
+    "./analysis": "./src/analysis/speech.ts",
+    "./media": "./src/media/ffmpeg.ts",
+    "./graphics": "./src/graphics/store.ts",
+    "./assets": "./src/assets/library.ts"
+  }
+}

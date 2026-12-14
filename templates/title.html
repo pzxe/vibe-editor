@@ -1,0 +1,33 @@
+<!-- A title with an optional second line, animated in and out. -->
+<body>
+<script>
+const box = el("div", `font-family:${FONT};text-align:center;color:${P.color};text-shadow:0 ${4 * U}px ${18 * U}px rgba(0,0,0,.55);white-space:pre-line;max-width:${V.width * 0.86}px`);
+const main = el("div", `font-size:${118 * U}px;font-weight:800;line-height:1.08;letter-spacing:-.01em`);
+const bar = el("div", `height:${8 * U}px;width:${180 * U}px;margin:${22 * U}px auto;border-radius:${4 * U}px;background:${P.accent};transform-origin:50% 50%`);
+const sub = el("div", `font-size:${46 * U}px;font-weight:500;opacity:.92`, P.subtitle ?? "");
+box.append(main);
+if (P.subtitle) box.append(bar, sub);
+document.body.appendChild(box);
+const { h } = anchor(box, P.position, 90 * U);
+if (h !== "center") { box.style.textAlign = h; bar.style.marginLeft = h === "left" ? "0" : "auto"; bar.style.marginRight = h === "right" ? "0" : "auto"; }
+const letters = Array.from(P.text);
+const IN = P.style === "type" ? Math.min(1.6, 0.25 + letters.length * 0.045) : 0.55, OUT = 0.4;
+main.textContent = P.text;
+window.vibeFrame = (t, f) => {
+  const into = clamp(t / IN), out = clamp((V.durationSeconds - t) / OUT);
+  let transform = "", opacity = Math.min(1, out);
+  if (P.style === "type") {
+    main.textContent = letters.slice(0, Math.round(letters.length * into)).join("") || "\u200b";
+  } else if (P.style === "slide") {
+    transform = ` translateY(${(1 - easeOut(into)) * 60 * U}px)`; opacity *= easeOut(into);
+  } else if (P.style === "pop") {
+    transform = ` scale(${0.6 + 0.4 * easeOutBack(into)})`; opacity *= clamp(into * 3);
+  } else opacity *= easeOut(into);
+  box.style.opacity = opacity;
+  box.style.transform = box.dataset.base + transform;
+  bar.style.transform = `scaleX(${easeOut(clamp((t - IN * 0.5) / 0.4))})`;
+  sub.style.opacity = 0.92 * easeOut(clamp((t - IN * 0.6) / 0.4));
+  return t > IN + 0.6 && t < V.durationSeconds - OUT - 0.05 ? "hold" : null;
+};
+</script>
+</body>

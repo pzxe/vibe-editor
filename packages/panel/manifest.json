@@ -1,0 +1,38 @@
+{
+  "manifestVersion": 5,
+  "id": "com.vibeeditor.panel",
+  "name": "Vibe Editor",
+  "version": "0.3.0",
+  "main": "index.html",
+  "host": {
+    "app": "premierepro",
+    "minVersion": "26.3.0"
+  },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "vibeEditorPanel",
+      "label": { "default": "Vibe Editor" },
+      "minimumSize": { "width": 300, "height": 400 },
+      "maximumSize": { "width": 2000, "height": 4000 },
+      "preferredDockedSize": { "width": 420, "height": 700 },
+      "preferredFloatingSize": { "width": 480, "height": 800 },
+      "icons": [
+        { "width": 23, "height": 23, "path": "icons/icon.png", "scale": [1, 2], "theme": ["darkest", "dark", "medium", "lightest", "light", "all"], "species": ["chrome"] }
+      ]
+    }
+  ],
+  "requiredPermissions": {
+    "localFileSystem": "fullAccess",
+    "network": {
+      "domains": ["http://127.0.0.1:47600", "ws://127.0.0.1:47600"]
+    },
+    "webview": {
+      "allow": "yes",
+      "domains": ["http://127.0.0.1:47600"]
+    }
+  },
+  "icons": [
+    { "width": 48, "height": 48, "path": "icons/plugin.png", "scale": [1, 2], "theme": ["darkest", "dark", "medium", "lightest", "light", "all"], "species": ["pluginList"] }
+  ]
+}

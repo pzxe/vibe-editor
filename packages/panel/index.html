@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      html, body { margin: 0; height: 100%; }
+      body { display: flex; flex-direction: column; background: #1b1c22; color: #e6e6ec; font-family: "Segoe UI", sans-serif; font-size: 12px; }
+      #bar { display: flex; align-items: center; padding: 5px 8px; border-bottom: 1px solid #2d2f3a; }
+      #logo { width: 24px; height: 24px; margin-right: 8px; }
+      #dot { width: 8px; height: 8px; border-radius: 4px; background: #8a8fa3; margin-right: 7px; }
+      #dot.online { background: #34d399; }
+      #dot.problem { background: #f87171; }
+      #status { flex: 1; color: #c9cbd6; }
+      #details { color: #8a8fa3; padding: 2px 6px; }
+      #notice { padding: 5px 8px; background: #3a2f12; color: #f5d78e; font-size: 11px; }
+      #message { padding: 18px 14px; line-height: 1.5; }
+      #message h1 { font-size: 15px; margin: 0 0 8px; color: #b9a8ff; }
+      #message p { margin: 0 0 10px; color: #c9cbd6; }
+      #view { flex: 1; display: none; }
+      webview { width: 100%; height: 100%; }
+      #log { display: none; max-height: 140px; overflow-y: scroll; padding: 6px 8px; background: #101116; border-top: 1px solid #2d2f3a; white-space: pre-wrap; font-family: Consolas, monospace; font-size: 10px; color: #9aa0b4; }
+    </style>
+  </head>
+  <body>
+    <div id="bar">
+      <img id="logo" src="icons/plugin.png" alt="" />
+      <div id="dot"></div>
+      <div id="status">Starting…</div>
+      <div id="details">Details</div>
+    </div>
+    <div id="notice">Early version. Work on a copy of your project.</div>
+    <div id="message"></div>
+    <div id="view"></div>
+    <div id="log"></div>
+    <script src="index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "id": "cleanup",
+  "title": "Cut out pauses",
+  "description": "Finds the silent pauses in a recording, cuts them out and closes the gaps. One Undo puts it all back.",
+  "whenToUse": "The person wants silences, dead air or pauses removed, a talking clip tightened, or 'jump cuts' made.",
+  "version": "1.1.0",
+  "author": "Vibe Editor",
+  "uses": ["sequence.read", "cleanup.plan", "timeline.edit", "clip.split", "clip.remove", "clip.move"]
+}

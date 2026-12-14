@@ -1,0 +1,26 @@
+{
+  "name": "@vibe/mock-premiere",
+  "private": true,
+  "version": "0.3.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/*.test.ts\"",
+    "live": "node scripts/live-chat.ts",
+    "integration": "node integration/run.ts"
+  },
+  "dependencies": {
+    "@vibe/protocol": "workspace:*",
+    "@vibe/executor-core": "workspace:*"
+  },
+  "license": "Apache-2.0",
+  "exports": {
+    ".": "./src/model.ts"
+  },
+  "devDependencies": {
+    "@vibe/bridge": "workspace:*",
+    "ws": "^8.23.2",
+    "@types/ws": "^8.5.13"
+  }
+}

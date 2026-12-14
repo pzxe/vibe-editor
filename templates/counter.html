@@ -1,0 +1,37 @@
+<!-- A number in a panel that changes by a fixed step at each event. Optional burst at the last event. -->
+<body>
+<script>
+const ctx = fullCanvas();
+const panel = el("div", `display:flex;align-items:center;gap:${22 * U}px;padding:${18 * U}px ${30 * U}px;border-radius:${22 * U}px;background:${P.background};box-shadow:0 ${6 * U}px ${24 * U}px rgba(0,0,0,.35);font-family:${FONT};white-space:nowrap`);
+const label = el("div", `font-size:${34 * U}px;font-weight:600;letter-spacing:.02em;color:${P.color};opacity:.85`, P.label ?? "");
+const number = el("div", `font-size:${84 * U}px;font-weight:800;line-height:1;color:${P.color};font-variant-numeric:tabular-nums;min-width:${1.2 * 84 * U}px;text-align:center`);
+if (P.label) panel.appendChild(label);
+panel.appendChild(number);
+document.body.appendChild(panel);
+anchor(panel, P.position);
+const ticks = P.eventsAt.map(frameOf).sort((a, b) => a - b);
+const POP = 0.3, IN = 0.35, OUT = 0.35, BURST = 0.9;
+window.vibeFrame = (t, f) => {
+  let done = 0;
+  while (done < ticks.length && ticks[done] <= f) done++;
+  const value = P.from + P.step * done;
+  number.textContent = String(value);
+  const sinceTick = done > 0 ? (f - ticks[done - 1]) / V.fps : Infinity;
+  const pop = sinceTick < POP ? 1 + 0.28 * (1 - easeOut(sinceTick / POP)) : 1;
+  number.style.transform = `scale(${pop})`;
+  number.style.color = sinceTick < POP ? P.accent : P.color;
+  const a = envelope(t, IN, OUT);
+  panel.style.opacity = a;
+  panel.style.transform = `${panel.dataset.base} scale(${0.9 + 0.1 * easeOut(a)})`;
+  ctx.clearRect(0, 0, V.width, V.height);
+  const sinceLast = ticks.length > 0 ? (f - ticks[ticks.length - 1]) / V.fps : -1;
+  const bursting = P.burst && sinceLast >= 0 && sinceLast <= BURST;
+  if (bursting) {
+    const box = number.getBoundingClientRect();
+    drawBurst(ctx, box.left + box.width / 2, box.top + box.height / 2, sinceLast, { count: 46, reach: 300 * U, size: 26 * U, colors: [P.accent, P.color, P.accent], shape: "square", life: BURST, seed: 11 });
+  }
+  const moving = sinceTick < POP || bursting || fading(t, IN, OUT);
+  return moving ? `v=${value}#${f}` : `v=${value}`;
+};
+</script>
+</body>

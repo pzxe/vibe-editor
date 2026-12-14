@@ -1,0 +1,50 @@
+<!-- Lines of text shown one at a time, each for its own stretch of time. Some styles follow the voice, word by word. -->
+<body>
+<script>
+const single = P.style === "word";
+const box = el("div", `font-family:${FONT};font-size:${(single ? 104 : 58) * U}px;font-weight:${single ? 800 : 700};line-height:1.25;text-align:center;color:${P.color};max-width:${V.width * 0.8}px;padding:${10 * U}px ${26 * U}px;border-radius:${14 * U}px;white-space:pre-line;${P.box ? `background:${P.background};` : `text-shadow:0 0 ${10 * U}px #000, 0 ${3 * U}px ${6 * U}px #000;`}`);
+box.dir = "auto";
+document.body.appendChild(box);
+anchor(box, P.position, 96 * U);
+const lines = P.lines.map((line) => ({ text: line.text, words: P.style === "plain" ? [] : (line.words ?? []).map((word) => ({ text: word.text, first: frameOf(word.at) })), first: frameOf(line.from), last: frameOf(line.to) }));
+const POP = 0.12;
+// The words are laid out where they stand in the line's own text, so spaces (or none) stay as written.
+function spans(line) {
+  box.textContent = "";
+  let from = 0;
+  return line.words.map((word) => {
+    const at = line.text.indexOf(word.text, from);
+    if (at > from) box.append(line.text.slice(from, at));
+    const span = el("span", "", word.text);
+    box.append(span);
+    from = (at < 0 ? from : at) + word.text.length;
+    return span;
+  });
+}
+let shown = -1, parts = [];
+window.vibeFrame = (t, f) => {
+  const i = lines.findIndex((line) => f >= line.first && f < line.last);
+  if (i < 0) { box.style.opacity = 0; return "none"; }
+  const line = lines[i];
+  let k = -1;
+  line.words.forEach((word, n) => { if (f >= word.first) k = n; });
+  if (line.words.length > 0) k = Math.max(0, k);
+  // Popping in: the line, or each word when words are shown alone.
+  const since = single && k > 0 ? line.words[k].first : line.first;
+  const age = (f - since) / V.fps;
+  if (single && k >= 0) box.textContent = line.words[k].text;
+  else {
+    if (shown !== i) parts = k < 0 ? ((box.textContent = line.text), []) : spans(line);
+    parts.forEach((span, n) => {
+      span.style.color = (P.style === "highlight" && n === k) || (P.style === "fill" && n <= k) ? P.accent : "";
+      // Hidden words keep their place, so the line does not jump about while it fills.
+      span.style.visibility = P.style === "build" && n > k ? "hidden" : "visible";
+    });
+  }
+  shown = i;
+  box.style.opacity = clamp(age / POP + 0.4);
+  box.style.transform = `${box.dataset.base} scale(${0.94 + 0.06 * easeOut(age / POP)})`;
+  return age < POP ? `line=${i}.${k}#${f}` : `line=${i}.${k}`;
+};
+</script>
+</body>

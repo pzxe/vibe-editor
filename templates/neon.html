@@ -1,0 +1,27 @@
+<!-- Words as a glowing neon sign that flickers on, and buzzes now and then. -->
+<body>
+<script>
+const box = el("div", `font-family:${P.font === "script" ? '"Segoe Script","Brush Script MT",cursive' : P.font === "bold" ? '"Arial Rounded MT Bold","Segoe UI Black",' + FONT : FONT};font-weight:${P.font === "thin" ? 300 : 700};font-size:${150 * U}px;line-height:1.2;text-align:center;white-space:pre-line;max-width:${V.width * 0.84}px;padding:${36 * U}px ${64 * U}px;border-radius:${46 * U}px`);
+box.textContent = P.text;
+document.body.appendChild(box);
+anchor(box, P.position, 110 * U);
+const glow = (k) => [4, 12, 30, 64, 110].map((r, i) => `0 0 ${r * U}px ${tone(i < 1 ? "#ffffff" : P.color, k * [0.9, 1, 0.9, 0.6, 0.4][i])}`).join(",");
+/** how bright the sign is: a broken start, then steady with rare dips */
+const START = [0, 0, 0.8, 0.1, 0, 0.9, 0.3, 0.05, 1, 0.5, 1];
+function power(t) {
+  if (P.flicker && t < 0.9) return START[Math.min(START.length - 1, Math.floor((t / 0.9) * START.length))];
+  const out = V.durationSeconds - t;
+  if (out < 0.25) return out < 0.12 ? 0 : 0.35;
+  if (!P.flicker) return clamp(t / 0.3);
+  const slot = Math.floor(t * 12); return seeded(slot * 31 + 7)() > 0.95 ? 0.55 : 1;
+}
+window.vibeFrame = (t) => {
+  const k = Math.round(power(t) * 20) / 20;
+  box.style.color = k > 0.05 ? shade(P.color, 1 + 0.82 * k) : "transparent";
+  box.style.webkitTextStroke = k > 0.05 ? `${2 * U}px ${tone(P.color, k)}` : `${2 * U}px rgba(150,150,160,.4)`;
+  box.style.textShadow = k > 0.05 ? glow(k) : "none";
+  if (P.frame) { box.style.border = `${7 * U}px solid ${k > 0.05 ? shade(P.frameColor, 1 + 0.7 * k) : "rgba(150,150,160,.4)"}`; box.style.boxShadow = k > 0.05 ? [8, 26, 60].flatMap((r) => [`0 0 ${r * U}px ${tone(P.frameColor, k * 0.8)}`, `inset 0 0 ${r * U}px ${tone(P.frameColor, k * 0.6)}`]).join(",") : "none"; }
+  return "k" + k;
+};
+</script>
+</body>

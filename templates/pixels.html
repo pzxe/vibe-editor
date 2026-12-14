@@ -1,0 +1,52 @@
+<!-- Pixel art in motion: blocks that cover the picture at a moment and clear again, falling pixel rain, or little pixel pictures that pop up. -->
+<body>
+<script>
+const ctx = fullCanvas();
+const W = V.width, H = V.height;
+const ART = {
+  heart: ["01100110", "11111111", "11111111", "11111111", "01111110", "00111100", "00011000", "00000000"],
+  star: ["00011000", "00011000", "11111111", "01111110", "00111100", "01111110", "01100110", "11000011"],
+  coin: ["00111100", "01111110", "11100111", "11101111", "11100111", "11110111", "01111110", "00111100"],
+  bolt: ["00011110", "00111100", "01111000", "11111110", "00011100", "00111000", "01100000", "10000000"],
+  square: ["11111111", "11111111", "11111111", "11111111", "11111111", "11111111", "11111111", "11111111"],
+};
+function sprite(x, y, size, color, alpha = 1) {
+  const p = Math.max(1, Math.round(size / 8)), left = Math.round(x - p * 4), top = Math.round(y - p * 4), art = ART[P.picture];
+  ctx.globalAlpha = alpha;
+  art.forEach((row, r) => { for (let c = 0; c < 8; c++) if (row[c] === "1") { ctx.fillStyle = r < 2 || c < 1 ? shade(color, 1.35) : r > 5 ? shade(color, 0.75) : shade(color, 1); ctx.fillRect(left + c * p, top + r * p, p, p); } });
+  ctx.globalAlpha = 1;
+}
+const block = Math.max(8, Math.round(90 * U)), cols = Math.ceil(W / block), rows = Math.ceil(H / block);
+const half = P.length / 2;
+const order = (() => { const random = seeded(77); return Array.from({ length: cols * rows }, (_, i) => ({ c: i % cols, r: Math.floor(i / cols), k: 0.55 * random() + 0.45 * ((i % cols) / cols), color: P.colors[Math.floor(random() * P.colors.length)] })); })();
+const moments = P.at.map((t) => frameOf(t) / V.fps);
+const drops = (() => { const random = seeded(5); return Array.from({ length: P.count }, (_, i) => ({ x: random() * W, speed: (0.25 + random() * 0.5) * H, from: random(), size: (36 + random() * 60) * U, color: P.colors[i % P.colors.length] })); })();
+window.vibeFrame = (t, f) => {
+  ctx.clearRect(0, 0, W, H);
+  if (P.style === "rain") {
+    const fade = envelope(t, 0.4, 0.4);
+    for (const d of drops) sprite(d.x, ((d.from * H * 1.3 + d.speed * t) % (H * 1.3)) - H * 0.15, d.size, d.color, fade);
+    return null;
+  }
+  let key = "empty";
+  moments.forEach((at, n) => {
+    const age = f / V.fps - at;
+    if (P.style === "cover") {
+      if (Math.abs(age) > half) return;
+      key = f === frameOf(at) ? "covered" + f : null;
+      const k = 1 - Math.abs(age) / half; // 1 exactly at the moment: everything is covered
+      for (const q of order) if ((age <= 0 ? q.k : 1 - q.k) < k * 1.02) { ctx.fillStyle = shade(q.color, 1); ctx.fillRect(q.c * block, q.r * block, block, block); }
+    } else {
+      if (age < 0 || age > P.length) return;
+      key = null;
+      const random = seeded(n * 53 + 19), k = age / P.length;
+      for (let i = 0; i < P.count; i++) {
+        const x = W * (0.07 + 0.86 * ((i * 0.618 + n * 0.3 + random() * 0.2) % 1)), y = H * (0.2 + 0.7 * random()), wait = random() * 0.35, life = clamp((k - wait) / 0.65), size = (70 + random() * 90) * U;
+        if (life > 0 && life < 1) sprite(x, y - H * 0.16 * easeOut(life), size * easeOutBack(life * 4), P.colors[i % P.colors.length], Math.round((1 - easeIn(life)) * 5) / 5);
+      }
+    }
+  });
+  return key;
+};
+</script>
+</body>
